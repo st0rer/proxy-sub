@@ -71,15 +71,7 @@ proxies:
     sni: 152.69.231.175
     skip-cert-verify: true
     udp: true
-  - name: " KR 09 [hysteria2]"
-    type: hysteria2
-    server: 150-230-252-217.liao.kdns.fr
-    port: "50160"
-    password: 9cfc9458e48c028ec03ff86ebc71c744
-    sni: 150-230-252-217.liao.kdns.fr
-    skip-cert-verify: true
-    udp: true
-  - name: " RU 10 [hysteria2]"
+  - name: " RU 09 [hysteria2]"
     type: hysteria2
     server: 136.148.83.69
     port: "443"
@@ -87,7 +79,7 @@ proxies:
     sni: szqbx-ru-77dc.my-fade.cloud
     skip-cert-verify: true
     udp: true
-  - name: " CH 11 [hysteria2]"
+  - name: " CH 10 [hysteria2]"
     type: hysteria2
     server: 152.67.75.161
     port: "443"
@@ -97,7 +89,7 @@ proxies:
     udp: true
     obfs: salamander
     obfs-password: c13f29db6a638ad2b211b9ce2669ef27
-  - name: " SG 12 [hysteria2]"
+  - name: " SG 11 [hysteria2]"
     type: hysteria2
     server: 138.2.89.249
     port: "443"
@@ -107,7 +99,7 @@ proxies:
     udp: true
     obfs: salamander
     obfs-password: 309502c4a8df10b46fb976d4a8c43f42
-  - name: " HK 13 [hysteria2]"
+  - name: " HK 12 [hysteria2]"
     type: hysteria2
     server: 152.32.254.68
     port: "5010"
@@ -117,7 +109,7 @@ proxies:
     udp: true
     obfs: salamander
     obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
-  - name: node-14-hy2
+  - name: node-13-hy2
     type: hysteria2
     server: 103.88.243.142
     port: "11592"
@@ -125,6 +117,20 @@ proxies:
     sni: srv-17e124.21freedom.net
     skip-cert-verify: true
     udp: true
+  - name: node-14-vless
+    type: vless
+    server: 81.163.22.114
+    port: "443"
+    uuid: 00000000-0000-0001-0000-000000000000
+    network: tcp
+    tls: true
+    udp: true
+    servername: oecxdhvdfbmwptoldi.fcloudservices.lat
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    alpn:
+      - h2
+      - " http/1.1"
   - name: " RU 15 [vless]"
     type: vless
     server: 176.114.83.142
@@ -153,49 +159,68 @@ proxies:
     alpn:
       - h2
       - http/1.1
-  - name: " RU 17 [vless]"
+  - name: node-17-vless
     type: vless
-    server: 185.189.195.19
-    port: "443"
-    uuid: 00000000-0000-0001-0000-000000000000
-    network: tcp
+    server: leviko-us6278.shopingggg.ir
+    port: "8443"
+    uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+    network: ws
     tls: true
     udp: true
-    servername: ktbglppbcjbtwbwidu.fcloudservices.site
+    servername: freeceshi6.frii.site
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    ws-opts:
+      path: /
+      headers:
+        Host: freeceshi6.frii.site
+  - name: node-18-vless
+    type: vless
+    server: 188.114.98.0
+    port: "443"
+    uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+    network: ws
+    tls: true
+    udp: true
+    servername: freeceshi6.frii.site
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    ws-opts:
+      path: ?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+      headers:
+        Host: freeceshi6.frii.site
+  - name: node-19-vless
+    type: vless
+    server: 162.159.254.201
+    port: "443"
+    uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+    network: ws
+    tls: true
+    udp: true
+    servername: freeceshi6.frii.site
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    alpn:
+      - http/1.1
+    ws-opts:
+      path: ?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI
+      headers:
+        Host: freeceshi6.frii.site
+  - name: node-20-vless
+    type: vless
+    server: 141.193.213.20
+    port: "8443"
+    uuid: 4d8d9640-7cc7-4c55-ba54-6ce0d1709541
+    network: ws
+    tls: true
+    udp: true
+    servername: matrix.learnpodedu.com
     skip-cert-verify: true
     client-fingerprint: firefox
-    alpn:
-      - h2
-      - http/1.1
-  - name: " IN 18 [vless]"
-    type: vless
-    server: 185.67.126.88
-    port: "443"
-    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-    network: tcp
-    tls: true
-    udp: true
-    servername: kuruish.org
-    skip-cert-verify: true
-    client-fingerprint: chrome
-  - name: " HK 19 [anytls]"
-    type: anytls
-    server: 5641sdds.df6h451rh.xin
-    port: "443"
-    password: 0324fbc29561
-    sni: images.ctfassets.net
-    skip-cert-verify: true
-    client-fingerprint: chrome
-    udp: true
-  - name: " HK 20 [anytls]"
-    type: anytls
-    server: ibsdsf.df6h451rh.xin
-    port: "443"
-    password: 2902c46c8493
-    sni: docs.microsoft.com
-    skip-cert-verify: true
-    client-fingerprint: chrome
-    udp: true
+    ws-opts:
+      path: /
+      headers:
+        Host: matrix.learnpodedu.com
   - name: " TW 21 [anytls]"
     type: anytls
     server: rtifgjdr.df6h451rh.xin
@@ -205,16 +230,25 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " TW 22 [anytls]"
+  - name: " HK 22 [anytls]"
     type: anytls
-    server: a54ge.df6h451rh.xin
+    server: ibsdsf.df6h451rh.xin
     port: "443"
-    password: 0324fbc29561
+    password: 2902c46c8493
     sni: docs.microsoft.com
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " HK 23 [vmess]"
+  - name: " HK 23 [anytls]"
+    type: anytls
+    server: 5641sdds.df6h451rh.xin
+    port: "443"
+    password: 0324fbc29561
+    sni: images.ctfassets.net
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    udp: true
+  - name: " HK 24 [vmess]"
     type: vmess
     server: 162.19.192.89
     port: "16622"
@@ -227,12 +261,30 @@ proxies:
       path: /
       headers:
         Host: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
-  - name: " JP 24 [ss]"
-    type: ss
-    server: 8.209.222.150
-    port: "5555"
-    cipher: aes-256-gcm
-    password: "123456"
+  - name: node-25-vmess
+    type: vmess
+    server: 47.86.90.31
+    port: "443"
+    uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
+    alterId: "0"
+    cipher: auto
+    udp: true
+    tls: true
+    servername: bywxdhirqkjj8xaz.v.3dns.vip
+    skip-cert-verify: true
+    network: ws
+    ws-opts:
+      path: ws-vmess
+      headers:
+        Host: bywxdhirqkjj8xaz.v.3dns.vip
+  - name: " TW 26 [anytls]"
+    type: anytls
+    server: a54ge.df6h451rh.xin
+    port: "443"
+    password: 0324fbc29561
+    sni: docs.microsoft.com
+    skip-cert-verify: true
+    client-fingerprint: chrome
     udp: true
 
 proxy-groups:
@@ -251,22 +303,24 @@ proxy-groups:
       - " HK 06 [hysteria2]"
       - " US 07 [hysteria2]"
       - " KR 08 [hy2]"
-      - " KR 09 [hysteria2]"
-      - " RU 10 [hysteria2]"
-      - " CH 11 [hysteria2]"
-      - " SG 12 [hysteria2]"
-      - " HK 13 [hysteria2]"
-      - node-14-hy2
+      - " RU 09 [hysteria2]"
+      - " CH 10 [hysteria2]"
+      - " SG 11 [hysteria2]"
+      - " HK 12 [hysteria2]"
+      - node-13-hy2
+      - node-14-vless
       - " RU 15 [vless]"
       - " RU 16 [vless]"
-      - " RU 17 [vless]"
-      - " IN 18 [vless]"
-      - " HK 19 [anytls]"
-      - " HK 20 [anytls]"
+      - node-17-vless
+      - node-18-vless
+      - node-19-vless
+      - node-20-vless
       - " TW 21 [anytls]"
-      - " TW 22 [anytls]"
-      - " HK 23 [vmess]"
-      - " JP 24 [ss]"
+      - " HK 22 [anytls]"
+      - " HK 23 [anytls]"
+      - " HK 24 [vmess]"
+      - node-25-vmess
+      - " TW 26 [anytls]"
   - name: FALLBACK
     type: fallback
     url: 'https://www.gstatic.com/generate_204'
@@ -281,22 +335,24 @@ proxy-groups:
       - " HK 06 [hysteria2]"
       - " US 07 [hysteria2]"
       - " KR 08 [hy2]"
-      - " KR 09 [hysteria2]"
-      - " RU 10 [hysteria2]"
-      - " CH 11 [hysteria2]"
-      - " SG 12 [hysteria2]"
-      - " HK 13 [hysteria2]"
-      - node-14-hy2
+      - " RU 09 [hysteria2]"
+      - " CH 10 [hysteria2]"
+      - " SG 11 [hysteria2]"
+      - " HK 12 [hysteria2]"
+      - node-13-hy2
+      - node-14-vless
       - " RU 15 [vless]"
       - " RU 16 [vless]"
-      - " RU 17 [vless]"
-      - " IN 18 [vless]"
-      - " HK 19 [anytls]"
-      - " HK 20 [anytls]"
+      - node-17-vless
+      - node-18-vless
+      - node-19-vless
+      - node-20-vless
       - " TW 21 [anytls]"
-      - " TW 22 [anytls]"
-      - " HK 23 [vmess]"
-      - " JP 24 [ss]"
+      - " HK 22 [anytls]"
+      - " HK 23 [anytls]"
+      - " HK 24 [vmess]"
+      - node-25-vmess
+      - " TW 26 [anytls]"
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT
