@@ -115,7 +115,18 @@ proxies:
     udp: true
     obfs: salamander
     obfs-password: 309502c4a8df10b46fb976d4a8c43f42
-  - name: " RU 14 [vless]"
+  - name: node-14-vless
+    type: vless
+    server: 136.148.83.69
+    port: "443"
+    uuid: 666821a2-5c3d-0001-a56f-5a3a562d7324
+    network: tcp
+    tls: true
+    udp: true
+    servername: szqbx-ru-77dc.my-fade.cloud
+    skip-cert-verify: true
+    client-fingerprint: chrome
+  - name: " RU 15 [vless]"
     type: vless
     server: 212.41.28.104
     port: "443"
@@ -129,7 +140,7 @@ proxies:
     alpn:
       - h2
       - http/1.1
-  - name: " RU 15 [vless]"
+  - name: " RU 16 [vless]"
     type: vless
     server: 81.163.22.114
     port: "443"
@@ -140,7 +151,7 @@ proxies:
     servername: oecxdhvdfbmwptoldi.fcloudservices.lat
     skip-cert-verify: true
     client-fingerprint: chrome
-  - name: " RU 16 [vless]"
+  - name: " RU 17 [vless]"
     type: vless
     server: 136.148.83.71
     port: "443"
@@ -151,7 +162,7 @@ proxies:
     servername: wccfu-ru-79dc.my-fade.cloud
     skip-cert-verify: true
     client-fingerprint: qq
-  - name: " FI 17 [vless]"
+  - name: " FI 18 [vless]"
     type: vless
     server: c3f5cb9e.fi23.h1clayd.shop
     port: "443"
@@ -165,21 +176,39 @@ proxies:
       short-id: aaf5efcafe9a1b1e
     servername: c3f5cb9e.fi23.h1clayd.shop
     client-fingerprint: firefox
-  - name: node-18-vless
+  - name: node-19-vless
     type: vless
-    server: 169.40.42.168
-    port: "443"
-    uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-    network: tcp
+    server: 172.64.154.113
+    port: "8443"
+    uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+    network: ws
     tls: true
     udp: true
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-      short-id: c39cc7310a
-    servername: yahoo.com
+    servername: freeceshi6.frii.site
+    skip-cert-verify: true
     client-fingerprint: chrome
-  - name: " TW 19 [anytls]"
+    ws-opts:
+      path: proxyip=ProxyIP.JP.CMLiussss.net?ed
+      headers:
+        Host: freeceshi6.frii.site
+  - name: node-20-vless
+    type: vless
+    server: 188.114.98.0
+    port: "443"
+    uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+    network: ws
+    tls: true
+    udp: true
+    servername: freeceshi6.frii.site
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    alpn:
+      - http/1.1
+    ws-opts:
+      path: ?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+      headers:
+        Host: freeceshi6.frii.site
+  - name: " TW 21 [anytls]"
     type: anytls
     server: rtifgjdr.df6h451rh.xin
     port: "443"
@@ -188,7 +217,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " TW 20 [anytls]"
+  - name: " TW 22 [anytls]"
     type: anytls
     server: a54ge.df6h451rh.xin
     port: "443"
@@ -197,7 +226,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " HK 21 [anytls]"
+  - name: " HK 23 [anytls]"
     type: anytls
     server: ibsdsf.df6h451rh.xin
     port: "443"
@@ -206,7 +235,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " HK 22 [anytls]"
+  - name: " HK 24 [anytls]"
     type: anytls
     server: 5641sdds.df6h451rh.xin
     port: "443"
@@ -215,7 +244,14 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " US 23 [anytls]"
+  - name: node-25-ss
+    type: ss
+    server: 198.98.53.130
+    port: "443"
+    cipher: chacha20-ietf-poly1305
+    password: eDfN7SODQceIOmIAbtJJtK
+    udp: true
+  - name: " US 26 [anytls]"
     type: anytls
     server: signal.lovehk.xyz
     port: "443"
@@ -224,7 +260,7 @@ proxies:
     skip-cert-verify: false
     client-fingerprint: chrome
     udp: true
-  - name: node-24-vmess
+  - name: node-27-vmess
     type: vmess
     server: 156.245.232.239
     port: "35043"
@@ -235,6 +271,13 @@ proxies:
     network: ws
     ws-opts:
       path: /
+  - name: node-28-ss
+    type: ss
+    server: 211.233.33.228
+    port: "8388"
+    cipher: aes-256-gcm
+    password: qpowi_vip_tunnel_2026_secure
+    udp: true
 
 proxy-groups:
   - name: AUTO
@@ -257,17 +300,21 @@ proxy-groups:
       - " KR 11 [hy2]"
       - " HK 12 [hysteria2]"
       - " SG 13 [hysteria2]"
-      - " RU 14 [vless]"
+      - node-14-vless
       - " RU 15 [vless]"
       - " RU 16 [vless]"
-      - " FI 17 [vless]"
-      - node-18-vless
-      - " TW 19 [anytls]"
-      - " TW 20 [anytls]"
-      - " HK 21 [anytls]"
-      - " HK 22 [anytls]"
-      - " US 23 [anytls]"
-      - node-24-vmess
+      - " RU 17 [vless]"
+      - " FI 18 [vless]"
+      - node-19-vless
+      - node-20-vless
+      - " TW 21 [anytls]"
+      - " TW 22 [anytls]"
+      - " HK 23 [anytls]"
+      - " HK 24 [anytls]"
+      - node-25-ss
+      - " US 26 [anytls]"
+      - node-27-vmess
+      - node-28-ss
   - name: FALLBACK
     type: fallback
     url: 'https://www.gstatic.com/generate_204'
@@ -287,17 +334,21 @@ proxy-groups:
       - " KR 11 [hy2]"
       - " HK 12 [hysteria2]"
       - " SG 13 [hysteria2]"
-      - " RU 14 [vless]"
+      - node-14-vless
       - " RU 15 [vless]"
       - " RU 16 [vless]"
-      - " FI 17 [vless]"
-      - node-18-vless
-      - " TW 19 [anytls]"
-      - " TW 20 [anytls]"
-      - " HK 21 [anytls]"
-      - " HK 22 [anytls]"
-      - " US 23 [anytls]"
-      - node-24-vmess
+      - " RU 17 [vless]"
+      - " FI 18 [vless]"
+      - node-19-vless
+      - node-20-vless
+      - " TW 21 [anytls]"
+      - " TW 22 [anytls]"
+      - " HK 23 [anytls]"
+      - " HK 24 [anytls]"
+      - node-25-ss
+      - " US 26 [anytls]"
+      - node-27-vmess
+      - node-28-ss
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT
