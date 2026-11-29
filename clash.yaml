@@ -196,24 +196,49 @@ proxies:
     alpn:
       - h2
       - http/1.1
-  - name: " US 21 [vless]"
+  - name: node-21-vless
     type: vless
-    server: 162.159.249.92
-    port: "443"
-    uuid: 00c82fcb-2c67-465d-8432-6743a1593efa
+    server: 172.64.154.113
+    port: "8443"
+    uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
     network: ws
     tls: true
     udp: true
-    servername: DD-xx.PAGES.DEV
+    servername: freeceshi6.frii.site
     skip-cert-verify: true
-    client-fingerprint: firefox
-    alpn:
-      - http/1.1
+    client-fingerprint: chrome
     ws-opts:
-      path: ?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+      path: ?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
       headers:
-        Host: dd-xx.pages.dev
-  - name: " HK 22 [anytls]"
+        Host: freeceshi6.frii.site
+  - name: node-22-vless
+    type: vless
+    server: 172.64.154.113
+    port: "8443"
+    uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+    network: ws
+    tls: true
+    udp: true
+    servername: freeceshi6.frii.site
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    ws-opts:
+      path: proxyip=ProxyIP.JP.CMLiussss.net?ed
+      headers:
+        Host: freeceshi6.frii.site
+  - name: node-23-vless
+    type: vless
+    server: 170.114.45.6
+    port: "80"
+    uuid: 9ce32242-557a-4d18-864d-c9c385b3dfa4
+    network: ws
+    tls: false
+    udp: true
+    ws-opts:
+      path: /
+      headers:
+        Host: matrix.learnpodedu.com
+  - name: " HK 24 [anytls]"
     type: anytls
     server: ibsdsf.df6h451rh.xin
     port: "443"
@@ -222,7 +247,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " US 23 [anytls]"
+  - name: " US 25 [anytls]"
     type: anytls
     server: signal.lovehk.xyz
     port: "443"
@@ -231,16 +256,7 @@ proxies:
     skip-cert-verify: false
     client-fingerprint: chrome
     udp: true
-  - name: " HK 24 [anytls]"
-    type: anytls
-    server: 5641sdds.df6h451rh.xin
-    port: "443"
-    password: 0324fbc29561
-    sni: images.ctfassets.net
-    skip-cert-verify: true
-    client-fingerprint: chrome
-    udp: true
-  - name: " TW 25 [anytls]"
+  - name: " TW 26 [anytls]"
     type: anytls
     server: a54ge.df6h451rh.xin
     port: "443"
@@ -249,14 +265,21 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " JP 26 [ss]"
+  - name: node-27-ss
+    type: ss
+    server: 47.91.29.60
+    port: "5555"
+    cipher: aes-256-gcm
+    password: "123456"
+    udp: true
+  - name: " JP 28 [ss]"
     type: ss
     server: 8.216.3.160
     port: "5555"
     cipher: aes-256-gcm
     password: "123456"
     udp: true
-  - name: " TW 27 [anytls]"
+  - name: " TW 29 [anytls]"
     type: anytls
     server: theme.lovehk.xyz
     port: "443"
@@ -265,38 +288,37 @@ proxies:
     skip-cert-verify: false
     client-fingerprint: chrome
     udp: true
-  - name: " JP 28 [ss]"
+  - name: " JP 30 [ss]"
     type: ss
     server: 47.74.49.154
     port: "5555"
     cipher: aes-256-gcm
     password: "123456"
     udp: true
-  - name: node-29-ss
-    type: ss
-    server: s23.fusetea.ir
-    port: "2089"
-    cipher: chacha20-ietf-poly1305
-    password: R02KmzzSD7PeZ_DosF87xZ7zIn8jLtyP
-    udp: true
-  - name: node-30-ss
+  - name: node-31-ss
     type: ss
     server: 8.216.9.154
     port: "5555"
     cipher: aes-256-gcm
     password: "123456"
     udp: true
-  - name: node-31-vmess
-    type: vmess
-    server: dog-us.kunlun01dns.com
-    port: "21012"
-    uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
-    alterId: "0"
-    cipher: auto
-    udp: true
   - name: node-32-ss
     type: ss
     server: 8.216.17.189
+    port: "5555"
+    cipher: aes-256-gcm
+    password: "123456"
+    udp: true
+  - name: node-33-ss
+    type: ss
+    server: 8.209.245.25
+    port: "5555"
+    cipher: aes-256-gcm
+    password: "123456"
+    udp: true
+  - name: node-34-ss
+    type: ss
+    server: 47.245.42.226
     port: "5555"
     cipher: aes-256-gcm
     password: "123456"
@@ -330,18 +352,20 @@ proxy-groups:
       - " RU 18 [vless]"
       - " RU 19 [vless]"
       - " RU 20 [vless]"
-      - " US 21 [vless]"
-      - " HK 22 [anytls]"
-      - " US 23 [anytls]"
+      - node-21-vless
+      - node-22-vless
+      - node-23-vless
       - " HK 24 [anytls]"
-      - " TW 25 [anytls]"
-      - " JP 26 [ss]"
-      - " TW 27 [anytls]"
+      - " US 25 [anytls]"
+      - " TW 26 [anytls]"
+      - node-27-ss
       - " JP 28 [ss]"
-      - node-29-ss
-      - node-30-ss
-      - node-31-vmess
+      - " TW 29 [anytls]"
+      - " JP 30 [ss]"
+      - node-31-ss
       - node-32-ss
+      - node-33-ss
+      - node-34-ss
   - name: FALLBACK
     type: fallback
     url: 'https://www.gstatic.com/generate_204'
@@ -368,18 +392,20 @@ proxy-groups:
       - " RU 18 [vless]"
       - " RU 19 [vless]"
       - " RU 20 [vless]"
-      - " US 21 [vless]"
-      - " HK 22 [anytls]"
-      - " US 23 [anytls]"
+      - node-21-vless
+      - node-22-vless
+      - node-23-vless
       - " HK 24 [anytls]"
-      - " TW 25 [anytls]"
-      - " JP 26 [ss]"
-      - " TW 27 [anytls]"
+      - " US 25 [anytls]"
+      - " TW 26 [anytls]"
+      - node-27-ss
       - " JP 28 [ss]"
-      - node-29-ss
-      - node-30-ss
-      - node-31-vmess
+      - " TW 29 [anytls]"
+      - " JP 30 [ss]"
+      - node-31-ss
       - node-32-ss
+      - node-33-ss
+      - node-34-ss
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT
