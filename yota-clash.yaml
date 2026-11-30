@@ -5,7 +5,35 @@ log-level: info
 ipv6: false
 
 proxies:
-  - name: " FI 01 [vless]"
+  - name: node-01-vless
+    type: vless
+    server: 185.134.203.106
+    port: "443"
+    uuid: cfa7fab8-9aef-4291-b4a2-9b0fd464457a
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+      short-id: db04ce8bdb8900f1
+    servername: 1.3.3.7
+    client-fingerprint: firefox
+  - name: " FI 02 [vless]"
+    type: vless
+    server: 45.15.161.5
+    port: "443"
+    uuid: 018cc321-b683-400c-84df-9f94fc14e44f
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: IPe3TKJ84tWTMFnJH2ZtO93O_F548wzGKcs2Q00aCn4
+      short-id: aaf5efcafe9a1b1e
+    servername: c3f5cb9e.fi23.h1clayd.shop
+    client-fingerprint: firefox
+  - name: " FI 03 [vless]"
     type: vless
     server: c3f5cb9e.fi23.h1clayd.shop
     port: "443"
@@ -19,25 +47,112 @@ proxies:
       short-id: aaf5efcafe9a1b1e
     servername: c3f5cb9e.fi23.h1clayd.shop
     client-fingerprint: firefox
-  - name: " HK 02 [anytls]"
-    type: anytls
-    server: 5641sdds.df6h451rh.xin
-    port: "443"
-    password: 0324fbc29561
-    sni: images.ctfassets.net
+  - name: node-04-vless
+    type: vless
+    server: ws.dhafhdtjdti.site
+    port: "2053"
+    uuid: 9f749472-c636-4c5a-af51-7f8feefaac81
+    network: ws
+    tls: true
+    udp: true
+    servername: ws.dhafhdtjdti.site
     skip-cert-verify: true
     client-fingerprint: chrome
-    udp: true
-  - name: node-03-anytls
-    type: anytls
-    server: mfjh645drfj1dr6j5.df6h451rh.xin
+    ws-opts:
+      path: /
+  - name: node-05-vless
+    type: vless
+    server: leviko-us4350.shopingggg.ir
     port: "443"
-    password: 0324fbc29561
-    sni: px.ads.linkedin.com
+    uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+    network: ws
+    tls: true
+    udp: true
+    servername: freeceshi6.frii.site
     skip-cert-verify: true
     client-fingerprint: chrome
+    alpn:
+      - http/1.1
+    ws-opts:
+      path: proxyip
+      headers:
+        Host: freeceshi6.frii.site
+  - name: node-06-vless
+    type: vless
+    server: 176.123.162.16
+    port: "443"
+    uuid: 1daae214-7786-571c-a6d4-3bc121d16bb8
+    network: tcp
+    tls: true
     udp: true
-  - name: " HK 04 [anytls]"
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: 6JPjorFNHT35zrmjeISoPcTzhvmOv2HhxcTUNqGHMhU
+      short-id: ff8a8db4
+    servername: ozon.ru
+    client-fingerprint: qq
+  - name: node-07-vless
+    type: vless
+    server: izhevsk.autorazbor.org
+    port: "443"
+    uuid: 9210aa8d-dd42-41c3-b7ca-e03828bd1760
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: XNfikFybWtjJjWU7-QBGrr-D9YUW0uSK_sR7mDDUmRU
+      short-id: 6ba85179
+    servername: izhevsk.autorazbor.org
+    client-fingerprint: firefox
+  - name: node-08-vless
+    type: vless
+    server: 162.159.254.201
+    port: "443"
+    uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+    network: ws
+    tls: true
+    udp: true
+    servername: freeceshi6.frii.site
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    alpn:
+      - http/1.1
+    ws-opts:
+      path: ?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI
+      headers:
+        Host: freeceshi6.frii.site
+  - name: node-09-vless
+    type: vless
+    server: n.polar-tram.online
+    port: "41222"
+    uuid: 8fb93aa2-3d42-5781-b198-aca8a2eafef2
+    network: tcp
+    tls: true
+    udp: true
+    reality-opts:
+      public-key: NNT_0Ls62gRGBG3ohpNKiWpLxF6-EXKawMsDQe7mZgg
+      short-id: 9c0a9eaa94e8bb22
+    servername: sso.passport.yandex.ru
+    client-fingerprint: firefox
+  - name: node-10-vless
+    type: vless
+    server: 141.193.213.20
+    port: "8443"
+    uuid: 4d8d9640-7cc7-4c55-ba54-6ce0d1709541
+    network: ws
+    tls: true
+    udp: true
+    servername: matrix.learnpodedu.com
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    alpn:
+      - h3
+    ws-opts:
+      path: /
+      headers:
+        Host: matrix.learnpodedu.com
+  - name: node-11-anytls
     type: anytls
     server: ibsdsf.df6h451rh.xin
     port: "443"
@@ -46,7 +161,24 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " TW 05 [anytls]"
+  - name: node-12-anytls
+    type: anytls
+    server: rtifgjdr.df6h451rh.xin
+    port: "443"
+    password: 2902c46c8493
+    sni: docs.microsoft.com
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    udp: true
+  - name: " US 13 [hysteria2]"
+    type: hysteria2
+    server: 23.237.193.210
+    port: "8444"
+    password: 2394e300-ebf5-11f1-b313-1b16cabe5eff
+    sni: apkaz-1.bosx.net
+    skip-cert-verify: false
+    udp: true
+  - name: node-14-anytls
     type: anytls
     server: er8u54dh.df6h451rh.xin
     port: "443"
@@ -55,14 +187,31 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: node-06-anytls
+  - name: node-15-anytls
     type: anytls
-    server: sdf65h46wr.df6h451rh.xin
+    server: rtifgjdr.df6h451rh.xin
     port: "443"
-    password: 0324fbc29561
-    sni: sdf65h46wr.df6h451rh.xin
+    password: 2902c46c8493
+    sni: rtifgjdr.df6h451rh.xin
     skip-cert-verify: true
     client-fingerprint: chrome
+    udp: true
+  - name: node-16-anytls
+    type: anytls
+    server: 5641sdds.df6h451rh.xin
+    port: "443"
+    password: 0324fbc29561
+    sni: images.ctfassets.net
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    udp: true
+  - name: " CZ 17 [hysteria2]"
+    type: hysteria2
+    server: 66.90.110.84
+    port: "48263"
+    password: 2394e300-ebf5-11f1-b313-1b16cabe5eff
+    sni: c6ytl9iep497.bosfiles.net
+    skip-cert-verify: false
     udp: true
 
 proxy-groups:
@@ -73,24 +222,46 @@ proxy-groups:
     tolerance: 80
     lazy: false
     proxies:
-      - " FI 01 [vless]"
-      - " HK 02 [anytls]"
-      - node-03-anytls
-      - " HK 04 [anytls]"
-      - " TW 05 [anytls]"
-      - node-06-anytls
+      - node-01-vless
+      - " FI 02 [vless]"
+      - " FI 03 [vless]"
+      - node-04-vless
+      - node-05-vless
+      - node-06-vless
+      - node-07-vless
+      - node-08-vless
+      - node-09-vless
+      - node-10-vless
+      - node-11-anytls
+      - node-12-anytls
+      - " US 13 [hysteria2]"
+      - node-14-anytls
+      - node-15-anytls
+      - node-16-anytls
+      - " CZ 17 [hysteria2]"
   - name: FALLBACK
     type: fallback
     url: 'https://www.gstatic.com/generate_204'
     interval: 120
     proxies:
       - AUTO
-      - " FI 01 [vless]"
-      - " HK 02 [anytls]"
-      - node-03-anytls
-      - " HK 04 [anytls]"
-      - " TW 05 [anytls]"
-      - node-06-anytls
+      - node-01-vless
+      - " FI 02 [vless]"
+      - " FI 03 [vless]"
+      - node-04-vless
+      - node-05-vless
+      - node-06-vless
+      - node-07-vless
+      - node-08-vless
+      - node-09-vless
+      - node-10-vless
+      - node-11-anytls
+      - node-12-anytls
+      - " US 13 [hysteria2]"
+      - node-14-anytls
+      - node-15-anytls
+      - node-16-anytls
+      - " CZ 17 [hysteria2]"
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT
