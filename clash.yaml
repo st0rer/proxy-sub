@@ -113,6 +113,31 @@ proxies:
       grpc-service-name: grpc
   - name: node-13-vless
     type: vless
+    server: 212.41.28.104
+    port: "443"
+    uuid: 00000000-0000-0001-0000-000000000000
+    network: tcp
+    tls: true
+    udp: true
+    servername: akzvjfpucditncujua.fcloudservices.site
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    alpn:
+      - h2
+      - http/1.1
+  - name: node-14-vless
+    type: vless
+    server: 136.148.83.70
+    port: "443"
+    uuid: 00000000-0000-0001-0000-000000000000
+    network: tcp
+    tls: true
+    udp: true
+    servername: aszbk-ru-78dc.my-fade.cloud
+    skip-cert-verify: true
+    client-fingerprint: chrome
+  - name: node-15-vless
+    type: vless
     server: 196.196.204.137
     port: "443"
     uuid: 26843758-24de-4f76-b5d0-624038e353c4
@@ -124,7 +149,7 @@ proxies:
       short-id: e572b6579ea525d4
     servername: 71b840t.de7.h1clayd.click
     client-fingerprint: firefox
-  - name: node-14-vless
+  - name: node-16-vless
     type: vless
     server: 87.120.252.67
     port: "443"
@@ -137,7 +162,7 @@ proxies:
       public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
     servername: www.worldoftanks.com
     client-fingerprint: firefox
-  - name: " NL 15 [vless]"
+  - name: " NL 17 [vless]"
     type: vless
     server: 141.193.213.21
     port: "8443"
@@ -152,7 +177,7 @@ proxies:
       path: free-server.techsonic.dev?ed
       headers:
         Host: free-server.techsonic.dev
-  - name: node-16-vless
+  - name: node-18-vless
     type: vless
     server: 78.159.240.11
     port: "445"
@@ -166,7 +191,7 @@ proxies:
     client-fingerprint: chrome
     grpc-opts:
       grpc-service-name: grpc
-  - name: node-17-vless
+  - name: node-19-vless
     type: vless
     server: xssite.webredirect.org
     port: "443"
@@ -179,7 +204,7 @@ proxies:
     client-fingerprint: random
     grpc-opts:
       grpc-service-name: grpc-ru
-  - name: node-18-vless
+  - name: node-20-vless
     type: vless
     server: 141.193.213.21
     port: "8443"
@@ -194,7 +219,7 @@ proxies:
       path: free-server.techsonic.dev
       headers:
         Host: free-server.techsonic.dev
-  - name: node-19-vless
+  - name: node-21-vless
     type: vless
     server: 5.23.53.44
     port: "443"
@@ -209,7 +234,7 @@ proxies:
       - http/1.1
     ws-opts:
       path: /
-  - name: node-20-vless
+  - name: node-22-vless
     type: vless
     server: 83.143.112.79
     port: "443"
@@ -223,7 +248,34 @@ proxies:
       short-id: c9899c71959d69e4
     servername: lesson10.schoolpizorbz.xyz
     client-fingerprint: firefox
-  - name: " TW 21 [anytls]"
+  - name: node-23-vless
+    type: vless
+    server: 169.40.42.202
+    port: "443"
+    uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+      short-id: c39cc7310a
+    servername: yahoo.com
+    client-fingerprint: ios
+  - name: node-24-vless
+    type: vless
+    server: hiccuped-tacos.sports-streams.org
+    port: "443"
+    uuid: dc1ae017-2aba-41bb-9395-fd0cce5bbfe6
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+    servername: www.gr-cdn.com
+    client-fingerprint: chrome
+  - name: " TW 25 [anytls]"
     type: anytls
     server: rtifgjdr.df6h451rh.xin
     port: "443"
@@ -232,7 +284,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: node-22-vmess
+  - name: node-26-vmess
     type: vmess
     server: sg-vm.5577472.xyz
     port: "443"
@@ -246,14 +298,14 @@ proxies:
     network: ws
     ws-opts:
       path: vmess-argo
-  - name: node-23-ss
+  - name: node-27-ss
     type: ss
     server: 8.216.18.189
     port: "5555"
     cipher: aes-256-gcm
     password: "123456"
     udp: true
-  - name: " MX 24 [vmess]"
+  - name: " MX 28 [vmess]"
     type: vmess
     server: 38.60.224.173
     port: "32153"
@@ -261,28 +313,21 @@ proxies:
     alterId: "0"
     cipher: auto
     udp: true
-  - name: " KR 25 [ss]"
+  - name: " KR 29 [ss]"
     type: ss
     server: 211.233.33.228
     port: "8388"
     cipher: aes-256-gcm
     password: qpowi_vip_tunnel_2026_secure
     udp: true
-  - name: node-26-ss
+  - name: node-30-ss
     type: ss
     server: 198.98.53.130
     port: "443"
     cipher: chacha20-ietf-poly1305
     password: eDfN7SODQceIOmIAbtJJtK
     udp: true
-  - name: node-27-ss
-    type: ss
-    server: 8.216.16.98
-    port: "5555"
-    cipher: aes-256-gcm
-    password: "123456"
-    udp: true
-  - name: node-28-vmess
+  - name: node-31-vmess
     type: vmess
     server: 120.48.133.162
     port: "10086"
@@ -293,6 +338,36 @@ proxies:
     network: ws
     ws-opts:
       path: /
+  - name: node-32-ss
+    type: ss
+    server: 8.216.3.160
+    port: "5555"
+    cipher: aes-256-gcm
+    password: "123456"
+    udp: true
+  - name: node-33-ss
+    type: ss
+    server: 8.216.11.25
+    port: "5555"
+    cipher: aes-256-gcm
+    password: "123456"
+    udp: true
+  - name: node-34-vmess
+    type: vmess
+    server: 104.18.42.163
+    port: "443"
+    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    alterId: "0"
+    cipher: auto
+    udp: true
+    tls: true
+    servername: guanwang.awsno.com
+    skip-cert-verify: true
+    network: ws
+    ws-opts:
+      path: hls/cctv5phd.m3u8
+      headers:
+        Host: guanwang.awsno.com
 
 proxy-groups:
   - name: AUTO
@@ -316,20 +391,26 @@ proxy-groups:
       - node-12-vless
       - node-13-vless
       - node-14-vless
-      - " NL 15 [vless]"
+      - node-15-vless
       - node-16-vless
-      - node-17-vless
+      - " NL 17 [vless]"
       - node-18-vless
       - node-19-vless
       - node-20-vless
-      - " TW 21 [anytls]"
-      - node-22-vmess
-      - node-23-ss
-      - " MX 24 [vmess]"
-      - " KR 25 [ss]"
-      - node-26-ss
+      - node-21-vless
+      - node-22-vless
+      - node-23-vless
+      - node-24-vless
+      - " TW 25 [anytls]"
+      - node-26-vmess
       - node-27-ss
-      - node-28-vmess
+      - " MX 28 [vmess]"
+      - " KR 29 [ss]"
+      - node-30-ss
+      - node-31-vmess
+      - node-32-ss
+      - node-33-ss
+      - node-34-vmess
   - name: FALLBACK
     type: fallback
     url: 'https://www.gstatic.com/generate_204'
@@ -350,20 +431,26 @@ proxy-groups:
       - node-12-vless
       - node-13-vless
       - node-14-vless
-      - " NL 15 [vless]"
+      - node-15-vless
       - node-16-vless
-      - node-17-vless
+      - " NL 17 [vless]"
       - node-18-vless
       - node-19-vless
       - node-20-vless
-      - " TW 21 [anytls]"
-      - node-22-vmess
-      - node-23-ss
-      - " MX 24 [vmess]"
-      - " KR 25 [ss]"
-      - node-26-ss
+      - node-21-vless
+      - node-22-vless
+      - node-23-vless
+      - node-24-vless
+      - " TW 25 [anytls]"
+      - node-26-vmess
       - node-27-ss
-      - node-28-vmess
+      - " MX 28 [vmess]"
+      - " KR 29 [ss]"
+      - node-30-ss
+      - node-31-vmess
+      - node-32-ss
+      - node-33-ss
+      - node-34-vmess
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT
