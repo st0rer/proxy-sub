@@ -5,41 +5,23 @@ log-level: info
 ipv6: false
 
 proxies:
-  - name: " DE 01 [hy2]"
+  - name: " FI 01 [hy2]"
     type: hysteria2
-    server: uk-tube-01.stre4m.net
-    port: "13337"
-    password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-    sni: 127.0.0.1
+    server: 92.242.165.141
+    port: "8443"
+    password: b84969fc-0d7d-428e-ac67-68feccfa2559
+    sni: speedtestmark.com
+    skip-cert-verify: false
+    udp: true
+  - name: " US 02 [hy2]"
+    type: hysteria2
+    server: 38.76.150.108
+    port: "36712"
+    password: AIcYjw5Oc9Rrrr9SGDUBbBIC
+    sni: 38.76.150.108
     skip-cert-verify: true
     udp: true
-  - name: " DE 02 [hy2]"
-    type: hysteria2
-    server: 128.254.186.146
-    port: "13337"
-    password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-    sni: "off"
-    skip-cert-verify: true
-    udp: true
-  - name: " HK 03 [hysteria2]"
-    type: hysteria2
-    server: 152.32.254.68
-    port: "5010"
-    password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
-    sni: 127.0.0.1
-    skip-cert-verify: true
-    udp: true
-    obfs: salamander
-    obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
-  - name: " DE 04 [hy2]"
-    type: hysteria2
-    server: 128.254.186.80
-    port: "13337"
-    password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-    sni: uk-tube-01.stre4m.net
-    skip-cert-verify: true
-    udp: true
-  - name: " US 05 [hy2]"
+  - name: " US 03 [hy2]"
     type: hysteria2
     server: 38.76.150.108
     port: "36712"
@@ -47,7 +29,47 @@ proxies:
     sni: "off"
     skip-cert-verify: true
     udp: true
-  - name: " HK 06 [hysteria2]"
+  - name: " US 04 [hy2]"
+    type: hysteria2
+    server: 144.34.151.116
+    port: "8443"
+    password: WwoVPdcJTkVjpAGwDMXG6F
+    sni: 144.34.151.116.nip.io
+    skip-cert-verify: false
+    udp: true
+  - name: " SG 05 [hy2]"
+    type: hysteria2
+    server: 138.2.73.238
+    port: "50160"
+    password: f87376e17da040ed04c9665ce8972930
+    sni: "off"
+    skip-cert-verify: true
+    udp: true
+  - name: " KR 06 [hy2]"
+    type: hysteria2
+    server: 132.226.226.189
+    port: "50160"
+    password: 1671a252e2a97dc2bda4e515475931da
+    sni: www.bing.com
+    skip-cert-verify: true
+    udp: true
+  - name: " KR 07 [hysteria2]"
+    type: hysteria2
+    server: 150-230-252-217.liao.kdns.fr
+    port: "50160"
+    password: 9cfc9458e48c028ec03ff86ebc71c744
+    sni: 150-230-252-217.liao.kdns.fr
+    skip-cert-verify: true
+    udp: true
+  - name: " KR 08 [hy2]"
+    type: hysteria2
+    server: 150-230-252-217.liao.kdns.fr
+    port: "50160"
+    password: 9cfc9458e48c028ec03ff86ebc71c744
+    sni: 127.0.0.1
+    skip-cert-verify: true
+    udp: true
+  - name: " HK 09 [hy2]"
     type: hysteria2
     server: 152.32.254.68
     port: "5010"
@@ -57,240 +79,67 @@ proxies:
     udp: true
     obfs: salamander
     obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
-  - name: " US 07 [hy2]"
+  - name: " HK 10 [hysteria2]"
     type: hysteria2
-    server: 38.76.150.108
-    port: "36712"
-    password: AIcYjw5Oc9Rrrr9SGDUBbBIC
-    sni: 38.76.150.108
+    server: 152.32.254.68
+    port: "5010"
+    password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
+    sni: 127.0.0.1
     skip-cert-verify: true
     udp: true
-  - name: " JP 08 [hy2]"
+    obfs: salamander
+    obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
+  - name: " US 11 [hy2]"
     type: hysteria2
-    server: 129.225.181.46
-    port: "8443"
-    password: oracle_hy2_pass_2026
-    sni: bing.com
-    skip-cert-verify: true
-    udp: true
-  - name: " JP 09 [hy2]"
-    type: hysteria2
-    server: 129.225.181.46
-    port: "8443"
-    password: oracle_hy2_pass_2026
-    sni: 129.225.181.46
-    skip-cert-verify: true
-    udp: true
-  - name: " NL 10 [hy2]"
-    type: hysteria2
-    server: 171.22.183.158
-    port: "42848"
-    password: 04920673-035c-410d-94e4-5b1469d3fb6f
-    sni: 171.22.183.158
+    server: 185.180.18.95
+    port: "18443"
+    password: y2eOo5BA-G6amdKYjc7dh7ai
+    sni: 131.143.181.81.nip.io
     skip-cert-verify: false
     udp: true
-  - name: " NL 11 [hy2]"
+  - name: " US 12 [hy2]"
     type: hysteria2
-    server: 91.211.27.231
-    port: "42848"
-    password: 04920673-035c-410d-94e4-5b1469d3fb6f
-    sni: 91.211.27.231
+    server: 144.34.151.116
+    port: "8444"
+    password: uTR2m8sjgQVozx2YIZWTcUvfIsA56kfA
+    sni: 144.34.151.116.nip.io
     skip-cert-verify: false
     udp: true
-  - name: " KR 12 [hy2]"
+  - name: " HK 13 [hysteria2]"
     type: hysteria2
-    server: 132.226.226.189
-    port: "50160"
-    password: 1671a252e2a97dc2bda4e515475931da
-    sni: 132.226.226.189
-    skip-cert-verify: true
-    udp: true
-  - name: " DE 13 [hy2]"
-    type: hysteria2
-    server: 171.22.138.4
-    port: "8449"
-    password: fb721937-6284-4892-9cbd-c3ba2cb66b4a
-    sni: 171-22-138-4.sslip.io
-    skip-cert-verify: false
-    udp: true
-  - name: " KR 14 [hy2]"
-    type: hysteria2
-    server: 152.70.237.123
-    port: "2053"
-    password: maintell
-    sni: 152.70.237.123
-    skip-cert-verify: true
-    udp: true
-  - name: " KR 15 [hy2]"
-    type: hysteria2
-    server: 132.226.226.189
-    port: "50160"
-    password: 1671a252e2a97dc2bda4e515475931da
-    sni: www.bing.com
-    skip-cert-verify: true
-    udp: true
-  - name: " SG 16 [hy2]"
-    type: hysteria2
-    server: 138.2.73.238
-    port: "50160"
-    password: f87376e17da040ed04c9665ce8972930
-    sni: 138.2.73.238
-    skip-cert-verify: true
-    udp: true
-  - name: " FI 17 [hy2]"
-    type: hysteria2
-    server: 171.22.138.6
-    port: "8443"
-    password: fb721937-6284-4892-9cbd-c3ba2cb66b4a
-    sni: 171-22-138-6.sslip.io
-    skip-cert-verify: false
-    udp: true
-  - name: " CH 18 [hy2]"
-    type: hysteria2
-    server: 140.238.213.114
-    port: "50160"
-    password: 84a506ca5aca505696a454d828420b3f
-    sni: 140.238.213.114
-    skip-cert-verify: true
-    udp: true
-  - name: node-19-hysteria2
-    type: hysteria2
-    server: 150-230-252-217.liao.kdns.fr
-    port: "50160"
-    password: 9cfc9458e48c028ec03ff86ebc71c744
-    sni: 150-230-252-217.liao.kdns.fr
-    skip-cert-verify: true
-    udp: true
-  - name: " KR 20 [hy2]"
-    type: hysteria2
-    server: 150-230-252-217.liao.kdns.fr
-    port: "50160"
-    password: 9cfc9458e48c028ec03ff86ebc71c744
-    sni: 150-230-252-217.liao.kdns.fr
-    skip-cert-verify: true
-    udp: true
-  - name: " SG 21 [hy2]"
-    type: hysteria2
-    server: 138.2.73.238
-    port: "50160"
-    password: f87376e17da040ed04c9665ce8972930
-    sni: www.bing.com
-    skip-cert-verify: true
-    udp: true
-  - name: " US 22 [hy2]"
-    type: hysteria2
-    server: 198.247.124.187
-    port: "23456"
-    password: dongtaiwang.com
-    sni: www.bing.com
-    skip-cert-verify: true
-    udp: true
-  - name: " US 23 [hy2]"
-    type: hysteria2
-    server: 198.247.124.187
-    port: "23456"
-    password: dongtaiwang.com
-    sni: 198.247.124.187
-    skip-cert-verify: true
-    udp: true
-  - name: node-24-hysteria2
-    type: hysteria2
-    server: 150-230-252-217.liao.kdns.fr
-    port: "50160"
-    password: 9cfc9458e48c028ec03ff86ebc71c744
-    sni: "off"
-    skip-cert-verify: true
-    udp: true
-  - name: " LV 25 [hysteria2]"
-    type: hysteria2
-    server: 104.165.205.42
-    port: "8443"
-    password: 54d2f622-fd71-4f5f-8813-832b68f4ca3b
-    sni: speedtestmark.com
-    skip-cert-verify: false
-    udp: true
-  - name: " BR 26 [hysteria2]"
-    type: hysteria2
-    server: 150.230.229.100
-    port: "20000"
-    password: CyG0RFxMjzs41uQD4OLuHQ==
-    sni: hy2-br2.whuiy.xyz
+    server: 152.32.254.68
+    port: "5010"
+    password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
+    sni: nas.aizhzo.com
     skip-cert-verify: false
     udp: true
     obfs: salamander
-    obfs-password: CyG0RFxMjzs41uQD4OLuHQ==
-  - name: " KR 27 [hy2]"
+    obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
+  - name: " KR 14 [hysteria2]"
     type: hysteria2
-    server: 152.70.237.123
-    port: "2053"
-    password: maintell
+    server: 150-230-252-217.liao.kdns.fr
+    port: "50160"
+    password: 9cfc9458e48c028ec03ff86ebc71c744
     sni: "off"
     skip-cert-verify: true
     udp: true
-  - name: " JP 28 [hy2]"
+  - name: " SG 15 [hy2]"
     type: hysteria2
-    server: 8.211.175.236
-    port: "8443"
-    password: u63SxILNwtrQZ7Y1ZrFaZfsA
-    sni: bing.com
-    skip-cert-verify: true
-    udp: true
-  - name: " US 29 [hy2]"
-    type: hysteria2
-    server: 179.254.94.184
-    port: "8443"
-    password: 0b396097d052915ef304b40d2bda6a2d
+    server: 138.2.73.238
+    port: "50160"
+    password: f87376e17da040ed04c9665ce8972930
     sni: www.bing.com
     skip-cert-verify: true
     udp: true
-  - name: " DE 30 [hy2]"
+  - name: " HK 16 [hy2]"
     type: hysteria2
-    server: 5.230.174.171
-    port: "4443"
-    password: 71c06fbb-13e5-432b-bcbb-51510c7a7934
-    sni: pukpukserver.cakecat.cc
-    skip-cert-verify: true
+    server: 42.200.173.148
+    port: "34567"
+    password: alvin9999.com
+    sni: quick.634570.xyz
+    skip-cert-verify: false
     udp: true
-  - name: " US 31 [hy2]"
-    type: hysteria2
-    server: 47.89.232.46
-    port: "8443"
-    password: 4afd4e1b1b0edd429b10d800a1cf64a7
-    sni: 47.89.232.46
-    skip-cert-verify: true
-    udp: true
-  - name: " KR 32 [hy2]"
-    type: hysteria2
-    server: 152.67.200.82
-    port: "50160"
-    password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-    sni: css.rbxcdn.com
-    skip-cert-verify: true
-    udp: true
-  - name: " KR 33 [hy2]"
-    type: hysteria2
-    server: 152.67.200.82
-    port: "50160"
-    password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-    sni: vk.com
-    skip-cert-verify: true
-    udp: true
-  - name: node-34-vless
-    type: vless
-    server: 216.227.161.95
-    port: "7443"
-    uuid: 218fd696-e3a2-4c33-b397-a5f13a82969e
-    network: grpc
-    tls: true
-    udp: true
-    reality-opts:
-      public-key: uNqGvaJEIFTFQvAxsTDhetPxkIWzJuBtxXsK0yFMYzM
-      short-id: 48d5cf47
-    servername: media3.abvphelp.cc
-    client-fingerprint: firefox
-    grpc-opts:
-      grpc-service-name: grpc
-  - name: " FI 35 [vless]"
+  - name: " FI 17 [vless]"
     type: vless
     server: 48.102.201.124
     port: "443"
@@ -304,7 +153,7 @@ proxies:
       short-id: a16c828fc2b70207
     servername: lesson11.schoolpizorbz.xyz
     client-fingerprint: firefox
-  - name: " FI 36 [vless]"
+  - name: " FI 18 [vless]"
     type: vless
     server: 45.92.143.2
     port: "443"
@@ -318,86 +167,7 @@ proxies:
       short-id: 6fddab1e1e358290
     servername: f309e0t.fi24.h1clayd.shop
     client-fingerprint: safari
-  - name: " DE 37 [vless]"
-    type: vless
-    server: 191.44.118.152
-    port: "443"
-    uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: 9-1h5QIACA5yQlzJDGh5ag_n4cvNhH4n6Ca2y3HDBjc
-      short-id: b07db271aacb7c23
-    servername: node-de.webstealing.cc
-    client-fingerprint: chrome
-  - name: " NL 38 [vless]"
-    type: vless
-    server: 50.7.41.56
-    port: "443"
-    uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
-    servername: data1.inboxlv.app
-    client-fingerprint: firefox
-  - name: " NL 39 [vless]"
-    type: vless
-    server: 178.254.168.90
-    port: "443"
-    uuid: 12a399f2-4f3c-0001-a61e-979745f1277d
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
-      short-id: 1c3e8241a8743df9
-    servername: brointelengence.com
-    client-fingerprint: chrome
-  - name: " DE 40 [vless]"
-    type: vless
-    server: demsn.welnax.ir
-    port: "9443"
-    uuid: 1915a834-9e8f-8d6e-04e8-13a2f6acde16
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    servername: demsn.welnax.ir
-    skip-cert-verify: true
-    client-fingerprint: chrome
-    alpn:
-      - h2
-      - http/1.1
-  - name: " DE 41 [vless]"
-    type: vless
-    server: demsn.welnax.ir
-    port: "9443"
-    uuid: 7bbd8768-61ff-f215-1406-7b71d3f660bf
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    servername: demsn.welnax.ir
-    skip-cert-verify: true
-    client-fingerprint: chrome
-    alpn:
-      - h2
-      - http/1.1
-  - name: " FR 42 [vless]"
-    type: vless
-    server: 83.136.209.155
-    port: "20302"
-    uuid: ae1c12b0-df98-5f76-9adc-bd3380a3dbbd
-    network: tcp
-    tls: false
-    udp: true
-  - name: " NL 43 [vless]"
+  - name: " NL 19 [vless]"
     type: vless
     server: 196.245.52.183
     port: "443"
@@ -412,21 +182,7 @@ proxies:
     client-fingerprint: firefox
     grpc-opts:
       grpc-service-name: 5b79e8a94241
-  - name: " ES 44 [vless]"
-    type: vless
-    server: 185.71.216.95
-    port: "2195"
-    uuid: 9654f1a9-8dbc-4897-85ea-c077a52b3857
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: OKksVHWL5JepTv7if7Ta_L_7vn8OxW0INwV71HJM1jI
-      short-id: 3869d49a9a79e06a
-    servername: www.apple.com
-    client-fingerprint: chrome
-  - name: node-45-vless
+  - name: " NL 20 [vless]"
     type: vless
     server: 141.193.213.21
     port: "8443"
@@ -441,22 +197,7 @@ proxies:
       path: free-server.techsonic.dev?ed
       headers:
         Host: free-server.techsonic.dev
-  - name: " DE 46 [vless]"
-    type: vless
-    server: 88.216.211.210
-    port: "443"
-    uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
-    network: grpc
-    tls: true
-    udp: true
-    reality-opts:
-      public-key: _wDeY8MJpq1lLCBqD8y7nL_R0ajK8ha8hH3xR0ARnGs
-      short-id: a2c90a606765ae2f
-    servername: main.novaencrypt.com
-    client-fingerprint: firefox
-    grpc-opts:
-      grpc-service-name: api.v1.StreamService
-  - name: " CA 47 [vless]"
+  - name: " CA 21 [vless]"
     type: vless
     server: 185.71.216.94
     port: "2093"
@@ -470,36 +211,7 @@ proxies:
       short-id: 8a9725533854a7e8
     servername: www.apple.com
     client-fingerprint: firefox
-  - name: " NL 48 [vless]"
-    type: vless
-    server: 196.245.153.156
-    port: "443"
-    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-    network: grpc
-    tls: true
-    udp: true
-    reality-opts:
-      public-key: xn7KVKS5MOnsFrYrEeRS04JssBCOxh12rxegaDFyGkA
-      short-id: 6d289ff0f47c0aac
-    servername: 961ec0g.nl17.h1clayd.click
-    client-fingerprint: chrome
-    grpc-opts:
-      grpc-service-name: 7d5abcd7d8a1
-  - name: " KZ 49 [vless]"
-    type: vless
-    server: 45.8.98.88
-    port: "443"
-    uuid: f2a584cb-540e-4373-b3d6-44e3727d4682
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: XvI859cO2DN486wcoT-bEMhwyzxfKdjTeilWGt3oiSc
-      short-id: e76f536369f582ce
-    servername: stats.vk-portal.net
-    client-fingerprint: edge
-  - name: node-50-vless
+  - name: " PL 22 [vless]"
     type: vless
     server: 144.31.171.12
     port: "443"
@@ -512,7 +224,7 @@ proxies:
     client-fingerprint: chrome
     grpc-opts:
       grpc-service-name: 
-  - name: node-51-vless
+  - name: node-23-vless
     type: vless
     server: 81.163.22.114
     port: "443"
@@ -523,7 +235,7 @@ proxies:
     servername: oecxdhvdfbmwptoldi.fcloudservices.lat
     skip-cert-verify: true
     client-fingerprint: chrome
-  - name: node-52-vless
+  - name: node-24-vless
     type: vless
     server: 78.159.240.11
     port: "445"
@@ -537,7 +249,7 @@ proxies:
     client-fingerprint: chrome
     grpc-opts:
       grpc-service-name: grpc
-  - name: node-53-vless
+  - name: node-25-vless
     type: vless
     server: xssite.webredirect.org
     port: "443"
@@ -550,7 +262,7 @@ proxies:
     client-fingerprint: random
     grpc-opts:
       grpc-service-name: grpc-ru
-  - name: node-54-vless
+  - name: node-26-vless
     type: vless
     server: 141.193.213.21
     port: "8443"
@@ -565,7 +277,7 @@ proxies:
       path: free-server.techsonic.dev
       headers:
         Host: free-server.techsonic.dev
-  - name: node-55-vless
+  - name: node-27-vless
     type: vless
     server: 5.23.53.44
     port: "443"
@@ -580,7 +292,7 @@ proxies:
       - http/1.1
     ws-opts:
       path: /
-  - name: node-56-vless
+  - name: node-28-vless
     type: vless
     server: 169.40.42.229
     port: "443"
@@ -594,100 +306,7 @@ proxies:
       short-id: c39cc7310a
     servername: yahoo.com
     client-fingerprint: random
-  - name: node-57-vless
-    type: vless
-    server: 169.40.42.74
-    port: "443"
-    uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-      short-id: c39cc7310a
-    servername: yahoo.com
-    client-fingerprint: chrome
-  - name: node-58-vless
-    type: vless
-    server: 169.40.42.90
-    port: "443"
-    uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-      short-id: c39cc7310a
-    servername: yahoo.com
-    client-fingerprint: chrome
-  - name: node-59-vless
-    type: vless
-    server: 207.244.243.12
-    port: "443"
-    uuid: a33f9fb8-51bb-46d0-8d3a-6b54fdc15943
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: 7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg
-      short-id: d5f348390b201e86
-    servername: www.cloudflare.com
-    client-fingerprint: chrome
-  - name: node-60-vless
-    type: vless
-    server: static.237.152.62.46.clients.your-server.de
-    port: "8009"
-    uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
-    network: tcp
-    tls: true
-    udp: true
-    servername: hy.cksurge.ir
-    skip-cert-verify: true
-    client-fingerprint: edge
-  - name: node-61-vless
-    type: vless
-    server: 196.242.10.38
-    port: "443"
-    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-    network: grpc
-    tls: true
-    udp: true
-    reality-opts:
-      public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
-      short-id: 50a749f0eccb628c
-    servername: 15b171g.nl7.h1clayd.click
-    client-fingerprint: firefox
-    grpc-opts:
-      grpc-service-name: 5b79e8a94241
-  - name: node-62-vless
-    type: vless
-    server: 46.62.152.237
-    port: "8009"
-    uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
-    network: tcp
-    tls: true
-    udp: true
-    servername: hy.cksurge.ir
-    skip-cert-verify: true
-    client-fingerprint: edge
-  - name: node-63-vless
-    type: vless
-    server: 148.135.86.162
-    port: "10000"
-    uuid: 327b1113-049e-4256-8d72-8815643dbb65
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: DCbnS4mIPc1W2-wI0MGHhykwzf2nVuZvBadErSE6MxU
-      short-id: a1b2c3d4
-    servername: addons.mozilla.org
-    client-fingerprint: chrome
-  - name: node-64-vless
+  - name: node-29-vless
     type: vless
     server: 188.114.97.1
     port: "443"
@@ -702,90 +321,14 @@ proxies:
       path: cdnws
       headers:
         Host: orc.a56.me
-  - name: node-65-vless
-    type: vless
-    server: 185.95.231.156
-    port: "443"
-    uuid: 1f8cf47a-b66a-4916-979f-26edfcf44eea
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
-      short-id: a3a578ab
-    servername: www.apple.com
-    client-fingerprint: chrome
-  - name: node-66-vless
-    type: vless
-    server: 45.138.100.248
-    port: "10443"
-    uuid: ae908ff5-f749-402c-af25-e6e9aef4d6bb
-    network: tcp
-    tls: false
-    udp: true
-  - name: node-67-vless
-    type: vless
-    server: 161.97.160.224
-    port: "443"
-    uuid: b81b4d1b-7f20-48f1-82dc-d24bef898cab
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: 33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0
-      short-id: e6
-    servername: passport.yandex.ru
-    client-fingerprint: chrome
-  - name: node-68-vless
-    type: vless
-    server: 159.89.87.21
-    port: "28190"
-    uuid: 14c80e0e-f7ce-4991-94fc-99a1db4a9b1e
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno
-    servername: aws.amazon.com
-    client-fingerprint: chrome
-  - name: " HK 69 [anytls]"
-    type: anytls
-    server: ibsdsf.df6h451rh.xin
-    port: "443"
-    password: 2902c46c8493
-    sni: docs.microsoft.com
-    skip-cert-verify: true
-    client-fingerprint: chrome
-    udp: true
-  - name: " TW 70 [anytls]"
-    type: anytls
-    server: rtifgjdr.df6h451rh.xin
-    port: "443"
-    password: 2902c46c8493
-    sni: docs.microsoft.com
-    skip-cert-verify: true
-    client-fingerprint: chrome
-    udp: true
-  - name: " TW 71 [anytls]"
-    type: anytls
-    server: rtifgjdr.df6h451rh.xin
-    port: "443"
-    password: 2902c46c8493
-    sni: rtifgjdr.df6h451rh.xin
-    skip-cert-verify: true
-    client-fingerprint: chrome
-    udp: true
-  - name: " JP 72 [ss]"
+  - name: " DE 30 [ss]"
     type: ss
-    server: 8.216.8.176
-    port: "5555"
-    cipher: aes-256-gcm
-    password: "123456"
+    server: 3.8.114.142
+    port: "443"
+    cipher: 2022-blake3-chacha20-poly1305
+    password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
     udp: true
-  - name: " HK 73 [anytls]"
+  - name: " HK 31 [anytls]"
     type: anytls
     server: 5641sdds.df6h451rh.xin
     port: "443"
@@ -794,85 +337,101 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: node-74-ss
-    type: ss
-    server: 202.50.253.54
-    port: "19999"
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-  - name: node-75-ss
-    type: ss
-    server: 202.50.253.63
-    port: "19999"
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-  - name: node-76-ss
-    type: ss
-    server: 202.50.253.36
-    port: "19999"
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-  - name: " JP 77 [ss]"
-    type: ss
-    server: 8.211.130.59
-    port: "5555"
-    cipher: aes-256-gcm
-    password: "123456"
-    udp: true
-  - name: " DE 78 [ss]"
-    type: ss
-    server: 8.220.81.25
-    port: "443"
-    cipher: 2022-blake3-chacha20-poly1305
-    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-    udp: true
-  - name: " DE 79 [ss]"
+  - name: " DE 32 [ss]"
     type: ss
     server: 47.91.74.232
     port: "443"
     cipher: 2022-blake3-chacha20-poly1305
     password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
     udp: true
-  - name: " ES 80 [ss]"
-    type: ss
-    server: 5.188.181.201
-    port: "9020"
-    cipher: aes-256-cfb
-    password: BNmAXXxAHYpTRdzu
-    udp: true
-  - name: " DE 81 [ss]"
-    type: ss
-    server: 8.209.106.54
+  - name: " TW 33 [anytls]"
+    type: anytls
+    server: rtifgjdr.df6h451rh.xin
     port: "443"
-    cipher: 2022-blake3-chacha20-poly1305
-    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-    udp: true
-  - name: " US 82 [trojan]"
-    type: trojan
-    server: 12.217.32.106
-    port: "443"
-    password: 5DBEA857D0AAD6AF2D056DC38500E67E
-    sni: a7x2a06a22.boredgamings.xyz
+    password: 2902c46c8493
+    sni: docs.microsoft.com
     skip-cert-verify: true
+    client-fingerprint: chrome
     udp: true
-  - name: " JP 83 [ss]"
+  - name: " HK 34 [anytls]"
+    type: anytls
+    server: ibsdsf.df6h451rh.xin
+    port: "443"
+    password: 2902c46c8493
+    sni: docs.microsoft.com
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    udp: true
+  - name: " TW 35 [anytls]"
+    type: anytls
+    server: rtifgjdr.df6h451rh.xin
+    port: "443"
+    password: 2902c46c8493
+    sni: rtifgjdr.df6h451rh.xin
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    udp: true
+  - name: " TW 36 [anytls]"
+    type: anytls
+    server: a54ge.df6h451rh.xin
+    port: "443"
+    password: 0324fbc29561
+    sni: docs.microsoft.com
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    udp: true
+  - name: " ZA 37 [ss]"
+    type: ss
+    server: 102.37.156.224
+    port: "443"
+    cipher: chacha20-ietf-poly1305
+    password: aduB9HGxQHjA2SBMRjkHX6
+    udp: true
+  - name: " JP 38 [ss]"
+    type: ss
+    server: 8.216.8.176
+    port: "5555"
+    cipher: aes-256-gcm
+    password: "123456"
+    udp: true
+  - name: " SG 39 [vmess]"
+    type: vmess
+    server: sg-vm.5577472.xyz
+    port: "443"
+    uuid: 367d1b1c-65b0-4b6c-a969-6eabc66e5824
+    alterId: "0"
+    cipher: auto
+    udp: true
+    tls: true
+    servername: sg-vm.5577472.xyz
+    skip-cert-verify: true
+    network: ws
+    ws-opts:
+      path: vmess-argo
+      headers:
+        Host: sg-vm.5577472.xyz
+  - name: " JP 40 [ss]"
     type: ss
     server: 8.216.8.0
     port: "5555"
     cipher: aes-256-gcm
     password: "123456"
     udp: true
-  - name: node-84-ss
+  - name: " JP 41 [ss]"
     type: ss
     server: 8.216.18.189
     port: "5555"
     cipher: aes-256-gcm
     password: "123456"
     udp: true
-  - name: node-85-vmess
+  - name: " JP 42 [ss]"
+    type: ss
+    server: 47.74.40.243
+    port: "5555"
+    cipher: aes-256-gcm
+    password: "123456"
+    udp: true
+  - name: " MX 43 [vmess]"
     type: vmess
     server: 38.60.224.173
     port: "32153"
@@ -880,42 +439,21 @@ proxies:
     alterId: "0"
     cipher: auto
     udp: true
-  - name: node-86-ss
+  - name: node-44-ss
     type: ss
-    server: 185.135.86.175
-    port: "9033"
-    cipher: aes-256-cfb
-    password: UTJA57ypk2XKQpnm
+    server: 8.211.130.59
+    port: "5555"
+    cipher: aes-256-gcm
+    password: "123456"
     udp: true
-  - name: node-87-ss
-    type: ss
-    server: 185.135.86.175
-    port: "9094"
-    cipher: aes-256-cfb
-    password: rpgbNnU9rDDU4aWZ
-    udp: true
-  - name: node-88-ss
-    type: ss
-    server: 141.98.101.178
-    port: "443"
-    cipher: aes-128-gcm
-    password: shadowsocks
-    udp: true
-  - name: node-89-ss
-    type: ss
-    server: 141.98.101.179
-    port: "443"
-    cipher: aes-128-gcm
-    password: shadowsocks
-    udp: true
-  - name: node-90-ss
+  - name: node-45-ss
     type: ss
     server: 198.98.53.130
     port: "443"
     cipher: chacha20-ietf-poly1305
     password: eDfN7SODQceIOmIAbtJJtK
     udp: true
-  - name: node-91-vmess
+  - name: node-46-vmess
     type: vmess
     server: 104.18.42.163
     port: "443"
@@ -931,134 +469,23 @@ proxies:
       path: hls/cctv5phd.m3u8
       headers:
         Host: guanwang.awsno.com
-  - name: node-92-ss
-    type: ss
-    server: 8.216.9.42
-    port: "5555"
-    cipher: aes-256-gcm
-    password: "123456"
-    udp: true
-  - name: node-93-ss
+  - name: node-47-ss
     type: ss
     server: 47.74.40.77
     port: "5555"
     cipher: aes-256-gcm
     password: "123456"
     udp: true
-  - name: node-94-ss
-    type: ss
-    server: 8.209.236.2
-    port: "5555"
-    cipher: aes-256-gcm
-    password: "123456"
-    udp: true
-  - name: node-95-ss
-    type: ss
-    server: 8.216.5.89
-    port: "5555"
-    cipher: aes-256-gcm
-    password: "123456"
-    udp: true
-  - name: node-96-vmess
-    type: vmess
-    server: 38.64.138.135
-    port: "1270"
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: "0"
-    cipher: auto
-    udp: true
-    tls: true
-    servername: xmfhlpy.com
-    skip-cert-verify: true
-  - name: node-97-vmess
-    type: vmess
-    server: 84.17.41.2
-    port: "18000"
-    uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-    alterId: "0"
-    cipher: auto
-    udp: true
-  - name: node-98-vmess
-    type: vmess
-    server: 129.146.77.248
-    port: "39495"
-    uuid: f836c736-87fc-4fde-aabc-00857ecdff3e
-    alterId: "0"
-    cipher: auto
-    udp: true
-    network: ws
-    ws-opts:
-      path: cctv13.m3u8
-      headers:
-        Host: 129.146.77.248
-  - name: node-99-ss
-    type: ss
-    server: 108.181.88.2
-    port: "443"
-    cipher: chacha20-ietf-poly1305
-    password: 6yzcGxLalx0T
-    udp: true
-  - name: node-100-ss
-    type: ss
-    server: 108.181.133.138
-    port: "443"
-    cipher: chacha20-ietf-poly1305
-    password: H12pAAJYL
-    udp: true
-  - name: node-101-vmess
-    type: vmess
-    server: 162.251.60.97
-    port: "1270"
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: "0"
-    cipher: auto
-    udp: true
-    tls: true
-    servername: xmfhlpy.com
-    skip-cert-verify: true
-  - name: node-102-vmess
-    type: vmess
-    server: 47.250.135.244
-    port: "10000"
-    uuid: aedc66b8-99d7-4a21-8310-61870e7f870d
-    alterId: "0"
-    cipher: auto
-    udp: true
-  - name: node-103-ss
+  - name: node-48-ss
     type: ss
     server: 211.233.33.228
     port: "8388"
     cipher: aes-256-gcm
     password: qpowi_vip_tunnel_2026_secure
     udp: true
-  - name: node-104-vmess
-    type: vmess
-    server: 151.241.19.44
-    port: "1270"
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: "0"
-    cipher: auto
-    udp: true
-    tls: true
-    servername: xmfhlpy.com
-    skip-cert-verify: true
-  - name: node-105-ss
-    type: ss
-    server: 37.19.198.244
-    port: "443"
-    cipher: aes-128-gcm
-    password: shadowsocks
-    udp: true
-  - name: node-106-ss
+  - name: node-49-ss
     type: ss
     server: 184.107.106.77
-    port: "8388"
-    cipher: aes-256-gcm
-    password: "itzvpn@321"
-    udp: true
-  - name: node-107-ss
-    type: ss
-    server: 184.107.106.78
     port: "8388"
     cipher: aes-256-gcm
     password: "itzvpn@321"
@@ -1072,226 +499,110 @@ proxy-groups:
     tolerance: 80
     lazy: false
     proxies:
-      - " DE 01 [hy2]"
-      - " DE 02 [hy2]"
-      - " HK 03 [hysteria2]"
-      - " DE 04 [hy2]"
-      - " US 05 [hy2]"
-      - " HK 06 [hysteria2]"
-      - " US 07 [hy2]"
-      - " JP 08 [hy2]"
-      - " JP 09 [hy2]"
-      - " NL 10 [hy2]"
-      - " NL 11 [hy2]"
-      - " KR 12 [hy2]"
-      - " DE 13 [hy2]"
-      - " KR 14 [hy2]"
-      - " KR 15 [hy2]"
-      - " SG 16 [hy2]"
-      - " FI 17 [hy2]"
-      - " CH 18 [hy2]"
-      - node-19-hysteria2
-      - " KR 20 [hy2]"
-      - " SG 21 [hy2]"
-      - " US 22 [hy2]"
-      - " US 23 [hy2]"
-      - node-24-hysteria2
-      - " LV 25 [hysteria2]"
-      - " BR 26 [hysteria2]"
-      - " KR 27 [hy2]"
-      - " JP 28 [hy2]"
-      - " US 29 [hy2]"
-      - " DE 30 [hy2]"
-      - " US 31 [hy2]"
-      - " KR 32 [hy2]"
-      - " KR 33 [hy2]"
-      - node-34-vless
-      - " FI 35 [vless]"
-      - " FI 36 [vless]"
-      - " DE 37 [vless]"
-      - " NL 38 [vless]"
-      - " NL 39 [vless]"
-      - " DE 40 [vless]"
-      - " DE 41 [vless]"
-      - " FR 42 [vless]"
-      - " NL 43 [vless]"
-      - " ES 44 [vless]"
-      - node-45-vless
-      - " DE 46 [vless]"
-      - " CA 47 [vless]"
-      - " NL 48 [vless]"
-      - " KZ 49 [vless]"
-      - node-50-vless
-      - node-51-vless
-      - node-52-vless
-      - node-53-vless
-      - node-54-vless
-      - node-55-vless
-      - node-56-vless
-      - node-57-vless
-      - node-58-vless
-      - node-59-vless
-      - node-60-vless
-      - node-61-vless
-      - node-62-vless
-      - node-63-vless
-      - node-64-vless
-      - node-65-vless
-      - node-66-vless
-      - node-67-vless
-      - node-68-vless
-      - " HK 69 [anytls]"
-      - " TW 70 [anytls]"
-      - " TW 71 [anytls]"
-      - " JP 72 [ss]"
-      - " HK 73 [anytls]"
-      - node-74-ss
-      - node-75-ss
-      - node-76-ss
-      - " JP 77 [ss]"
-      - " DE 78 [ss]"
-      - " DE 79 [ss]"
-      - " ES 80 [ss]"
-      - " DE 81 [ss]"
-      - " US 82 [trojan]"
-      - " JP 83 [ss]"
-      - node-84-ss
-      - node-85-vmess
-      - node-86-ss
-      - node-87-ss
-      - node-88-ss
-      - node-89-ss
-      - node-90-ss
-      - node-91-vmess
-      - node-92-ss
-      - node-93-ss
-      - node-94-ss
-      - node-95-ss
-      - node-96-vmess
-      - node-97-vmess
-      - node-98-vmess
-      - node-99-ss
-      - node-100-ss
-      - node-101-vmess
-      - node-102-vmess
-      - node-103-ss
-      - node-104-vmess
-      - node-105-ss
-      - node-106-ss
-      - node-107-ss
+      - " FI 01 [hy2]"
+      - " US 02 [hy2]"
+      - " US 03 [hy2]"
+      - " US 04 [hy2]"
+      - " SG 05 [hy2]"
+      - " KR 06 [hy2]"
+      - " KR 07 [hysteria2]"
+      - " KR 08 [hy2]"
+      - " HK 09 [hy2]"
+      - " HK 10 [hysteria2]"
+      - " US 11 [hy2]"
+      - " US 12 [hy2]"
+      - " HK 13 [hysteria2]"
+      - " KR 14 [hysteria2]"
+      - " SG 15 [hy2]"
+      - " HK 16 [hy2]"
+      - " FI 17 [vless]"
+      - " FI 18 [vless]"
+      - " NL 19 [vless]"
+      - " NL 20 [vless]"
+      - " CA 21 [vless]"
+      - " PL 22 [vless]"
+      - node-23-vless
+      - node-24-vless
+      - node-25-vless
+      - node-26-vless
+      - node-27-vless
+      - node-28-vless
+      - node-29-vless
+      - " DE 30 [ss]"
+      - " HK 31 [anytls]"
+      - " DE 32 [ss]"
+      - " TW 33 [anytls]"
+      - " HK 34 [anytls]"
+      - " TW 35 [anytls]"
+      - " TW 36 [anytls]"
+      - " ZA 37 [ss]"
+      - " JP 38 [ss]"
+      - " SG 39 [vmess]"
+      - " JP 40 [ss]"
+      - " JP 41 [ss]"
+      - " JP 42 [ss]"
+      - " MX 43 [vmess]"
+      - node-44-ss
+      - node-45-ss
+      - node-46-vmess
+      - node-47-ss
+      - node-48-ss
+      - node-49-ss
   - name: FALLBACK
     type: fallback
     url: 'https://www.gstatic.com/generate_204'
     interval: 120
     proxies:
       - AUTO
-      - " DE 01 [hy2]"
-      - " DE 02 [hy2]"
-      - " HK 03 [hysteria2]"
-      - " DE 04 [hy2]"
-      - " US 05 [hy2]"
-      - " HK 06 [hysteria2]"
-      - " US 07 [hy2]"
-      - " JP 08 [hy2]"
-      - " JP 09 [hy2]"
-      - " NL 10 [hy2]"
-      - " NL 11 [hy2]"
-      - " KR 12 [hy2]"
-      - " DE 13 [hy2]"
-      - " KR 14 [hy2]"
-      - " KR 15 [hy2]"
-      - " SG 16 [hy2]"
-      - " FI 17 [hy2]"
-      - " CH 18 [hy2]"
-      - node-19-hysteria2
-      - " KR 20 [hy2]"
-      - " SG 21 [hy2]"
-      - " US 22 [hy2]"
-      - " US 23 [hy2]"
-      - node-24-hysteria2
-      - " LV 25 [hysteria2]"
-      - " BR 26 [hysteria2]"
-      - " KR 27 [hy2]"
-      - " JP 28 [hy2]"
-      - " US 29 [hy2]"
-      - " DE 30 [hy2]"
-      - " US 31 [hy2]"
-      - " KR 32 [hy2]"
-      - " KR 33 [hy2]"
-      - node-34-vless
-      - " FI 35 [vless]"
-      - " FI 36 [vless]"
-      - " DE 37 [vless]"
-      - " NL 38 [vless]"
-      - " NL 39 [vless]"
-      - " DE 40 [vless]"
-      - " DE 41 [vless]"
-      - " FR 42 [vless]"
-      - " NL 43 [vless]"
-      - " ES 44 [vless]"
-      - node-45-vless
-      - " DE 46 [vless]"
-      - " CA 47 [vless]"
-      - " NL 48 [vless]"
-      - " KZ 49 [vless]"
-      - node-50-vless
-      - node-51-vless
-      - node-52-vless
-      - node-53-vless
-      - node-54-vless
-      - node-55-vless
-      - node-56-vless
-      - node-57-vless
-      - node-58-vless
-      - node-59-vless
-      - node-60-vless
-      - node-61-vless
-      - node-62-vless
-      - node-63-vless
-      - node-64-vless
-      - node-65-vless
-      - node-66-vless
-      - node-67-vless
-      - node-68-vless
-      - " HK 69 [anytls]"
-      - " TW 70 [anytls]"
-      - " TW 71 [anytls]"
-      - " JP 72 [ss]"
-      - " HK 73 [anytls]"
-      - node-74-ss
-      - node-75-ss
-      - node-76-ss
-      - " JP 77 [ss]"
-      - " DE 78 [ss]"
-      - " DE 79 [ss]"
-      - " ES 80 [ss]"
-      - " DE 81 [ss]"
-      - " US 82 [trojan]"
-      - " JP 83 [ss]"
-      - node-84-ss
-      - node-85-vmess
-      - node-86-ss
-      - node-87-ss
-      - node-88-ss
-      - node-89-ss
-      - node-90-ss
-      - node-91-vmess
-      - node-92-ss
-      - node-93-ss
-      - node-94-ss
-      - node-95-ss
-      - node-96-vmess
-      - node-97-vmess
-      - node-98-vmess
-      - node-99-ss
-      - node-100-ss
-      - node-101-vmess
-      - node-102-vmess
-      - node-103-ss
-      - node-104-vmess
-      - node-105-ss
-      - node-106-ss
-      - node-107-ss
+      - " FI 01 [hy2]"
+      - " US 02 [hy2]"
+      - " US 03 [hy2]"
+      - " US 04 [hy2]"
+      - " SG 05 [hy2]"
+      - " KR 06 [hy2]"
+      - " KR 07 [hysteria2]"
+      - " KR 08 [hy2]"
+      - " HK 09 [hy2]"
+      - " HK 10 [hysteria2]"
+      - " US 11 [hy2]"
+      - " US 12 [hy2]"
+      - " HK 13 [hysteria2]"
+      - " KR 14 [hysteria2]"
+      - " SG 15 [hy2]"
+      - " HK 16 [hy2]"
+      - " FI 17 [vless]"
+      - " FI 18 [vless]"
+      - " NL 19 [vless]"
+      - " NL 20 [vless]"
+      - " CA 21 [vless]"
+      - " PL 22 [vless]"
+      - node-23-vless
+      - node-24-vless
+      - node-25-vless
+      - node-26-vless
+      - node-27-vless
+      - node-28-vless
+      - node-29-vless
+      - " DE 30 [ss]"
+      - " HK 31 [anytls]"
+      - " DE 32 [ss]"
+      - " TW 33 [anytls]"
+      - " HK 34 [anytls]"
+      - " TW 35 [anytls]"
+      - " TW 36 [anytls]"
+      - " ZA 37 [ss]"
+      - " JP 38 [ss]"
+      - " SG 39 [vmess]"
+      - " JP 40 [ss]"
+      - " JP 41 [ss]"
+      - " JP 42 [ss]"
+      - " MX 43 [vmess]"
+      - node-44-ss
+      - node-45-ss
+      - node-46-vmess
+      - node-47-ss
+      - node-48-ss
+      - node-49-ss
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT
