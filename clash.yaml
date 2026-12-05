@@ -5,7 +5,33 @@ log-level: info
 ipv6: false
 
 proxies:
-  - name: node-01-hysteria2
+  - name: " DE 01 [hy2]"
+    type: hysteria2
+    server: 128.254.186.38
+    port: "13337"
+    password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+    sni: mother-earth.fyi
+    skip-cert-verify: true
+    udp: true
+  - name: " NL 02 [hysteria2]"
+    type: hysteria2
+    server: 150.251.142.35
+    port: "8443"
+    password: eac84acd-2fd2-4c61-8ed7-05c008f00d25
+    sni: speedtestmark.com
+    skip-cert-verify: false
+    udp: true
+  - name: " DE 03 [hysteria2]"
+    type: hysteria2
+    server: 128.140.7.223
+    port: "30000"
+    password: 71rv8razg7dylovi
+    sni: dash.mahdighofran.xyz
+    skip-cert-verify: false
+    udp: true
+    obfs: salamander
+    obfs-password: ovhugc2itg9w5jyx
+  - name: node-04-hysteria2
     type: hysteria2
     server: 150-230-252-217.liao.kdns.fr
     port: "50160"
@@ -13,7 +39,7 @@ proxies:
     sni: 150-230-252-217.liao.kdns.fr
     skip-cert-verify: true
     udp: true
-  - name: " HK 02 [hy2]"
+  - name: " HK 05 [hy2]"
     type: hysteria2
     server: 152.32.254.68
     port: "5010"
@@ -23,7 +49,49 @@ proxies:
     udp: true
     obfs: salamander
     obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
-  - name: node-03-vless
+  - name: " KR 06 [vless]"
+    type: vless
+    server: 188.114.97.1
+    port: "443"
+    uuid: 7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311
+    network: ws
+    tls: true
+    udp: true
+    servername: orc.a56.me
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    ws-opts:
+      path: /cdnws
+      headers:
+        Host: orc.a56.me
+  - name: node-07-vless
+    type: vless
+    server: 104.18.37.228
+    port: "8080"
+    uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+    network: ws
+    tls: false
+    udp: true
+    ws-opts:
+      path: /
+      headers:
+        Host: free.nadun.store
+  - name: node-08-vless
+    type: vless
+    server: cdn.plumstatic.com
+    port: "443"
+    uuid: c9c0a897-3a9a-461d-9185-50654ed88180
+    network: ws
+    tls: true
+    udp: true
+    servername: cdn.plumstatic.com
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    ws-opts:
+      path: /ws
+      headers:
+        Host: cdn.plumstatic.com
+  - name: node-09-vless
     type: vless
     server: 136.148.83.71
     port: "443"
@@ -34,7 +102,22 @@ proxies:
     servername: wccfu-ru-79dc.my-fade.cloud
     skip-cert-verify: true
     client-fingerprint: chrome
-  - name: " TW 04 [anytls]"
+  - name: node-10-vless
+    type: vless
+    server: chatgpt.com
+    port: "443"
+    uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
+    network: ws
+    tls: true
+    udp: true
+    servername: sinavm2.soft10.ir
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    ws-opts:
+      path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
+      headers:
+        Host: sinavm2.soft10.ir
+  - name: " TW 11 [anytls]"
     type: anytls
     server: rtifgjdr.df6h451rh.xin
     port: "443"
@@ -43,7 +126,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " HK 05 [anytls]"
+  - name: " HK 12 [anytls]"
     type: anytls
     server: 5641sdds.df6h451rh.xin
     port: "443"
@@ -52,7 +135,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " TW 06 [anytls]"
+  - name: " TW 13 [anytls]"
     type: anytls
     server: rtifgjdr.df6h451rh.xin
     port: "443"
@@ -61,7 +144,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " JP 07 [anytls]"
+  - name: " JP 14 [anytls]"
     type: anytls
     server: im.frnhk.xyz
     port: "443"
@@ -70,31 +153,12 @@ proxies:
     skip-cert-verify: false
     client-fingerprint: chrome
     udp: true
-  - name: " DE 08 [hy2]"
-    type: hysteria2
-    server: 128.254.186.38
-    port: "13337"
-    password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-    sni: mother-earth.fyi
-    skip-cert-verify: true
-    udp: true
-  - name: " DE 09 [hysteria2]"
-    type: hysteria2
-    server: 128.140.7.223
-    port: "30000"
-    password: 71rv8razg7dylovi
-    sni: dash.mahdighofran.xyz
-    skip-cert-verify: false
-    udp: true
-    obfs: salamander
-    obfs-password: ovhugc2itg9w5jyx
-  - name: " NL 10 [hysteria2]"
-    type: hysteria2
-    server: 150.251.142.35
-    port: "8443"
-    password: eac84acd-2fd2-4c61-8ed7-05c008f00d25
-    sni: speedtestmark.com
-    skip-cert-verify: false
+  - name: node-15-ss
+    type: ss
+    server: 16.61.237.83
+    port: "443"
+    cipher: 2022-blake3-chacha20-poly1305
+    password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
     udp: true
 
 proxy-groups:
@@ -105,32 +169,42 @@ proxy-groups:
     tolerance: 80
     lazy: false
     proxies:
-      - node-01-hysteria2
-      - " HK 02 [hy2]"
-      - node-03-vless
-      - " TW 04 [anytls]"
-      - " HK 05 [anytls]"
-      - " TW 06 [anytls]"
-      - " JP 07 [anytls]"
-      - " DE 08 [hy2]"
-      - " DE 09 [hysteria2]"
-      - " NL 10 [hysteria2]"
+      - " DE 01 [hy2]"
+      - " NL 02 [hysteria2]"
+      - " DE 03 [hysteria2]"
+      - node-04-hysteria2
+      - " HK 05 [hy2]"
+      - " KR 06 [vless]"
+      - node-07-vless
+      - node-08-vless
+      - node-09-vless
+      - node-10-vless
+      - " TW 11 [anytls]"
+      - " HK 12 [anytls]"
+      - " TW 13 [anytls]"
+      - " JP 14 [anytls]"
+      - node-15-ss
   - name: FALLBACK
     type: fallback
     url: 'https://www.gstatic.com/generate_204'
     interval: 120
     proxies:
       - AUTO
-      - node-01-hysteria2
-      - " HK 02 [hy2]"
-      - node-03-vless
-      - " TW 04 [anytls]"
-      - " HK 05 [anytls]"
-      - " TW 06 [anytls]"
-      - " JP 07 [anytls]"
-      - " DE 08 [hy2]"
-      - " DE 09 [hysteria2]"
-      - " NL 10 [hysteria2]"
+      - " DE 01 [hy2]"
+      - " NL 02 [hysteria2]"
+      - " DE 03 [hysteria2]"
+      - node-04-hysteria2
+      - " HK 05 [hy2]"
+      - " KR 06 [vless]"
+      - node-07-vless
+      - node-08-vless
+      - node-09-vless
+      - node-10-vless
+      - " TW 11 [anytls]"
+      - " HK 12 [anytls]"
+      - " TW 13 [anytls]"
+      - " JP 14 [anytls]"
+      - node-15-ss
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT
