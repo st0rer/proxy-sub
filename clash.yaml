@@ -30,22 +30,7 @@ proxies:
       path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
       headers:
         Host: sinavm2.soft10.ir
-  - name: node-03-vless
-    type: vless
-    server: 187.52.45.179
-    port: "34812"
-    uuid: abf51bb0-d189-457f-b081-efc15a10a45d
-    network: grpc
-    tls: true
-    udp: true
-    reality-opts:
-      public-key: 3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU
-      short-id: 8643513c64b7f35e
-    servername: cz2.jetstoreapp.ru
-    client-fingerprint: firefox
-    grpc-opts:
-      grpc-service-name: 7acacc2cc9d3
-  - name: " TW 04 [vless]"
+  - name: " TW 03 [vless]"
     type: vless
     server: tww.cf.877774.xyz
     port: "443"
@@ -60,6 +45,21 @@ proxies:
       path: /images
       headers:
         Host: tw1.bbusxxxh.top
+  - name: node-04-vless
+    type: vless
+    server: 187.52.45.179
+    port: "34812"
+    uuid: abf51bb0-d189-457f-b081-efc15a10a45d
+    network: grpc
+    tls: true
+    udp: true
+    reality-opts:
+      public-key: 3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU
+      short-id: 8643513c64b7f35e
+    servername: cz2.jetstoreapp.ru
+    client-fingerprint: firefox
+    grpc-opts:
+      grpc-service-name: 7acacc2cc9d3
   - name: " NL 05 [vless]"
     type: vless
     server: saas.sin.fan
@@ -278,7 +278,34 @@ proxies:
       path: /fp=chrome
       headers:
         Host: rAyAn-007.mAxImA.DpDnS.OrG
-  - name: " HK 20 [anytls]"
+  - name: node-20-vless
+    type: vless
+    server: kozel.cc.cd
+    port: "443"
+    uuid: 3b01a777-55e7-49f6-8637-d94ee69607c6
+    network: ws
+    tls: true
+    udp: true
+    servername: kozel.cc.cd
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    ws-opts:
+      path: /118.151.222.66=17317fp=chromefp=chrome
+      headers:
+        Host: kozel.cc.cd
+  - name: node-21-vless
+    type: vless
+    server: 191.217.215.186
+    port: "2053"
+    uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: 191.217.215.186
+    skip-cert-verify: true
+    client-fingerprint: chrome
+  - name: " HK 22 [anytls]"
     type: anytls
     server: ibsdsf.df6h451rh.xin
     port: "443"
@@ -287,7 +314,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " HK 21 [anytls]"
+  - name: " HK 23 [anytls]"
     type: anytls
     server: 5641sdds.df6h451rh.xin
     port: "443"
@@ -296,7 +323,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " US 22 [anytls]"
+  - name: " US 24 [anytls]"
     type: anytls
     server: 104.223.109.230
     port: "35001"
@@ -305,7 +332,7 @@ proxies:
     skip-cert-verify: false
     client-fingerprint: chrome
     udp: true
-  - name: " JP 23 [anytls]"
+  - name: " JP 25 [anytls]"
     type: anytls
     server: media.gosthk.site
     port: "57180"
@@ -314,7 +341,7 @@ proxies:
     skip-cert-verify: false
     client-fingerprint: chrome
     udp: true
-  - name: " JP 24 [anytls]"
+  - name: " JP 26 [anytls]"
     type: anytls
     server: im.frnhk.xyz
     port: "443"
@@ -323,7 +350,7 @@ proxies:
     skip-cert-verify: false
     client-fingerprint: chrome
     udp: true
-  - name: " TW 25 [anytls]"
+  - name: " TW 27 [anytls]"
     type: anytls
     server: rtifgjdr.df6h451rh.xin
     port: "443"
@@ -332,7 +359,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " TW 26 [anytls]"
+  - name: " TW 28 [anytls]"
     type: anytls
     server: 61.224.73.9
     port: "443"
@@ -341,7 +368,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " TW 27 [trojan]"
+  - name: " TW 29 [trojan]"
     type: trojan
     server: zhilegelian444.bpca2026.top
     port: "443"
@@ -354,7 +381,7 @@ proxies:
       path: /images
       headers:
         Host: zhilegelian444.bpca2026.top
-  - name: " HK 28 [trojan]"
+  - name: " HK 30 [trojan]"
     type: trojan
     server: 43651efe.cf.877774.xyz
     port: "443"
@@ -367,21 +394,21 @@ proxies:
       path: /images
       headers:
         Host: hkk-2-8hhh.ccc3cosmo.top
-  - name: " DE 29 [ss]"
+  - name: " DE 31 [ss]"
     type: ss
     server: 47.245.174.67
     port: "443"
     cipher: 2022-blake3-chacha20-poly1305
     password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
     udp: true
-  - name: node-30-ss
+  - name: node-32-ss
     type: ss
     server: 18.170.221.76
     port: "443"
     cipher: 2022-blake3-chacha20-poly1305
     password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
     udp: true
-  - name: node-31-trojan
+  - name: node-33-trojan
     type: trojan
     server: 45.192.200.133
     port: "443"
@@ -394,7 +421,7 @@ proxies:
       path: /images
       headers:
         Host: uuu-2-8uuu.ccc3cosmo.top
-  - name: node-32-vmess
+  - name: node-34-vmess
     type: vmess
     server: farsh.barfobaroon.ir
     port: "10443"
@@ -402,14 +429,14 @@ proxies:
     alterId: "0"
     cipher: auto
     udp: true
-  - name: node-33-ss
+  - name: node-35-ss
     type: ss
     server: 54.217.18.41
     port: "443"
     cipher: 2022-blake3-chacha20-poly1305
     password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
     udp: true
-  - name: node-34-trojan
+  - name: node-36-trojan
     type: trojan
     server: www.wto.org
     port: "8443"
@@ -422,12 +449,26 @@ proxies:
       path: /
       headers:
         Host: jiangjc.pages.dev
-  - name: node-35-ss
+  - name: node-37-ss
     type: ss
     server: 47.254.128.109
     port: "443"
     cipher: 2022-blake3-chacha20-poly1305
     password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    udp: true
+  - name: node-38-ss
+    type: ss
+    server: 91.149.236.53
+    port: "443"
+    cipher: chacha20-ietf-poly1305
+    password: OCgJS1e4uikcNpqiu0hcf1
+    udp: true
+  - name: node-39-ss
+    type: ss
+    server: 89.125.151.127
+    port: "443"
+    cipher: chacha20-ietf-poly1305
+    password: 2RXtncRmxOCPnNJvr9E2Ko
     udp: true
 
 proxy-groups:
@@ -440,8 +481,8 @@ proxy-groups:
     proxies:
       - " IT 01 [hy2]"
       - " GB 02 [vless]"
-      - node-03-vless
-      - " TW 04 [vless]"
+      - " TW 03 [vless]"
+      - node-04-vless
       - " NL 05 [vless]"
       - " NL 06 [vless]"
       - " DE 07 [vless]"
@@ -457,22 +498,26 @@ proxy-groups:
       - node-17-vless
       - node-18-vless
       - node-19-vless
-      - " HK 20 [anytls]"
-      - " HK 21 [anytls]"
-      - " US 22 [anytls]"
-      - " JP 23 [anytls]"
-      - " JP 24 [anytls]"
-      - " TW 25 [anytls]"
-      - " TW 26 [anytls]"
-      - " TW 27 [trojan]"
-      - " HK 28 [trojan]"
-      - " DE 29 [ss]"
-      - node-30-ss
-      - node-31-trojan
-      - node-32-vmess
-      - node-33-ss
-      - node-34-trojan
+      - node-20-vless
+      - node-21-vless
+      - " HK 22 [anytls]"
+      - " HK 23 [anytls]"
+      - " US 24 [anytls]"
+      - " JP 25 [anytls]"
+      - " JP 26 [anytls]"
+      - " TW 27 [anytls]"
+      - " TW 28 [anytls]"
+      - " TW 29 [trojan]"
+      - " HK 30 [trojan]"
+      - " DE 31 [ss]"
+      - node-32-ss
+      - node-33-trojan
+      - node-34-vmess
       - node-35-ss
+      - node-36-trojan
+      - node-37-ss
+      - node-38-ss
+      - node-39-ss
   - name: FALLBACK
     type: fallback
     url: 'https://www.gstatic.com/generate_204'
@@ -481,8 +526,8 @@ proxy-groups:
       - AUTO
       - " IT 01 [hy2]"
       - " GB 02 [vless]"
-      - node-03-vless
-      - " TW 04 [vless]"
+      - " TW 03 [vless]"
+      - node-04-vless
       - " NL 05 [vless]"
       - " NL 06 [vless]"
       - " DE 07 [vless]"
@@ -498,22 +543,26 @@ proxy-groups:
       - node-17-vless
       - node-18-vless
       - node-19-vless
-      - " HK 20 [anytls]"
-      - " HK 21 [anytls]"
-      - " US 22 [anytls]"
-      - " JP 23 [anytls]"
-      - " JP 24 [anytls]"
-      - " TW 25 [anytls]"
-      - " TW 26 [anytls]"
-      - " TW 27 [trojan]"
-      - " HK 28 [trojan]"
-      - " DE 29 [ss]"
-      - node-30-ss
-      - node-31-trojan
-      - node-32-vmess
-      - node-33-ss
-      - node-34-trojan
+      - node-20-vless
+      - node-21-vless
+      - " HK 22 [anytls]"
+      - " HK 23 [anytls]"
+      - " US 24 [anytls]"
+      - " JP 25 [anytls]"
+      - " JP 26 [anytls]"
+      - " TW 27 [anytls]"
+      - " TW 28 [anytls]"
+      - " TW 29 [trojan]"
+      - " HK 30 [trojan]"
+      - " DE 31 [ss]"
+      - node-32-ss
+      - node-33-trojan
+      - node-34-vmess
       - node-35-ss
+      - node-36-trojan
+      - node-37-ss
+      - node-38-ss
+      - node-39-ss
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT
