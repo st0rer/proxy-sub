@@ -365,20 +365,6 @@
     {
       "type": "vless",
       "tag": "node-20",
-      "server": "162.159.135.42",
-      "server_port": 80,
-      "uuid": "9f1d1576-30a9-4234-a268-0c9156abdb95",
-      "transport": {
-        "type": "ws",
-        "path": "/ws",
-        "headers": {
-          "Host": "fi.dokhtarekhob.my.id"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-21",
       "server": "176.126.122.121",
       "server_port": 443,
       "uuid": "1796392a-b6fc-4121-9c42-72be95615034",
@@ -398,6 +384,20 @@
           "enabled": true,
           "public_key": "6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4",
           "short_id": ""
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "node-21",
+      "server": "162.159.135.42",
+      "server_port": 80,
+      "uuid": "9f1d1576-30a9-4234-a268-0c9156abdb95",
+      "transport": {
+        "type": "ws",
+        "path": "/ws",
+        "headers": {
+          "Host": "fi.dokhtarekhob.my.id"
         }
       }
     },
@@ -757,8 +757,60 @@
       }
     },
     {
-      "type": "anytls",
+      "type": "vless",
       "tag": "node-39",
+      "server": "188.114.97.1",
+      "server_port": 443,
+      "uuid": "7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311",
+      "tls": {
+        "enabled": true,
+        "server_name": "orc.a56.me",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "fragment": true,
+        "record_fragment": true,
+        "fragment_fallback_delay": "500ms"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/cdnws",
+        "headers": {
+          "Host": "orc.a56.me"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "node-40",
+      "server": "cdn.plumstatic.com",
+      "server_port": 443,
+      "uuid": "c9c0a897-3a9a-461d-9185-50654ed88180",
+      "tls": {
+        "enabled": true,
+        "server_name": "cdn.plumstatic.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "fragment": true,
+        "record_fragment": true,
+        "fragment_fallback_delay": "500ms"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ws",
+        "headers": {
+          "Host": "cdn.plumstatic.com"
+        }
+      }
+    },
+    {
+      "type": "anytls",
+      "tag": "node-41",
       "server": "rtifgjdr.df6h451rh.xin",
       "server_port": 443,
       "password": "2902c46c8493",
@@ -777,7 +829,7 @@
     },
     {
       "type": "anytls",
-      "tag": "node-40",
+      "tag": "node-42",
       "server": "rtifgjdr.df6h451rh.xin",
       "server_port": 443,
       "password": "2902c46c8493",
@@ -796,7 +848,7 @@
     },
     {
       "type": "trojan",
-      "tag": "node-41",
+      "tag": "node-43",
       "server": "ru-1.krugvpn.me",
       "server_port": 2095,
       "password": "loFIxnzejQ",
@@ -815,7 +867,7 @@
     },
     {
       "type": "trojan",
-      "tag": "node-42",
+      "tag": "node-44",
       "server": "ru-1.krugvpn.me",
       "server_port": 2053,
       "password": "loFIxnzejQ",
@@ -834,7 +886,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "node-43",
+      "tag": "node-45",
       "server": "102.133.165.160",
       "server_port": 16233,
       "method": "chacha20-ietf-poly1305",
@@ -842,7 +894,7 @@
     },
     {
       "type": "anytls",
-      "tag": "node-44",
+      "tag": "node-46",
       "server": "im.frnhk.xyz",
       "server_port": 443,
       "password": "5d29cdae-ed6d-4db4-abc3-2e3eaa2e958a",
@@ -861,7 +913,7 @@
     },
     {
       "type": "anytls",
-      "tag": "node-45",
+      "tag": "node-47",
       "server": "sfu.gosthk.site",
       "server_port": 57180,
       "password": "8b29d12c-cba2-4024-9c2b-22852a2261ad",
@@ -880,7 +932,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "node-46",
+      "tag": "node-48",
       "server": "84.247.155.196",
       "server_port": 443,
       "method": "aes-256-gcm",
@@ -888,7 +940,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "node-47",
+      "tag": "node-49",
       "server": "8.216.17.86",
       "server_port": 6666,
       "method": "aes-256-gcm",
@@ -896,7 +948,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "node-48",
+      "tag": "node-50",
       "server": "47.74.41.139",
       "server_port": 5555,
       "method": "aes-256-gcm",
@@ -904,7 +956,7 @@
     },
     {
       "type": "anytls",
-      "tag": "node-49",
+      "tag": "node-51",
       "server": "5641sdds.df6h451rh.xin",
       "server_port": 443,
       "password": "0324fbc29561",
@@ -923,7 +975,7 @@
     },
     {
       "type": "trojan",
-      "tag": "node-50",
+      "tag": "node-52",
       "server": "ru-1.krugvpn.me",
       "server_port": 2095,
       "password": "loFIxnzejQ",
@@ -942,7 +994,7 @@
     },
     {
       "type": "anytls",
-      "tag": "node-51",
+      "tag": "node-53",
       "server": "a54ge.df6h451rh.xin",
       "server_port": 443,
       "password": "0324fbc29561",
@@ -961,7 +1013,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "node-52",
+      "tag": "node-54",
       "server": "102.37.156.224",
       "server_port": 443,
       "method": "chacha20-ietf-poly1305",
@@ -969,7 +1021,7 @@
     },
     {
       "type": "trojan",
-      "tag": "node-53",
+      "tag": "node-55",
       "server": "t29.emnode.top",
       "server_port": 3232,
       "password": "afb659e0-ffab-471e-b682-696f8c5b3c47",
@@ -988,7 +1040,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "node-54",
+      "tag": "node-56",
       "server": "8.211.131.30",
       "server_port": 5555,
       "method": "aes-256-gcm",
@@ -996,7 +1048,7 @@
     },
     {
       "type": "vmess",
-      "tag": "node-55",
+      "tag": "node-57",
       "server": "172.66.203.67",
       "server_port": 443,
       "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
@@ -1024,7 +1076,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "node-56",
+      "tag": "node-58",
       "server": "198.98.53.130",
       "server_port": 443,
       "method": "chacha20-ietf-poly1305",
@@ -1032,7 +1084,7 @@
     },
     {
       "type": "vmess",
-      "tag": "node-57",
+      "tag": "node-59",
       "server": "104.18.42.163",
       "server_port": 443,
       "uuid": "6a89a215-22bf-4bd7-9642-b95b2e09583a",
@@ -1060,7 +1112,7 @@
     },
     {
       "type": "vmess",
-      "tag": "node-58",
+      "tag": "node-60",
       "server": "guanwang.awsno.com",
       "server_port": 443,
       "uuid": "6a89a215-22bf-4bd7-9642-b95b2e09583a",
@@ -1085,7 +1137,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "node-59",
+      "tag": "node-61",
       "server": "16.61.237.83",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
@@ -1093,7 +1145,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "node-60",
+      "tag": "node-62",
       "server": "107.151.141.97",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
@@ -1101,7 +1153,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "node-61",
+      "tag": "node-63",
       "server": "18.170.221.76",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
@@ -1109,7 +1161,7 @@
     },
     {
       "type": "trojan",
-      "tag": "node-62",
+      "tag": "node-64",
       "server": "zhilegelian444.bpca2026.top",
       "server_port": 443,
       "password": "918cca0d-641f-4160-b3d2-1e48c15d1dd0",
@@ -1135,7 +1187,7 @@
     },
     {
       "type": "trojan",
-      "tag": "node-63",
+      "tag": "node-65",
       "server": "45.192.200.133",
       "server_port": 443,
       "password": "918cca0d-641f-4160-b3d2-1e48c15d1dd0",
@@ -1161,15 +1213,32 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "node-64",
+      "tag": "node-66",
       "server": "138.2.6.122",
       "server_port": 10001,
       "method": "aes-128-gcm",
       "password": "Vk1Zid3Cjybl80vYCWPk/g=="
     },
     {
+      "type": "vmess",
+      "tag": "node-67",
+      "server": "farsh.barfobaroon.ir",
+      "server_port": 10443,
+      "uuid": "93167556-bd88-4571-90c3-71e31d7a3bc9",
+      "security": "auto",
+      "alter_id": 0
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "node-68",
+      "server": "54.217.18.41",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
+    },
+    {
       "type": "anytls",
-      "tag": "node-65",
+      "tag": "node-69",
       "server": "ibsdsf.df6h451rh.xin",
       "server_port": 443,
       "password": "2902c46c8493",
@@ -1254,7 +1323,11 @@
         "node-62",
         "node-63",
         "node-64",
-        "node-65"
+        "node-65",
+        "node-66",
+        "node-67",
+        "node-68",
+        "node-69"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "2m",
@@ -1330,7 +1403,11 @@
         "node-62",
         "node-63",
         "node-64",
-        "node-65"
+        "node-65",
+        "node-66",
+        "node-67",
+        "node-68",
+        "node-69"
       ],
       "default": "auto"
     },
