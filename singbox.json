@@ -407,25 +407,12 @@
     {
       "type": "anytls",
       "tag": "node-18",
-      "server": "104.223.109.230",
-      "server_port": 35001,
-      "password": "0632de92-5f0c-495f-abd1-5b8f24805b4e",
-      "tls": {
-        "enabled": true,
-        "server_name": "bing.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "type": "anytls",
-      "tag": "node-19",
       "server": "5641sdds.df6h451rh.xin",
       "server_port": 443,
       "password": "0324fbc29561",
+      "idle_session_check_interval": "30s",
+      "idle_session_timeout": "30s",
+      "min_idle_session": 1,
       "tls": {
         "enabled": true,
         "server_name": "images.ctfassets.net",
@@ -438,10 +425,13 @@
     },
     {
       "type": "anytls",
-      "tag": "node-20",
+      "tag": "node-19",
       "server": "rtifgjdr.df6h451rh.xin",
       "server_port": 443,
       "password": "2902c46c8493",
+      "idle_session_check_interval": "30s",
+      "idle_session_timeout": "30s",
+      "min_idle_session": 1,
       "tls": {
         "enabled": true,
         "server_name": "docs.microsoft.com",
@@ -454,7 +444,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "node-21",
+      "tag": "node-20",
       "server": "ipv4.ap-northeast-1.aws.proxy.moslb.com",
       "server_port": 8087,
       "method": "chacha20-ietf-poly1305",
@@ -483,12 +473,12 @@
         "node-17",
         "node-18",
         "node-19",
-        "node-20",
-        "node-21"
+        "node-20"
       ],
       "url": "https://www.gstatic.com/generate_204",
-      "interval": "2m",
-      "tolerance": 50,
+      "interval": "3m",
+      "tolerance": 80,
+      "idle_timeout": "30m",
       "interrupt_exist_connections": false
     },
     {
@@ -515,8 +505,7 @@
         "node-17",
         "node-18",
         "node-19",
-        "node-20",
-        "node-21"
+        "node-20"
       ],
       "default": "auto"
     },

@@ -240,16 +240,7 @@ proxies:
       short-id: efe2b02155fac1e4
     servername: ea22e7t.es4.nodegate.club
     client-fingerprint: firefox
-  - name: " US 18 [anytls]"
-    type: anytls
-    server: 104.223.109.230
-    port: "35001"
-    password: 0632de92-5f0c-495f-abd1-5b8f24805b4e
-    sni: bing.com
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    udp: true
-  - name: " HK 19 [anytls]"
+  - name: " HK 18 [anytls]"
     type: anytls
     server: 5641sdds.df6h451rh.xin
     port: "443"
@@ -258,7 +249,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " TW 20 [anytls]"
+  - name: " TW 19 [anytls]"
     type: anytls
     server: rtifgjdr.df6h451rh.xin
     port: "443"
@@ -267,7 +258,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: node-21-ss
+  - name: node-20-ss
     type: ss
     server: ipv4.ap-northeast-1.aws.proxy.moslb.com
     port: "8087"
@@ -300,10 +291,9 @@ proxy-groups:
       - " JP 15 [vless]"
       - node-16-vless
       - " ES 17 [vless]"
-      - " US 18 [anytls]"
-      - " HK 19 [anytls]"
-      - " TW 20 [anytls]"
-      - node-21-ss
+      - " HK 18 [anytls]"
+      - " TW 19 [anytls]"
+      - node-20-ss
   - name: FALLBACK
     type: fallback
     url: 'https://www.gstatic.com/generate_204'
@@ -327,10 +317,9 @@ proxy-groups:
       - " JP 15 [vless]"
       - node-16-vless
       - " ES 17 [vless]"
-      - " US 18 [anytls]"
-      - " HK 19 [anytls]"
-      - " TW 20 [anytls]"
-      - node-21-ss
+      - " HK 18 [anytls]"
+      - " TW 19 [anytls]"
+      - node-20-ss
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT
