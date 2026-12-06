@@ -160,6 +160,46 @@ proxies:
         Host: jp3.yohototo.top
   - name: node-12-vless
     type: vless
+    server: a8083et.de28.hopnode.icu
+    port: "443"
+    uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+    network: tcp
+    tls: true
+    udp: true
+    reality-opts:
+      public-key: Y81QCjOMhz6jTlUqV-GZNlF0JVt51Xy33Ssag6y6STM
+      short-id: 39496c3904d5ab31
+    servername: a8083et.de28.hopnode.icu
+    client-fingerprint: firefox
+  - name: node-13-vless
+    type: vless
+    server: 213.142.149.239
+    port: "2087"
+    uuid: 5ddcaaec-c8c2-4439-85d7-1b118fe239ec
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: 61026e86ff8385a4.novarix.ir
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    alpn:
+      - h2
+      - http/1.1
+  - name: node-14-vless
+    type: vless
+    server: 47.77.239.41
+    port: "443"
+    uuid: cb42c4e1-bf58-4236-b2ca-80683b1f2562
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: 47.77.239.41
+    skip-cert-verify: true
+    client-fingerprint: chrome
+  - name: node-15-vless
+    type: vless
     server: 104.18.37.228
     port: "8080"
     uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
@@ -170,7 +210,7 @@ proxies:
       path: /
       headers:
         Host: free.nadun.store
-  - name: node-13-vless
+  - name: node-16-vless
     type: vless
     server: 136.148.83.69
     port: "443"
@@ -181,7 +221,7 @@ proxies:
     servername: szqbx-ru-77dc.my-fade.cloud
     skip-cert-verify: true
     client-fingerprint: chrome
-  - name: " US 14 [vless]"
+  - name: " US 17 [vless]"
     type: vless
     server: 170.114.52.2
     port: "443"
@@ -196,19 +236,7 @@ proxies:
       path: /
       headers:
         Host: matrix.phonicsindia.mobi
-  - name: node-15-vless
-    type: vless
-    server: 47.77.239.41
-    port: "443"
-    uuid: cb42c4e1-bf58-4236-b2ca-80683b1f2562
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    servername: 47.77.239.41
-    skip-cert-verify: true
-    client-fingerprint: chrome
-  - name: " FI 16 [trojan]"
+  - name: " FI 18 [trojan]"
     type: trojan
     server: 64.188.107.131
     port: "8443"
@@ -220,7 +248,7 @@ proxies:
     alpn:
       - h2
       - http/1.1
-  - name: " PL 17 [trojan]"
+  - name: " PL 19 [trojan]"
     type: trojan
     server: 48.102.58.64
     port: "7443"
@@ -229,7 +257,7 @@ proxies:
     skip-cert-verify: true
     udp: true
     client-fingerprint: chrome
-  - name: " HK 18 [anytls]"
+  - name: " HK 20 [anytls]"
     type: anytls
     server: 5641sdds.df6h451rh.xin
     port: "443"
@@ -238,7 +266,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " TW 19 [anytls]"
+  - name: " TW 21 [anytls]"
     type: anytls
     server: rtifgjdr.df6h451rh.xin
     port: "443"
@@ -247,7 +275,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " US 20 [anytls]"
+  - name: " US 22 [anytls]"
     type: anytls
     server: sdf65h46wr.df6h451rh.xin
     port: "443"
@@ -256,16 +284,44 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: node-21-ss
+  - name: node-23-ss
     type: ss
     server: 18.132.194.203
     port: "443"
     cipher: 2022-blake3-chacha20-poly1305
     password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
     udp: true
-  - name: node-22-ss
+  - name: node-24-ss
     type: ss
     server: 3.9.13.148
+    port: "443"
+    cipher: 2022-blake3-chacha20-poly1305
+    password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+    udp: true
+  - name: node-25-ss
+    type: ss
+    server: 3.252.166.204
+    port: "443"
+    cipher: 2022-blake3-chacha20-poly1305
+    password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+    udp: true
+  - name: node-26-ss
+    type: ss
+    server: 34.245.79.222
+    port: "443"
+    cipher: 2022-blake3-chacha20-poly1305
+    password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+    udp: true
+  - name: node-27-ss
+    type: ss
+    server: 3.72.1.172
+    port: "443"
+    cipher: 2022-blake3-chacha20-poly1305
+    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    udp: true
+  - name: node-28-ss
+    type: ss
+    server: 18.171.135.137
     port: "443"
     cipher: 2022-blake3-chacha20-poly1305
     password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
@@ -292,15 +348,21 @@ proxy-groups:
       - " JP 11 [vless]"
       - node-12-vless
       - node-13-vless
-      - " US 14 [vless]"
+      - node-14-vless
       - node-15-vless
-      - " FI 16 [trojan]"
-      - " PL 17 [trojan]"
-      - " HK 18 [anytls]"
-      - " TW 19 [anytls]"
-      - " US 20 [anytls]"
-      - node-21-ss
-      - node-22-ss
+      - node-16-vless
+      - " US 17 [vless]"
+      - " FI 18 [trojan]"
+      - " PL 19 [trojan]"
+      - " HK 20 [anytls]"
+      - " TW 21 [anytls]"
+      - " US 22 [anytls]"
+      - node-23-ss
+      - node-24-ss
+      - node-25-ss
+      - node-26-ss
+      - node-27-ss
+      - node-28-ss
   - name: FALLBACK
     type: fallback
     url: 'https://www.gstatic.com/generate_204'
@@ -320,15 +382,21 @@ proxy-groups:
       - " JP 11 [vless]"
       - node-12-vless
       - node-13-vless
-      - " US 14 [vless]"
+      - node-14-vless
       - node-15-vless
-      - " FI 16 [trojan]"
-      - " PL 17 [trojan]"
-      - " HK 18 [anytls]"
-      - " TW 19 [anytls]"
-      - " US 20 [anytls]"
-      - node-21-ss
-      - node-22-ss
+      - node-16-vless
+      - " US 17 [vless]"
+      - " FI 18 [trojan]"
+      - " PL 19 [trojan]"
+      - " HK 20 [anytls]"
+      - " TW 21 [anytls]"
+      - " US 22 [anytls]"
+      - node-23-ss
+      - node-24-ss
+      - node-25-ss
+      - node-26-ss
+      - node-27-ss
+      - node-28-ss
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT
