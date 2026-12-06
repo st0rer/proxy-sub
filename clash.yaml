@@ -217,6 +217,44 @@ proxies:
         Host: jp3.yohototo.top
   - name: node-16-vless
     type: vless
+    server: 136.148.83.69
+    port: "443"
+    uuid: 666821a2-5c3d-0001-a56f-5a3a562d7324
+    network: tcp
+    tls: true
+    udp: true
+    servername: szqbx-ru-77dc.my-fade.cloud
+    skip-cert-verify: true
+    client-fingerprint: chrome
+  - name: " US 17 [vless]"
+    type: vless
+    server: 170.114.52.2
+    port: "443"
+    uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
+    network: ws
+    tls: true
+    udp: true
+    servername: matrix.phonicsindia.mobi
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    ws-opts:
+      path: /
+      headers:
+        Host: matrix.phonicsindia.mobi
+  - name: node-18-vless
+    type: vless
+    server: 47.77.239.41
+    port: "443"
+    uuid: cb42c4e1-bf58-4236-b2ca-80683b1f2562
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: 47.77.239.41
+    skip-cert-verify: true
+    client-fingerprint: chrome
+  - name: node-19-vless
+    type: vless
     server: 104.18.37.228
     port: "8080"
     uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
@@ -227,7 +265,7 @@ proxies:
       path: /
       headers:
         Host: free.nadun.store
-  - name: " ES 17 [vless]"
+  - name: " ES 20 [vless]"
     type: vless
     server: 196.242.10.24
     port: "443"
@@ -240,7 +278,7 @@ proxies:
       short-id: efe2b02155fac1e4
     servername: ea22e7t.es4.nodegate.club
     client-fingerprint: firefox
-  - name: " HK 18 [anytls]"
+  - name: " HK 21 [anytls]"
     type: anytls
     server: 5641sdds.df6h451rh.xin
     port: "443"
@@ -249,7 +287,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " TW 19 [anytls]"
+  - name: " TW 22 [anytls]"
     type: anytls
     server: rtifgjdr.df6h451rh.xin
     port: "443"
@@ -258,7 +296,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: node-20-ss
+  - name: node-23-ss
     type: ss
     server: ipv4.ap-northeast-1.aws.proxy.moslb.com
     port: "8087"
@@ -290,10 +328,13 @@ proxy-groups:
       - " NL 14 [vless]"
       - " JP 15 [vless]"
       - node-16-vless
-      - " ES 17 [vless]"
-      - " HK 18 [anytls]"
-      - " TW 19 [anytls]"
-      - node-20-ss
+      - " US 17 [vless]"
+      - node-18-vless
+      - node-19-vless
+      - " ES 20 [vless]"
+      - " HK 21 [anytls]"
+      - " TW 22 [anytls]"
+      - node-23-ss
   - name: FALLBACK
     type: fallback
     url: 'https://www.gstatic.com/generate_204'
@@ -316,10 +357,13 @@ proxy-groups:
       - " NL 14 [vless]"
       - " JP 15 [vless]"
       - node-16-vless
-      - " ES 17 [vless]"
-      - " HK 18 [anytls]"
-      - " TW 19 [anytls]"
-      - node-20-ss
+      - " US 17 [vless]"
+      - node-18-vless
+      - node-19-vless
+      - " ES 20 [vless]"
+      - " HK 21 [anytls]"
+      - " TW 22 [anytls]"
+      - node-23-ss
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT
