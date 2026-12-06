@@ -372,6 +372,20 @@
     {
       "type": "vless",
       "tag": "node-16",
+      "server": "104.18.37.228",
+      "server_port": 8080,
+      "uuid": "990bf436-f1b9-4e7f-857d-14378acc4ae5",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "free.nadun.store"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "node-17",
       "server": "136.148.83.69",
       "server_port": 443,
       "uuid": "666821a2-5c3d-0001-a56f-5a3a562d7324",
@@ -387,7 +401,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-17",
+      "tag": "node-18",
       "server": "170.114.52.2",
       "server_port": 443,
       "uuid": "b19c62cc-f2c2-4895-aee1-978a0f58f8c8",
@@ -410,7 +424,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-18",
+      "tag": "node-19",
       "server": "47.77.239.41",
       "server_port": 443,
       "uuid": "cb42c4e1-bf58-4236-b2ca-80683b1f2562",
@@ -422,20 +436,6 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-19",
-      "server": "104.18.37.228",
-      "server_port": 8080,
-      "uuid": "990bf436-f1b9-4e7f-857d-14378acc4ae5",
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "free.nadun.store"
         }
       }
     },
@@ -507,6 +507,30 @@
       "password": "fuckfuckxjpgfw"
     },
     {
+      "type": "shadowsocks",
+      "tag": "node-24",
+      "server": "18.132.194.203",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "node-25",
+      "server": "3.9.13.148",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "node-26",
+      "server": "ssospsll.rovfelo.ir",
+      "server_port": 58413,
+      "method": "2022-blake3-aes-128-gcm",
+      "password": "Qe2jWXfTcV+3WjuDp55hOQ==:iPwhuUnfvege100tQ9c14Q=="
+    },
+    {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
@@ -532,7 +556,10 @@
         "node-20",
         "node-21",
         "node-22",
-        "node-23"
+        "node-23",
+        "node-24",
+        "node-25",
+        "node-26"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -567,7 +594,10 @@
         "node-20",
         "node-21",
         "node-22",
-        "node-23"
+        "node-23",
+        "node-24",
+        "node-25",
+        "node-26"
       ],
       "default": "auto"
     },

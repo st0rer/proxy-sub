@@ -217,6 +217,18 @@ proxies:
         Host: jp3.yohototo.top
   - name: node-16-vless
     type: vless
+    server: 104.18.37.228
+    port: "8080"
+    uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+    network: ws
+    tls: false
+    udp: true
+    ws-opts:
+      path: /
+      headers:
+        Host: free.nadun.store
+  - name: node-17-vless
+    type: vless
     server: 136.148.83.69
     port: "443"
     uuid: 666821a2-5c3d-0001-a56f-5a3a562d7324
@@ -226,7 +238,7 @@ proxies:
     servername: szqbx-ru-77dc.my-fade.cloud
     skip-cert-verify: true
     client-fingerprint: chrome
-  - name: " US 17 [vless]"
+  - name: " US 18 [vless]"
     type: vless
     server: 170.114.52.2
     port: "443"
@@ -241,7 +253,7 @@ proxies:
       path: /
       headers:
         Host: matrix.phonicsindia.mobi
-  - name: node-18-vless
+  - name: node-19-vless
     type: vless
     server: 47.77.239.41
     port: "443"
@@ -253,18 +265,6 @@ proxies:
     servername: 47.77.239.41
     skip-cert-verify: true
     client-fingerprint: chrome
-  - name: node-19-vless
-    type: vless
-    server: 104.18.37.228
-    port: "8080"
-    uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-    network: ws
-    tls: false
-    udp: true
-    ws-opts:
-      path: /
-      headers:
-        Host: free.nadun.store
   - name: " ES 20 [vless]"
     type: vless
     server: 196.242.10.24
@@ -303,6 +303,27 @@ proxies:
     cipher: chacha20-ietf-poly1305
     password: fuckfuckxjpgfw
     udp: true
+  - name: node-24-ss
+    type: ss
+    server: 18.132.194.203
+    port: "443"
+    cipher: 2022-blake3-chacha20-poly1305
+    password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+    udp: true
+  - name: node-25-ss
+    type: ss
+    server: 3.9.13.148
+    port: "443"
+    cipher: 2022-blake3-chacha20-poly1305
+    password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+    udp: true
+  - name: node-26-ss
+    type: ss
+    server: ssospsll.rovfelo.ir
+    port: "58413"
+    cipher: 2022-blake3-aes-128-gcm
+    password: "Qe2jWXfTcV+3WjuDp55hOQ==:iPwhuUnfvege100tQ9c14Q=="
+    udp: true
 
 proxy-groups:
   - name: AUTO
@@ -328,13 +349,16 @@ proxy-groups:
       - " NL 14 [vless]"
       - " JP 15 [vless]"
       - node-16-vless
-      - " US 17 [vless]"
-      - node-18-vless
+      - node-17-vless
+      - " US 18 [vless]"
       - node-19-vless
       - " ES 20 [vless]"
       - " HK 21 [anytls]"
       - " TW 22 [anytls]"
       - node-23-ss
+      - node-24-ss
+      - node-25-ss
+      - node-26-ss
   - name: FALLBACK
     type: fallback
     url: 'https://www.gstatic.com/generate_204'
@@ -357,13 +381,16 @@ proxy-groups:
       - " NL 14 [vless]"
       - " JP 15 [vless]"
       - node-16-vless
-      - " US 17 [vless]"
-      - node-18-vless
+      - node-17-vless
+      - " US 18 [vless]"
       - node-19-vless
       - " ES 20 [vless]"
       - " HK 21 [anytls]"
       - " TW 22 [anytls]"
       - node-23-ss
+      - node-24-ss
+      - node-25-ss
+      - node-26-ss
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT
