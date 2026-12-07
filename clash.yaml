@@ -186,20 +186,7 @@ proxies:
     client-fingerprint: firefox
     grpc-opts:
       grpc-service-name: grpc
-  - name: node-14-vless
-    type: vless
-    server: upload.plumstatic.com
-    port: "443"
-    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-    network: ws
-    tls: true
-    udp: true
-    servername: upload.plumstatic.com
-    skip-cert-verify: true
-    client-fingerprint: chrome
-    ws-opts:
-      path: /ws
-  - name: " FR 15 [vless]"
+  - name: " FR 14 [vless]"
     type: vless
     server: data.plumstatic.com
     port: "443"
@@ -212,6 +199,21 @@ proxies:
     client-fingerprint: chrome
     ws-opts:
       path: /ws
+  - name: node-15-vless
+    type: vless
+    server: content.plumstatic.com
+    port: "443"
+    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+    network: ws
+    tls: true
+    udp: true
+    servername: content.plumstatic.com
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    ws-opts:
+      path: /ws
+      max-early-data: "2560"
+      early-data-header-name: Sec-WebSocket-Protocol
   - name: node-16-vless
     type: vless
     server: 136.148.83.69
@@ -417,8 +419,8 @@ proxy-groups:
       - " US 11 [vless]"
       - " JP 12 [vless]"
       - " LV 13 [vless]"
-      - node-14-vless
-      - " FR 15 [vless]"
+      - " FR 14 [vless]"
+      - node-15-vless
       - node-16-vless
       - " US 17 [vless]"
       - node-18-vless
@@ -458,8 +460,8 @@ proxy-groups:
       - " US 11 [vless]"
       - " JP 12 [vless]"
       - " LV 13 [vless]"
-      - node-14-vless
-      - " FR 15 [vless]"
+      - " FR 14 [vless]"
+      - node-15-vless
       - node-16-vless
       - " US 17 [vless]"
       - node-18-vless
