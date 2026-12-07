@@ -480,18 +480,6 @@ proxies:
       grpc-service-name: grpc
   - name: node-34-vless
     type: vless
-    server: 104.18.37.228
-    port: "8080"
-    uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-    network: ws
-    tls: false
-    udp: true
-    ws-opts:
-      path: /
-      headers:
-        Host: free.nadun.store
-  - name: node-35-vless
-    type: vless
     server: 47.77.239.41
     port: "443"
     uuid: cb42c4e1-bf58-4236-b2ca-80683b1f2562
@@ -502,6 +490,18 @@ proxies:
     servername: 47.77.239.41
     skip-cert-verify: true
     client-fingerprint: chrome
+  - name: node-35-vless
+    type: vless
+    server: 104.18.37.228
+    port: "8080"
+    uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+    network: ws
+    tls: false
+    udp: true
+    ws-opts:
+      path: /
+      headers:
+        Host: free.nadun.store
   - name: node-36-vless
     type: vless
     server: 136.148.83.69
