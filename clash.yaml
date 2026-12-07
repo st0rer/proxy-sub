@@ -236,7 +236,21 @@ proxies:
       path: /
       headers:
         Host: matrix.phonicsindia.mobi
-  - name: " FI 18 [trojan]"
+  - name: node-18-vless
+    type: vless
+    server: 33999at.de22.hopnode.icu
+    port: "443"
+    uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
+      short-id: 217d9020b82aa769
+    servername: 33999at.de22.hopnode.icu
+    client-fingerprint: chrome
+  - name: " FI 19 [trojan]"
     type: trojan
     server: 64.188.107.131
     port: "8443"
@@ -248,7 +262,7 @@ proxies:
     alpn:
       - h2
       - http/1.1
-  - name: " PL 19 [trojan]"
+  - name: " PL 20 [trojan]"
     type: trojan
     server: 48.102.58.64
     port: "7443"
@@ -257,7 +271,7 @@ proxies:
     skip-cert-verify: true
     udp: true
     client-fingerprint: chrome
-  - name: " HK 20 [anytls]"
+  - name: " HK 21 [anytls]"
     type: anytls
     server: 5641sdds.df6h451rh.xin
     port: "443"
@@ -266,7 +280,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " TW 21 [anytls]"
+  - name: " TW 22 [anytls]"
     type: anytls
     server: rtifgjdr.df6h451rh.xin
     port: "443"
@@ -275,7 +289,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " US 22 [anytls]"
+  - name: " US 23 [anytls]"
     type: anytls
     server: sdf65h46wr.df6h451rh.xin
     port: "443"
@@ -284,47 +298,61 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: node-23-ss
+  - name: node-24-ss
     type: ss
     server: 18.132.194.203
     port: "443"
     cipher: 2022-blake3-chacha20-poly1305
     password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
     udp: true
-  - name: node-24-ss
+  - name: node-25-ss
     type: ss
     server: 3.9.13.148
     port: "443"
     cipher: 2022-blake3-chacha20-poly1305
     password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
     udp: true
-  - name: node-25-ss
+  - name: node-26-ss
     type: ss
     server: 3.252.166.204
     port: "443"
     cipher: 2022-blake3-chacha20-poly1305
     password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
     udp: true
-  - name: node-26-ss
+  - name: node-27-ss
     type: ss
     server: 34.245.79.222
     port: "443"
     cipher: 2022-blake3-chacha20-poly1305
     password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
     udp: true
-  - name: node-27-ss
+  - name: node-28-ss
     type: ss
     server: 3.72.1.172
     port: "443"
     cipher: 2022-blake3-chacha20-poly1305
     password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
     udp: true
-  - name: node-28-ss
+  - name: node-29-ss
     type: ss
     server: 18.171.135.137
     port: "443"
     cipher: 2022-blake3-chacha20-poly1305
     password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+    udp: true
+  - name: node-30-ss
+    type: ss
+    server: 3.66.163.123
+    port: "443"
+    cipher: 2022-blake3-chacha20-poly1305
+    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    udp: true
+  - name: node-31-ss
+    type: ss
+    server: 3.71.255.46
+    port: "443"
+    cipher: 2022-blake3-chacha20-poly1305
+    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
     udp: true
 
 proxy-groups:
@@ -352,17 +380,20 @@ proxy-groups:
       - node-15-vless
       - node-16-vless
       - " US 17 [vless]"
-      - " FI 18 [trojan]"
-      - " PL 19 [trojan]"
-      - " HK 20 [anytls]"
-      - " TW 21 [anytls]"
-      - " US 22 [anytls]"
-      - node-23-ss
+      - node-18-vless
+      - " FI 19 [trojan]"
+      - " PL 20 [trojan]"
+      - " HK 21 [anytls]"
+      - " TW 22 [anytls]"
+      - " US 23 [anytls]"
       - node-24-ss
       - node-25-ss
       - node-26-ss
       - node-27-ss
       - node-28-ss
+      - node-29-ss
+      - node-30-ss
+      - node-31-ss
   - name: FALLBACK
     type: fallback
     url: 'https://www.gstatic.com/generate_204'
@@ -386,17 +417,20 @@ proxy-groups:
       - node-15-vless
       - node-16-vless
       - " US 17 [vless]"
-      - " FI 18 [trojan]"
-      - " PL 19 [trojan]"
-      - " HK 20 [anytls]"
-      - " TW 21 [anytls]"
-      - " US 22 [anytls]"
-      - node-23-ss
+      - node-18-vless
+      - " FI 19 [trojan]"
+      - " PL 20 [trojan]"
+      - " HK 21 [anytls]"
+      - " TW 22 [anytls]"
+      - " US 23 [anytls]"
       - node-24-ss
       - node-25-ss
       - node-26-ss
       - node-27-ss
       - node-28-ss
+      - node-29-ss
+      - node-30-ss
+      - node-31-ss
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT
