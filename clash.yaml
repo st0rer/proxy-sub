@@ -138,19 +138,7 @@ proxies:
       short-id: c7f3a060
     servername: www.tesla.com
     client-fingerprint: chrome
-  - name: " DE 11 [vless]"
-    type: vless
-    server: 185.248.143.193
-    port: "443"
-    uuid: 1424f95b-c05f-43c8-b43c-6eb6c8f87066
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    servername: guoshuaitkdg2.chujunwenhua.cc
-    skip-cert-verify: true
-    client-fingerprint: safari
-  - name: node-12-vless
+  - name: node-11-vless
     type: vless
     server: 5.23.53.44
     port: "443"
@@ -165,6 +153,18 @@ proxies:
       - http/1.1
     ws-opts:
       path: /
+  - name: " DE 12 [vless]"
+    type: vless
+    server: 185.248.143.193
+    port: "443"
+    uuid: 1424f95b-c05f-43c8-b43c-6eb6c8f87066
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: guoshuaitkdg2.chujunwenhua.cc
+    skip-cert-verify: true
+    client-fingerprint: safari
   - name: " NL 13 [vless]"
     type: vless
     server: 89.150.34.120
@@ -332,8 +332,8 @@ proxy-groups:
       - " US 08 [vless]"
       - " KR 09 [vless]"
       - " JP 10 [vless]"
-      - " DE 11 [vless]"
-      - node-12-vless
+      - node-11-vless
+      - " DE 12 [vless]"
       - " NL 13 [vless]"
       - node-14-vless
       - node-15-vless
@@ -364,8 +364,8 @@ proxy-groups:
       - " US 08 [vless]"
       - " KR 09 [vless]"
       - " JP 10 [vless]"
-      - " DE 11 [vless]"
-      - node-12-vless
+      - node-11-vless
+      - " DE 12 [vless]"
       - " NL 13 [vless]"
       - node-14-vless
       - node-15-vless
