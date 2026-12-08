@@ -419,6 +419,19 @@ proxies:
       grpc-service-name: fd7b2ebfdde7
   - name: node-30-vless
     type: vless
+    server: kr.kefenhuimin.com
+    port: "9001"
+    uuid: dda82e57-02c8-4d0b-9c6c-c2945e5509e5
+    network: tcp
+    tls: true
+    udp: true
+    reality-opts:
+      public-key: Ep_RxUq0kSY2xhXtVRHJNQPgl3V_T4UGhTzOYXVPQEk
+      short-id: 458ff70ea97eeac2
+    servername: www.apple.com
+    client-fingerprint: chrome
+  - name: node-31-vless
+    type: vless
     server: wallweb-dd2e-69e6-ilg7rc.cranl.net
     port: "443"
     uuid: 69e67b28-2e41-4ded-b66e-5a1bba9d4cfd
@@ -432,7 +445,7 @@ proxies:
       path: /vless
       headers:
         Host: wallweb-dd2e-69e6-ilg7rc.cranl.net
-  - name: node-31-vless
+  - name: node-32-vless
     type: vless
     server: wallweb-f078.shipzo.tech
     port: "443"
@@ -447,7 +460,7 @@ proxies:
       path: /vless
       headers:
         Host: wallweb-f078.shipzo.tech
-  - name: node-32-vless
+  - name: node-33-vless
     type: vless
     server: 47.77.239.41
     port: "443"
@@ -459,7 +472,7 @@ proxies:
     servername: 47.77.239.41
     skip-cert-verify: true
     client-fingerprint: chrome
-  - name: node-33-vless
+  - name: node-34-vless
     type: vless
     server: 136.148.83.69
     port: "443"
@@ -470,7 +483,7 @@ proxies:
     servername: szqbx-ru-77dc.my-fade.cloud
     skip-cert-verify: true
     client-fingerprint: chrome
-  - name: " US 34 [vless]"
+  - name: " US 35 [vless]"
     type: vless
     server: 170.114.52.2
     port: "443"
@@ -485,7 +498,7 @@ proxies:
       path: /
       headers:
         Host: matrix.phonicsindia.mobi
-  - name: node-35-vless
+  - name: node-36-vless
     type: vless
     server: 136.148.83.69
     port: "443"
@@ -496,7 +509,7 @@ proxies:
     servername: szqbx-ru-77dc.my-fade.cloud
     skip-cert-verify: true
     client-fingerprint: chrome
-  - name: " HK 36 [anytls]"
+  - name: " HK 37 [anytls]"
     type: anytls
     server: ibsdsf.df6h451rh.xin
     port: "443"
@@ -505,7 +518,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " HK 37 [anytls]"
+  - name: " HK 38 [anytls]"
     type: anytls
     server: 5641sdds.df6h451rh.xin
     port: "443"
@@ -514,7 +527,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " TW 38 [anytls]"
+  - name: " TW 39 [anytls]"
     type: anytls
     server: rtifgjdr.df6h451rh.xin
     port: "443"
@@ -523,7 +536,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: node-39-vmess
+  - name: node-40-vmess
     type: vmess
     server: 161.118.136.62
     port: "23620"
@@ -535,19 +548,26 @@ proxies:
     network: ws
     ws-opts:
       path: /
-  - name: node-40-ss
+  - name: node-41-ss
     type: ss
     server: 35.180.210.22
     port: "443"
     cipher: 2022-blake3-chacha20-poly1305
     password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
     udp: true
-  - name: node-41-ss
+  - name: node-42-ss
     type: ss
     server: 15.188.78.80
     port: "443"
     cipher: 2022-blake3-chacha20-poly1305
     password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+    udp: true
+  - name: node-43-ss
+    type: ss
+    server: 54.75.72.31
+    port: "443"
+    cipher: 2022-blake3-chacha20-poly1305
+    password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
     udp: true
 
 proxy-groups:
@@ -591,14 +611,16 @@ proxy-groups:
       - node-31-vless
       - node-32-vless
       - node-33-vless
-      - " US 34 [vless]"
-      - node-35-vless
-      - " HK 36 [anytls]"
+      - node-34-vless
+      - " US 35 [vless]"
+      - node-36-vless
       - " HK 37 [anytls]"
-      - " TW 38 [anytls]"
-      - node-39-vmess
-      - node-40-ss
+      - " HK 38 [anytls]"
+      - " TW 39 [anytls]"
+      - node-40-vmess
       - node-41-ss
+      - node-42-ss
+      - node-43-ss
   - name: FALLBACK
     type: fallback
     url: 'https://www.gstatic.com/generate_204'
@@ -638,14 +660,16 @@ proxy-groups:
       - node-31-vless
       - node-32-vless
       - node-33-vless
-      - " US 34 [vless]"
-      - node-35-vless
-      - " HK 36 [anytls]"
+      - node-34-vless
+      - " US 35 [vless]"
+      - node-36-vless
       - " HK 37 [anytls]"
-      - " TW 38 [anytls]"
-      - node-39-vmess
-      - node-40-ss
+      - " HK 38 [anytls]"
+      - " TW 39 [anytls]"
+      - node-40-vmess
       - node-41-ss
+      - node-42-ss
+      - node-43-ss
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT
