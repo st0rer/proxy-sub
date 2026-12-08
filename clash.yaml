@@ -181,6 +181,45 @@ proxies:
       grpc-service-name: sync.v1.RelayService
   - name: node-13-vless
     type: vless
+    server: s3.plumstatic.com
+    port: "443"
+    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+    network: ws
+    tls: true
+    udp: true
+    servername: s3.plumstatic.com
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    ws-opts:
+      path: /ws
+  - name: node-14-vless
+    type: vless
+    server: upload.plumstatic.com
+    port: "443"
+    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+    network: ws
+    tls: true
+    udp: true
+    servername: upload.plumstatic.com
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    ws-opts:
+      path: /ws
+  - name: node-15-vless
+    type: vless
+    server: data.plumstatic.com
+    port: "443"
+    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+    network: ws
+    tls: true
+    udp: true
+    servername: data.plumstatic.com
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    ws-opts:
+      path: /ws
+  - name: node-16-vless
+    type: vless
     server: wallweb-dd2e-69e6-ilg7rc.cranl.net
     port: "443"
     uuid: 69e67b28-2e41-4ded-b66e-5a1bba9d4cfd
@@ -194,7 +233,7 @@ proxies:
       path: /vless
       headers:
         Host: wallweb-dd2e-69e6-ilg7rc.cranl.net
-  - name: node-14-vless
+  - name: node-17-vless
     type: vless
     server: wallweb-f078.shipzo.tech
     port: "443"
@@ -209,7 +248,7 @@ proxies:
       path: /vless
       headers:
         Host: wallweb-f078.shipzo.tech
-  - name: node-15-vless
+  - name: node-18-vless
     type: vless
     server: 47.77.239.41
     port: "443"
@@ -221,7 +260,7 @@ proxies:
     servername: 47.77.239.41
     skip-cert-verify: true
     client-fingerprint: chrome
-  - name: node-16-vless
+  - name: node-19-vless
     type: vless
     server: 136.148.83.69
     port: "443"
@@ -232,7 +271,7 @@ proxies:
     servername: szqbx-ru-77dc.my-fade.cloud
     skip-cert-verify: true
     client-fingerprint: chrome
-  - name: " US 17 [vless]"
+  - name: " US 20 [vless]"
     type: vless
     server: 170.114.52.2
     port: "443"
@@ -247,7 +286,7 @@ proxies:
       path: /
       headers:
         Host: matrix.phonicsindia.mobi
-  - name: node-18-vless
+  - name: node-21-vless
     type: vless
     server: 136.148.83.69
     port: "443"
@@ -258,7 +297,7 @@ proxies:
     servername: szqbx-ru-77dc.my-fade.cloud
     skip-cert-verify: true
     client-fingerprint: chrome
-  - name: " HK 19 [anytls]"
+  - name: " HK 22 [anytls]"
     type: anytls
     server: ibsdsf.df6h451rh.xin
     port: "443"
@@ -267,7 +306,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " TW 20 [anytls]"
+  - name: " TW 23 [anytls]"
     type: anytls
     server: rtifgjdr.df6h451rh.xin
     port: "443"
@@ -276,7 +315,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " HK 21 [anytls]"
+  - name: " HK 24 [anytls]"
     type: anytls
     server: 5641sdds.df6h451rh.xin
     port: "443"
@@ -285,7 +324,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " TW 22 [anytls]"
+  - name: " TW 25 [anytls]"
     type: anytls
     server: a54ge.df6h451rh.xin
     port: "443"
@@ -294,7 +333,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " US 23 [trojan]"
+  - name: " US 26 [trojan]"
     type: trojan
     server: daishu8.nanmei56654.com
     port: "29375"
@@ -303,7 +342,7 @@ proxies:
     skip-cert-verify: true
     udp: true
     client-fingerprint: chrome
-  - name: " US 24 [anytls]"
+  - name: " US 27 [anytls]"
     type: anytls
     server: sdf65h46wr.df6h451rh.xin
     port: "443"
@@ -312,7 +351,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: node-25-trojan
+  - name: node-28-trojan
     type: trojan
     server: www.wto.org
     port: "8443"
@@ -326,7 +365,7 @@ proxies:
       path: /
       headers:
         Host: jiangjc.pages.dev
-  - name: node-26-vmess
+  - name: node-29-vmess
     type: vmess
     server: 161.118.136.62
     port: "23620"
@@ -338,14 +377,14 @@ proxies:
     network: ws
     ws-opts:
       path: /
-  - name: node-27-ss
+  - name: node-30-ss
     type: ss
     server: 35.180.210.22
     port: "443"
     cipher: 2022-blake3-chacha20-poly1305
     password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
     udp: true
-  - name: node-28-ss
+  - name: node-31-ss
     type: ss
     server: 15.188.78.80
     port: "443"
@@ -377,18 +416,21 @@ proxy-groups:
       - node-14-vless
       - node-15-vless
       - node-16-vless
-      - " US 17 [vless]"
+      - node-17-vless
       - node-18-vless
-      - " HK 19 [anytls]"
-      - " TW 20 [anytls]"
-      - " HK 21 [anytls]"
-      - " TW 22 [anytls]"
-      - " US 23 [trojan]"
-      - " US 24 [anytls]"
-      - node-25-trojan
-      - node-26-vmess
-      - node-27-ss
-      - node-28-ss
+      - node-19-vless
+      - " US 20 [vless]"
+      - node-21-vless
+      - " HK 22 [anytls]"
+      - " TW 23 [anytls]"
+      - " HK 24 [anytls]"
+      - " TW 25 [anytls]"
+      - " US 26 [trojan]"
+      - " US 27 [anytls]"
+      - node-28-trojan
+      - node-29-vmess
+      - node-30-ss
+      - node-31-ss
   - name: FALLBACK
     type: fallback
     url: 'https://www.gstatic.com/generate_204'
@@ -411,18 +453,21 @@ proxy-groups:
       - node-14-vless
       - node-15-vless
       - node-16-vless
-      - " US 17 [vless]"
+      - node-17-vless
       - node-18-vless
-      - " HK 19 [anytls]"
-      - " TW 20 [anytls]"
-      - " HK 21 [anytls]"
-      - " TW 22 [anytls]"
-      - " US 23 [trojan]"
-      - " US 24 [anytls]"
-      - node-25-trojan
-      - node-26-vmess
-      - node-27-ss
-      - node-28-ss
+      - node-19-vless
+      - " US 20 [vless]"
+      - node-21-vless
+      - " HK 22 [anytls]"
+      - " TW 23 [anytls]"
+      - " HK 24 [anytls]"
+      - " TW 25 [anytls]"
+      - " US 26 [trojan]"
+      - " US 27 [anytls]"
+      - node-28-trojan
+      - node-29-vmess
+      - node-30-ss
+      - node-31-ss
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT
