@@ -5,7 +5,17 @@ log-level: info
 ipv6: false
 
 proxies:
-  - name: " FI 01 [vless]"
+  - name: " DE 01 [hysteria2]"
+    type: hysteria2
+    server: n-eu-oidh.amberfieldtech.com
+    port: "8444"
+    password: PxIE6CPCwqanLO9RUSz88f9jELFR1H5B
+    sni: n-eu-oidh.amberfieldtech.com
+    skip-cert-verify: false
+    udp: true
+    obfs: salamander
+    obfs-password: s5QzprxeXIlUCLrTILWcY/n7XwLUTzYv
+  - name: " FI 02 [vless]"
     type: vless
     server: 136.148.83.71
     port: "443"
@@ -16,7 +26,7 @@ proxies:
     servername: wccfu-ru-79dc.my-fade.cloud
     skip-cert-verify: true
     client-fingerprint: chrome
-  - name: " DE 02 [vless]"
+  - name: " DE 03 [vless]"
     type: vless
     server: 162.159.152.118
     port: "2083"
@@ -31,83 +41,260 @@ proxies:
       path: /
       headers:
         Host: site.check-looks.space
-  - name: " NL 03 [vless]"
+  - name: " DE 04 [vless]"
     type: vless
-    server: 164.5.225.144
+    server: 46.8.210.128
     port: "443"
-    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+    uuid: 32949baa-dd13-41e0-bd3e-63f42432f5d9
+    network: grpc
+    tls: true
+    udp: true
+    servername: app.fan-video.study
+    skip-cert-verify: true
+    client-fingerprint: qq
+    alpn:
+      - h2
+    grpc-opts:
+      grpc-service-name: 6abab4e36397
+  - name: " DE 05 [vless]"
+    type: vless
+    server: 94.118.115.1
+    port: "443"
+    uuid: 1d104c91-685e-4e66-b9b6-74d98f7dbfcd
     network: grpc
     tls: true
     udp: true
     reality-opts:
-      public-key: i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ
-      short-id: fc8e5fe34703dbb7
-    servername: a5f590g.nl9.hopnode.icu
+      public-key: QHh_UJffm-Oe4QtuSljlmCBlgCPidsAVY-DGfK9DoCg
+      short-id: 9cc9137a
+    servername: 478e9.ggdrops.cc
     client-fingerprint: firefox
     grpc-opts:
-      grpc-service-name: 929bd1552ca3
-  - name: " PL 04 [vless]"
+      grpc-service-name: grpc
+  - name: " DE 06 [vless]"
     type: vless
-    server: 8.6.112.0
-    port: "443"
-    uuid: 2e52995e-daf9-55cf-8040-117616f60ef5
+    server: 160.5.218.12
+    port: "8443"
+    uuid: 3b19c8c8-81b9-4b68-8fb5-c7d199b69d02
     network: ws
     tls: true
     udp: true
-    servername: pl1.v2less.site
+    servername: vk109-edge.maxleshax.icu
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    alpn:
+      - http/1.1
+    ws-opts:
+      path: /edge/v1/connect
+      headers:
+        Host: vk109-edge.maxleshax.icu
+  - name: " DE 07 [vless]"
+    type: vless
+    server: 82.139.242.104
+    port: "35738"
+    uuid: 399c9cc0-6b40-4e09-a1c6-be1aaecedbfe
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: CM0vAEuuLqfexrGRaaVquGcGU2udn4Y8FbmWVxlYVAo
+    servername: www.ebay.com
+    client-fingerprint: firefox
+  - name: " SE 08 [vless]"
+    type: vless
+    server: 143.246.199.181
+    port: "443"
+    uuid: 1495e183-791c-4d1a-b01d-5d0c3ba02e4a
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: sw9e.yndx-game.com
+    skip-cert-verify: true
+    client-fingerprint: firefox
+    alpn:
+      - h2
+      - http/1.1
+  - name: " NL 09 [vless]"
+    type: vless
+    server: 136.148.83.70
+    port: "443"
+    uuid: 00000000-0000-0001-0000-000000000000
+    network: tcp
+    tls: true
+    udp: true
+    servername: aszbk-ru-78dc.my-fade.cloud
+    skip-cert-verify: true
+    client-fingerprint: chrome
+  - name: " DE 10 [vless]"
+    type: vless
+    server: n-eu-oidh.amberfieldtech.com
+    port: "443"
+    uuid: b8f74944-eece-4b77-bd5e-d7a37a737275
+    network: ws
+    tls: true
+    udp: true
+    servername: n-eu-oidh.amberfieldtech.com
     skip-cert-verify: true
     client-fingerprint: chrome
     ws-opts:
-      path: /vless
+      path: /ws-vless
       headers:
-        Host: pl1.v2less.site
-  - name: " DE 05 [vless]"
+        Host: n-eu-oidh.amberfieldtech.com
+  - name: " IT 11 [vless]"
     type: vless
-    server: tether.dev
+    server: 13.226.247.203
     port: "443"
-    uuid: dd2525ab-e5b7-58c4-a9b4-511100000000
+    uuid: 656823aa-f266-4698-b462-1c7d68076d14
     network: ws
     tls: true
     udp: true
-    servername: xtdp.akaram-5624-cba.workers.dev
-    skip-cert-verify: true
-    client-fingerprint: chrome
-    packet-encoding: xudp
-    ws-opts:
-      path: /sync
-      headers:
-        Host: xtdp.akaram-5624-cba.workers.dev
-  - name: " NL 06 [vless]"
-    type: vless
-    server: 162.159.152.4
-    port: "443"
-    uuid: f2a73750-3087-48ff-a763-1348c15dce68
-    network: ws
-    tls: true
-    udp: true
-    servername: rAyAn-007.mAxImA.DpDnS.OrG
+    servername: d1u3sn9xmbr8lo.cloudfront.net
     skip-cert-verify: true
     client-fingerprint: chrome
     ws-opts:
       path: /
       headers:
-        Host: rAyAn-007.mAxImA.DpDnS.OrG
-  - name: " HR 07 [vless]"
+        Host: d1u3sn9xmbr8lo.cloudfront.net
+  - name: " DE 12 [vless]"
     type: vless
-    server: shop-2pbd.sagereef.org
-    port: "443"
-    uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
-    network: grpc
+    server: 89.223.7.254
+    port: "8443"
+    uuid: 156c8ea5-7001-4fb8-bd37-2e5c0151c0ce
+    network: ws
     tls: true
     udp: true
-    servername: shop-2pbd.sagereef.org
+    servername: bellachao.nolags.pw
+    skip-cert-verify: true
+    client-fingerprint: android
+    alpn:
+      - http/1.1
+    ws-opts:
+      path: /nolags
+  - name: " SG 13 [vless]"
+    type: vless
+    server: cloudzy.tvbs747.eu.cc
+    port: "443"
+    uuid: 3efb8794-e226-4e87-a3df-0eddf5f5b17d
+    network: ws
+    tls: true
+    udp: true
+    servername: cloudzy.tvbs747.eu.cc
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    ws-opts:
+      path: /vless
+  - name: " AE 14 [vless]"
+    type: vless
+    server: static.plumstatic.com
+    port: "443"
+    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+    network: ws
+    tls: true
+    udp: true
+    servername: static.plumstatic.com
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    ws-opts:
+      path: /ws
+  - name: " LV 15 [vless]"
+    type: vless
+    server: s3.plumstatic.com
+    port: "443"
+    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+    network: ws
+    tls: true
+    udp: true
+    servername: s3.plumstatic.com
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    ws-opts:
+      path: /ws
+  - name: " FI 16 [vless]"
+    type: vless
+    server: docs.plumstatic.com
+    port: "443"
+    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+    network: ws
+    tls: true
+    udp: true
+    servername: docs.plumstatic.com
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    ws-opts:
+      path: /ws
+  - name: " DE 17 [vless]"
+    type: vless
+    server: 139.162.141.112
+    port: "443"
+    uuid: b122e4de-9f56-4b8f-b3f2-40ee47645878
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: aCY1UiYaO_fFqKAtZe2hL9L15Irp49fTXbV8u8gb7XI
+      short-id: 9e35256af85cec05
+    servername: amp-api-edge.apps.apple.com
+    client-fingerprint: firefox
+  - name: " US 18 [vless]"
+    type: vless
+    server: 176.126.122.121
+    port: "443"
+    uuid: 8cfde37c-2c69-427d-a94b-066d110a3597
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+    servername: rss.worldoftanks.eu
+    client-fingerprint: chrome
+  - name: " DE 19 [vless]"
+    type: vless
+    server: 201.8.89.117
+    port: "443"
+    uuid: 7d99e385-be08-413e-ba39-c02e2dd207a4
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: 201.8.89.117
     skip-cert-verify: true
     client-fingerprint: firefox
     alpn:
-      - h2
-    grpc-opts:
-      grpc-service-name: mobile.api.Event
-  - name: " FR 08 [vless]"
+      - http/1.1
+  - name: " HK 20 [vless]"
+    type: vless
+    server: 177.1.189.70
+    port: "2085"
+    uuid: d5b9b669-40f8-4cbb-9920-073e63301391
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: y3Xtb-sqye2rjAPJLPoFrPWBlGs2ifSG14FjTUxyCGg
+      short-id: 19e7c4a5b3d2f841
+    servername: ams.shelter-vpn.site
+    client-fingerprint: firefox
+  - name: " DE 21 [vless]"
+    type: vless
+    server: 109.224.231.4
+    port: "443"
+    uuid: 69e67b28-2e41-4ded-b66e-5a1bba9d4cfd
+    network: ws
+    tls: true
+    udp: true
+    servername: wallweb-dd2e-69e6-ilg7rc.cranl.net
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    ws-opts:
+      path: /vless
+      headers:
+        Host: wallweb-dd2e-69e6-ilg7rc.cranl.net
+  - name: " FR 22 [vless]"
     type: vless
     server: kfz.enzonic.dev
     port: "443"
@@ -120,7 +307,36 @@ proxies:
     client-fingerprint: chrome
     ws-opts:
       path: /
-  - name: " PL 09 [vless]"
+  - name: " GB 23 [vless]"
+    type: vless
+    server: 80.66.79.148
+    port: "43000"
+    uuid: 95265479-f2be-4f87-b3e2-e8aea4bc86b3
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: kgsvUC98cSoydtIUB4_TCnJDHZtjGNo2HoSonXmfTDA
+      short-id: "07e75086"
+    servername: 80.66.79.148
+    client-fingerprint: firefox
+  - name: " DE 24 [vless]"
+    type: vless
+    server: 144.31.217.217
+    port: "443"
+    uuid: 44674be3-f15e-4be9-9f87-4e9b3ded106f
+    network: grpc
+    tls: true
+    udp: true
+    reality-opts:
+      public-key: 0i_3nil6CswXhfaGCDcvTnpazWsXt6g3odPoMnIbcRs
+      short-id: 963e48fffa28d49f
+    servername: neaf2fd.meshstatic.uk
+    client-fingerprint: randomized
+    grpc-opts:
+      grpc-service-name: e5a7bdb1f8ee
+  - name: " PL 25 [vless]"
     type: vless
     server: 94.126.224.101
     port: "443"
@@ -135,90 +351,73 @@ proxies:
     client-fingerprint: firefox
     grpc-opts:
       grpc-service-name: b2b653b38333
-  - name: " NL 10 [vless]"
+  - name: " DE 26 [vless]"
     type: vless
-    server: epam.com
-    port: "443"
-    uuid: cced2d3b-9840-4579-a6b3-5de365f3bf50
+    server: 185.86.145.55
+    port: "22449"
+    uuid: 7b44c8d1-301b-4936-a234-a4d2b798c3a5
+    network: raw
+    tls: true
+    udp: true
+    reality-opts:
+      public-key: EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8
+      short-id: 1ed136481e0ede74
+    servername: eu99.cdn77.icu
+    client-fingerprint: chrome
+  - name: " NL 27 [vless]"
+    type: vless
+    server: working.betti1.workers.dev
+    port: "2053"
+    uuid: c9dbf14a-cf9c-4faf-97ee-52fc460b3edc
     network: ws
     tls: true
     udp: true
-    servername: wallweb6.pages.dev
+    servername: working.betti1.workers.dev
     skip-cert-verify: true
     client-fingerprint: chrome
+    alpn:
+      - http/1.1
     ws-opts:
       path: /
       headers:
-        Host: wallweb6.pages.dev
-  - name: " SG 11 [vless]"
+        Host: working.betti1.workers.dev
+      max-early-data: "2048"
+      early-data-header-name: Sec-WebSocket-Protocol
+  - name: " NL 28 [vless]"
     type: vless
-    server: 96.9.212.155
+    server: panel-silence.sukot-d58c2a.workers.dev
     port: "443"
-    uuid: e8bc7c8c-835c-485c-844d-d6cec6d2d3b0
-    network: tcp
+    uuid: fb59d05f-6814-4dbc-bb44-3355cad29377
+    network: ws
     tls: true
     udp: true
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: 2oBpjESCS0Np7XA3MbuPIsImBCZi-Cx3dO1zmuU-vkc
-      short-id: cf2d7ad45f0bca98
-    servername: www.microsoft.com
+    servername: panel-silence.sukot-d58c2a.workers.dev
+    skip-cert-verify: true
     client-fingerprint: chrome
-  - name: " SE 12 [vless]"
+    alpn:
+      - http/1.1
+    ws-opts:
+      path: /
+      headers:
+        Host: panel-silence.sukot-d58c2a.workers.dev
+      max-early-data: "2048"
+      early-data-header-name: Sec-WebSocket-Protocol
+  - name: " ES 29 [vless]"
     type: vless
-    server: 88.216.130.35
+    server: 164.5.225.126
     port: "443"
-    uuid: 8b557c27-da14-4947-92d5-bbb75283c1b4
+    uuid: f83188ee-b78d-4a79-8345-692832b9dfc9
     network: grpc
     tls: true
     udp: true
     reality-opts:
-      public-key: YbYk6IadxlJdeIXtZdTiMYqy1rSXUpUYcKzZJKzVjRg
-      short-id: 1ffa7edc68cbee82
-    servername: store.shiftsforge.com
+      public-key: oPz8AWPIEHou9NjoZJhQRNLTwqOSronH0BxdUHqXlVU
+      short-id: a682bd9b1dc20feb
+    servername: 035677g.es10.hopnode.icu
     client-fingerprint: firefox
     grpc-opts:
-      grpc-service-name: sync.v1.RelayService
-  - name: node-13-vless
-    type: vless
-    server: s3.plumstatic.com
-    port: "443"
-    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-    network: ws
-    tls: true
-    udp: true
-    servername: s3.plumstatic.com
-    skip-cert-verify: true
-    client-fingerprint: chrome
-    ws-opts:
-      path: /ws
-  - name: node-14-vless
-    type: vless
-    server: upload.plumstatic.com
-    port: "443"
-    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-    network: ws
-    tls: true
-    udp: true
-    servername: upload.plumstatic.com
-    skip-cert-verify: true
-    client-fingerprint: chrome
-    ws-opts:
-      path: /ws
-  - name: node-15-vless
-    type: vless
-    server: data.plumstatic.com
-    port: "443"
-    uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-    network: ws
-    tls: true
-    udp: true
-    servername: data.plumstatic.com
-    skip-cert-verify: true
-    client-fingerprint: chrome
-    ws-opts:
-      path: /ws
-  - name: node-16-vless
+      grpc-service-name: fd7b2ebfdde7
+  - name: node-30-vless
     type: vless
     server: wallweb-dd2e-69e6-ilg7rc.cranl.net
     port: "443"
@@ -233,7 +432,7 @@ proxies:
       path: /vless
       headers:
         Host: wallweb-dd2e-69e6-ilg7rc.cranl.net
-  - name: node-17-vless
+  - name: node-31-vless
     type: vless
     server: wallweb-f078.shipzo.tech
     port: "443"
@@ -248,7 +447,7 @@ proxies:
       path: /vless
       headers:
         Host: wallweb-f078.shipzo.tech
-  - name: node-18-vless
+  - name: node-32-vless
     type: vless
     server: 47.77.239.41
     port: "443"
@@ -260,7 +459,7 @@ proxies:
     servername: 47.77.239.41
     skip-cert-verify: true
     client-fingerprint: chrome
-  - name: node-19-vless
+  - name: node-33-vless
     type: vless
     server: 136.148.83.69
     port: "443"
@@ -271,7 +470,7 @@ proxies:
     servername: szqbx-ru-77dc.my-fade.cloud
     skip-cert-verify: true
     client-fingerprint: chrome
-  - name: " US 20 [vless]"
+  - name: " US 34 [vless]"
     type: vless
     server: 170.114.52.2
     port: "443"
@@ -286,7 +485,7 @@ proxies:
       path: /
       headers:
         Host: matrix.phonicsindia.mobi
-  - name: node-21-vless
+  - name: node-35-vless
     type: vless
     server: 136.148.83.69
     port: "443"
@@ -297,7 +496,7 @@ proxies:
     servername: szqbx-ru-77dc.my-fade.cloud
     skip-cert-verify: true
     client-fingerprint: chrome
-  - name: " HK 22 [anytls]"
+  - name: " HK 36 [anytls]"
     type: anytls
     server: ibsdsf.df6h451rh.xin
     port: "443"
@@ -306,16 +505,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " TW 23 [anytls]"
-    type: anytls
-    server: rtifgjdr.df6h451rh.xin
-    port: "443"
-    password: 2902c46c8493
-    sni: docs.microsoft.com
-    skip-cert-verify: true
-    client-fingerprint: chrome
-    udp: true
-  - name: " HK 24 [anytls]"
+  - name: " HK 37 [anytls]"
     type: anytls
     server: 5641sdds.df6h451rh.xin
     port: "443"
@@ -324,48 +514,16 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " TW 25 [anytls]"
+  - name: " TW 38 [anytls]"
     type: anytls
-    server: a54ge.df6h451rh.xin
+    server: rtifgjdr.df6h451rh.xin
     port: "443"
-    password: 0324fbc29561
+    password: 2902c46c8493
     sni: docs.microsoft.com
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " US 26 [trojan]"
-    type: trojan
-    server: daishu8.nanmei56654.com
-    port: "29375"
-    password: 8d6e558e-1095-4286-90c9-954ca0d77e9b
-    sni: www.itunes.com
-    skip-cert-verify: true
-    udp: true
-    client-fingerprint: chrome
-  - name: " US 27 [anytls]"
-    type: anytls
-    server: sdf65h46wr.df6h451rh.xin
-    port: "443"
-    password: 0324fbc29561
-    sni: images.ctfassets.net
-    skip-cert-verify: true
-    client-fingerprint: chrome
-    udp: true
-  - name: node-28-trojan
-    type: trojan
-    server: www.wto.org
-    port: "8443"
-    password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
-    sni: jiangjc.pages.dev
-    skip-cert-verify: true
-    udp: true
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: jiangjc.pages.dev
-  - name: node-29-vmess
+  - name: node-39-vmess
     type: vmess
     server: 161.118.136.62
     port: "23620"
@@ -377,14 +535,14 @@ proxies:
     network: ws
     ws-opts:
       path: /
-  - name: node-30-ss
+  - name: node-40-ss
     type: ss
     server: 35.180.210.22
     port: "443"
     cipher: 2022-blake3-chacha20-poly1305
     password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
     udp: true
-  - name: node-31-ss
+  - name: node-41-ss
     type: ss
     server: 15.188.78.80
     port: "443"
@@ -400,74 +558,94 @@ proxy-groups:
     tolerance: 80
     lazy: false
     proxies:
-      - " FI 01 [vless]"
-      - " DE 02 [vless]"
-      - " NL 03 [vless]"
-      - " PL 04 [vless]"
+      - " DE 01 [hysteria2]"
+      - " FI 02 [vless]"
+      - " DE 03 [vless]"
+      - " DE 04 [vless]"
       - " DE 05 [vless]"
-      - " NL 06 [vless]"
-      - " HR 07 [vless]"
-      - " FR 08 [vless]"
-      - " PL 09 [vless]"
-      - " NL 10 [vless]"
-      - " SG 11 [vless]"
-      - " SE 12 [vless]"
-      - node-13-vless
-      - node-14-vless
-      - node-15-vless
-      - node-16-vless
-      - node-17-vless
-      - node-18-vless
-      - node-19-vless
-      - " US 20 [vless]"
-      - node-21-vless
-      - " HK 22 [anytls]"
-      - " TW 23 [anytls]"
-      - " HK 24 [anytls]"
-      - " TW 25 [anytls]"
-      - " US 26 [trojan]"
-      - " US 27 [anytls]"
-      - node-28-trojan
-      - node-29-vmess
-      - node-30-ss
-      - node-31-ss
+      - " DE 06 [vless]"
+      - " DE 07 [vless]"
+      - " SE 08 [vless]"
+      - " NL 09 [vless]"
+      - " DE 10 [vless]"
+      - " IT 11 [vless]"
+      - " DE 12 [vless]"
+      - " SG 13 [vless]"
+      - " AE 14 [vless]"
+      - " LV 15 [vless]"
+      - " FI 16 [vless]"
+      - " DE 17 [vless]"
+      - " US 18 [vless]"
+      - " DE 19 [vless]"
+      - " HK 20 [vless]"
+      - " DE 21 [vless]"
+      - " FR 22 [vless]"
+      - " GB 23 [vless]"
+      - " DE 24 [vless]"
+      - " PL 25 [vless]"
+      - " DE 26 [vless]"
+      - " NL 27 [vless]"
+      - " NL 28 [vless]"
+      - " ES 29 [vless]"
+      - node-30-vless
+      - node-31-vless
+      - node-32-vless
+      - node-33-vless
+      - " US 34 [vless]"
+      - node-35-vless
+      - " HK 36 [anytls]"
+      - " HK 37 [anytls]"
+      - " TW 38 [anytls]"
+      - node-39-vmess
+      - node-40-ss
+      - node-41-ss
   - name: FALLBACK
     type: fallback
     url: 'https://www.gstatic.com/generate_204'
     interval: 120
     proxies:
       - AUTO
-      - " FI 01 [vless]"
-      - " DE 02 [vless]"
-      - " NL 03 [vless]"
-      - " PL 04 [vless]"
+      - " DE 01 [hysteria2]"
+      - " FI 02 [vless]"
+      - " DE 03 [vless]"
+      - " DE 04 [vless]"
       - " DE 05 [vless]"
-      - " NL 06 [vless]"
-      - " HR 07 [vless]"
-      - " FR 08 [vless]"
-      - " PL 09 [vless]"
-      - " NL 10 [vless]"
-      - " SG 11 [vless]"
-      - " SE 12 [vless]"
-      - node-13-vless
-      - node-14-vless
-      - node-15-vless
-      - node-16-vless
-      - node-17-vless
-      - node-18-vless
-      - node-19-vless
-      - " US 20 [vless]"
-      - node-21-vless
-      - " HK 22 [anytls]"
-      - " TW 23 [anytls]"
-      - " HK 24 [anytls]"
-      - " TW 25 [anytls]"
-      - " US 26 [trojan]"
-      - " US 27 [anytls]"
-      - node-28-trojan
-      - node-29-vmess
-      - node-30-ss
-      - node-31-ss
+      - " DE 06 [vless]"
+      - " DE 07 [vless]"
+      - " SE 08 [vless]"
+      - " NL 09 [vless]"
+      - " DE 10 [vless]"
+      - " IT 11 [vless]"
+      - " DE 12 [vless]"
+      - " SG 13 [vless]"
+      - " AE 14 [vless]"
+      - " LV 15 [vless]"
+      - " FI 16 [vless]"
+      - " DE 17 [vless]"
+      - " US 18 [vless]"
+      - " DE 19 [vless]"
+      - " HK 20 [vless]"
+      - " DE 21 [vless]"
+      - " FR 22 [vless]"
+      - " GB 23 [vless]"
+      - " DE 24 [vless]"
+      - " PL 25 [vless]"
+      - " DE 26 [vless]"
+      - " NL 27 [vless]"
+      - " NL 28 [vless]"
+      - " ES 29 [vless]"
+      - node-30-vless
+      - node-31-vless
+      - node-32-vless
+      - node-33-vless
+      - " US 34 [vless]"
+      - node-35-vless
+      - " HK 36 [anytls]"
+      - " HK 37 [anytls]"
+      - " TW 38 [anytls]"
+      - node-39-vmess
+      - node-40-ss
+      - node-41-ss
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT
