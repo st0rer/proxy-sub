@@ -26,20 +26,7 @@ proxies:
       short-id: b362b8261b8be88f
     servername: b005aet.us14.hopnode.icu
     client-fingerprint: firefox
-  - name: " JP 03 [vless]"
-    type: vless
-    server: 35.212.159.236
-    port: "59098"
-    uuid: d64cd1db-0720-4139-b366-ad6803ae53e3
-    network: tcp
-    tls: true
-    udp: true
-    reality-opts:
-      public-key: 4Pye4dawmsG6vNoc0Dz_0D958g4JfP_hCT3jlgNOWT4
-      short-id: c7f3a060
-    servername: www.tesla.com
-    client-fingerprint: firefox
-  - name: " DE 04 [vless]"
+  - name: " DE 03 [vless]"
     type: vless
     server: 162.159.152.118
     port: "2083"
@@ -54,6 +41,18 @@ proxies:
       path: /
       headers:
         Host: site.check-looks.space
+  - name: node-04-vless
+    type: vless
+    server: 165.231.104.218
+    port: "8443"
+    uuid: 4a677799-92e2-41bf-88be-b84edfe2820a
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: api.adhara.gripe
+    skip-cert-verify: true
+    client-fingerprint: chrome
   - name: node-05-vless
     type: vless
     server: 136.148.83.70
@@ -91,7 +90,20 @@ proxies:
       path: /
       headers:
         Host: matrix.phonicsindia.mobi
-  - name: " US 08 [anytls]"
+  - name: " JP 08 [vless]"
+    type: vless
+    server: 35.212.159.236
+    port: "59098"
+    uuid: d64cd1db-0720-4139-b366-ad6803ae53e3
+    network: tcp
+    tls: true
+    udp: true
+    reality-opts:
+      public-key: 4Pye4dawmsG6vNoc0Dz_0D958g4JfP_hCT3jlgNOWT4
+      short-id: c7f3a060
+    servername: www.tesla.com
+    client-fingerprint: firefox
+  - name: " US 09 [anytls]"
     type: anytls
     server: sdf65h46wr.df6h451rh.xin
     port: "443"
@@ -100,7 +112,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " US 09 [anytls]"
+  - name: " US 10 [anytls]"
     type: anytls
     server: sdf65h46wr.df6h451rh.xin
     port: "443"
@@ -109,7 +121,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " HK 10 [anytls]"
+  - name: " HK 11 [anytls]"
     type: anytls
     server: ibsdsf.df6h451rh.xin
     port: "443"
@@ -118,7 +130,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " DE 11 [trojan]"
+  - name: " DE 12 [trojan]"
     type: trojan
     server: leviko-sg7036.shopingggg.ir
     port: "20003"
@@ -127,7 +139,7 @@ proxies:
     skip-cert-verify: true
     udp: true
     client-fingerprint: chrome
-  - name: node-12-anytls
+  - name: node-13-anytls
     type: anytls
     server: 5641sdds.df6h451rh.xin
     port: "443"
@@ -135,6 +147,55 @@ proxies:
     sni: images.ctfassets.net
     skip-cert-verify: true
     client-fingerprint: chrome
+    udp: true
+  - name: node-14-ss
+    type: ss
+    server: 34.253.222.125
+    port: "443"
+    cipher: 2022-blake3-chacha20-poly1305
+    password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+    udp: true
+  - name: node-15-ss
+    type: ss
+    server: 3.8.116.72
+    port: "443"
+    cipher: 2022-blake3-chacha20-poly1305
+    password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+    udp: true
+  - name: node-16-ss
+    type: ss
+    server: 35.180.88.167
+    port: "443"
+    cipher: 2022-blake3-chacha20-poly1305
+    password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+    udp: true
+  - name: node-17-ss
+    type: ss
+    server: 34.249.66.115
+    port: "443"
+    cipher: 2022-blake3-chacha20-poly1305
+    password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+    udp: true
+  - name: node-18-ss
+    type: ss
+    server: 18.133.222.237
+    port: "443"
+    cipher: 2022-blake3-chacha20-poly1305
+    password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+    udp: true
+  - name: node-19-ss
+    type: ss
+    server: 34.244.172.79
+    port: "443"
+    cipher: 2022-blake3-chacha20-poly1305
+    password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+    udp: true
+  - name: node-20-ss
+    type: ss
+    server: 18.130.13.61
+    port: "443"
+    cipher: 2022-blake3-chacha20-poly1305
+    password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
     udp: true
 
 proxy-groups:
@@ -147,16 +208,24 @@ proxy-groups:
     proxies:
       - " DE 01 [hy2]"
       - " US 02 [vless]"
-      - " JP 03 [vless]"
-      - " DE 04 [vless]"
+      - " DE 03 [vless]"
+      - node-04-vless
       - node-05-vless
       - node-06-vless
       - " US 07 [vless]"
-      - " US 08 [anytls]"
+      - " JP 08 [vless]"
       - " US 09 [anytls]"
-      - " HK 10 [anytls]"
-      - " DE 11 [trojan]"
-      - node-12-anytls
+      - " US 10 [anytls]"
+      - " HK 11 [anytls]"
+      - " DE 12 [trojan]"
+      - node-13-anytls
+      - node-14-ss
+      - node-15-ss
+      - node-16-ss
+      - node-17-ss
+      - node-18-ss
+      - node-19-ss
+      - node-20-ss
   - name: FALLBACK
     type: fallback
     url: 'https://www.gstatic.com/generate_204'
@@ -165,16 +234,24 @@ proxy-groups:
       - AUTO
       - " DE 01 [hy2]"
       - " US 02 [vless]"
-      - " JP 03 [vless]"
-      - " DE 04 [vless]"
+      - " DE 03 [vless]"
+      - node-04-vless
       - node-05-vless
       - node-06-vless
       - " US 07 [vless]"
-      - " US 08 [anytls]"
+      - " JP 08 [vless]"
       - " US 09 [anytls]"
-      - " HK 10 [anytls]"
-      - " DE 11 [trojan]"
-      - node-12-anytls
+      - " US 10 [anytls]"
+      - " HK 11 [anytls]"
+      - " DE 12 [trojan]"
+      - node-13-anytls
+      - node-14-ss
+      - node-15-ss
+      - node-16-ss
+      - node-17-ss
+      - node-18-ss
+      - node-19-ss
+      - node-20-ss
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT
