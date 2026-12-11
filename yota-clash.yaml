@@ -5,22 +5,33 @@ log-level: info
 ipv6: false
 
 proxies:
-  - name: " US 01 [hy2]"
-    type: hysteria2
-    server: 38.76.150.108
-    port: "36712"
-    password: AIcYjw5Oc9Rrrr9SGDUBbBIC
-    sni: 38.76.150.108
+  - name: " GB 01 [vless]"
+    type: vless
+    server: h1.werfad.online
+    port: "443"
+    uuid: ada7e824-5efe-46f9-bbe9-0568f7798800
+    network: ws
+    tls: true
+    udp: true
+    servername: h1.werfad.online
     skip-cert-verify: true
+    client-fingerprint: chrome
+    ws-opts:
+      path: /ws/ek7Qp2mZ
+  - name: " DE 02 [vless]"
+    type: vless
+    server: 78.135.77.144
+    port: "443"
+    uuid: aa6585db-b3fc-471b-9bff-3edbf7d24151
+    network: tcp
+    tls: true
     udp: true
-  - name: " NL 02 [hy2]"
-    type: hysteria2
-    server: 171.22.183.158
-    port: "42848"
-    password: 04920673-035c-410d-94e4-5b1469d3fb6f
-    sni: 171.22.183.158
-    skip-cert-verify: false
-    udp: true
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: NVkfKQribA_P8Q5kWg2-IEf6VP_FpURKxtz_WvSr1X4
+      short-id: 21bd66a6eed6fbff
+    servername: 875527t.de-p2.hopnode.icu
+    client-fingerprint: firefox
   - name: " HK 03 [anytls]"
     type: anytls
     server: ibsdsf.df6h451rh.xin
@@ -30,16 +41,32 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " TW 04 [anytls]"
+  - name: " US 04 [hy2]"
+    type: hysteria2
+    server: 38.76.150.108
+    port: "36712"
+    password: AIcYjw5Oc9Rrrr9SGDUBbBIC
+    sni: 38.76.150.108
+    skip-cert-verify: true
+    udp: true
+  - name: " NL 05 [hy2]"
+    type: hysteria2
+    server: 171.22.183.158
+    port: "42848"
+    password: 04920673-035c-410d-94e4-5b1469d3fb6f
+    sni: 171.22.183.158
+    skip-cert-verify: false
+    udp: true
+  - name: " US 06 [anytls]"
     type: anytls
-    server: rtifgjdr.df6h451rh.xin
+    server: sdf65h46wr.df6h451rh.xin
     port: "443"
-    password: 2902c46c8493
-    sni: docs.microsoft.com
+    password: 0324fbc29561
+    sni: images.ctfassets.net
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " US 05 [anytls]"
+  - name: " US 07 [anytls]"
     type: anytls
     server: sdf65h46wr.df6h451rh.xin
     port: "443"
@@ -48,12 +75,21 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " US 06 [anytls]"
+  - name: " TW 08 [anytls]"
     type: anytls
-    server: sdf65h46wr.df6h451rh.xin
+    server: rtifgjdr.df6h451rh.xin
+    port: "443"
+    password: 2902c46c8493
+    sni: rtifgjdr.df6h451rh.xin
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    udp: true
+  - name: " TW 09 [anytls]"
+    type: anytls
+    server: a54ge.df6h451rh.xin
     port: "443"
     password: 0324fbc29561
-    sni: images.ctfassets.net
+    sni: docs.microsoft.com
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
@@ -66,24 +102,30 @@ proxy-groups:
     tolerance: 80
     lazy: false
     proxies:
-      - " US 01 [hy2]"
-      - " NL 02 [hy2]"
+      - " GB 01 [vless]"
+      - " DE 02 [vless]"
       - " HK 03 [anytls]"
-      - " TW 04 [anytls]"
-      - " US 05 [anytls]"
+      - " US 04 [hy2]"
+      - " NL 05 [hy2]"
       - " US 06 [anytls]"
+      - " US 07 [anytls]"
+      - " TW 08 [anytls]"
+      - " TW 09 [anytls]"
   - name: FALLBACK
     type: fallback
     url: 'https://www.gstatic.com/generate_204'
     interval: 120
     proxies:
       - AUTO
-      - " US 01 [hy2]"
-      - " NL 02 [hy2]"
+      - " GB 01 [vless]"
+      - " DE 02 [vless]"
       - " HK 03 [anytls]"
-      - " TW 04 [anytls]"
-      - " US 05 [anytls]"
+      - " US 04 [hy2]"
+      - " NL 05 [hy2]"
       - " US 06 [anytls]"
+      - " US 07 [anytls]"
+      - " TW 08 [anytls]"
+      - " TW 09 [anytls]"
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT
