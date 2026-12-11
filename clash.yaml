@@ -230,35 +230,7 @@ proxies:
       path: /
       headers:
         Host: matrix.phonicsindia.mobi
-  - name: node-18-vless
-    type: vless
-    server: sinavm6.soft10.ir
-    port: "443"
-    uuid: 4dabfe50-f825-46ed-9bdd-04d72cd5e1dc
-    network: ws
-    tls: true
-    udp: true
-    servername: sinavm6.soft10.ir
-    skip-cert-verify: true
-    client-fingerprint: chrome
-    ws-opts:
-      path: /SiNAVM-SiNAVM
-      headers:
-        Host: sinavm6.soft10.ir
-  - name: node-19-vless
-    type: vless
-    server: sanaeipanel.vudfaro.ir
-    port: "443"
-    uuid: 7a87ea64-2889-4a45-a94c-10633df85b5c
-    network: tcp
-    tls: true
-    udp: true
-    reality-opts:
-      public-key: tAf5cO0hH7qjNby2LJ92RNW9lHKqBWptP7k8NAZlcWo
-      short-id: 9678f70a3852
-    servername: aparat.com
-    client-fingerprint: chrome
-  - name: " HK 20 [anytls]"
+  - name: " HK 18 [anytls]"
     type: anytls
     server: 5641sdds.df6h451rh.xin
     port: "443"
@@ -267,7 +239,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " HK 21 [anytls]"
+  - name: " HK 19 [anytls]"
     type: anytls
     server: ibsdsf.df6h451rh.xin
     port: "443"
@@ -276,7 +248,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " TW 22 [anytls]"
+  - name: " TW 20 [anytls]"
     type: anytls
     server: a54ge.df6h451rh.xin
     port: "443"
@@ -285,7 +257,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " HK 23 [trojan]"
+  - name: " HK 21 [trojan]"
     type: trojan
     server: hkff.fzvip1.com
     port: "27110"
@@ -294,7 +266,7 @@ proxies:
     skip-cert-verify: true
     udp: true
     client-fingerprint: chrome
-  - name: " TW 24 [trojan]"
+  - name: " TW 22 [trojan]"
     type: trojan
     server: 203.74.127.194
     port: "20005"
@@ -303,58 +275,37 @@ proxies:
     skip-cert-verify: true
     udp: true
     client-fingerprint: chrome
-  - name: " DE 25 [ss]"
+  - name: " DE 23 [ss]"
     type: ss
     server: 13.38.64.168
     port: "443"
     cipher: 2022-blake3-chacha20-poly1305
     password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
     udp: true
-  - name: node-26-ss
+  - name: node-24-ss
     type: ss
     server: 54.75.87.213
     port: "443"
     cipher: 2022-blake3-chacha20-poly1305
     password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
     udp: true
-  - name: node-27-ss
+  - name: node-25-ss
     type: ss
     server: 54.247.235.173
     port: "443"
     cipher: 2022-blake3-chacha20-poly1305
     password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
     udp: true
-  - name: node-28-ss
+  - name: node-26-ss
     type: ss
     server: 15.224.222.136
     port: "443"
     cipher: 2022-blake3-chacha20-poly1305
     password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
     udp: true
-  - name: node-29-ss
+  - name: node-27-ss
     type: ss
     server: 13.135.169.13
-    port: "443"
-    cipher: 2022-blake3-chacha20-poly1305
-    password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-    udp: true
-  - name: node-30-ss
-    type: ss
-    server: 34.241.13.130
-    port: "443"
-    cipher: 2022-blake3-chacha20-poly1305
-    password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-    udp: true
-  - name: node-31-ss
-    type: ss
-    server: 13.38.77.84
-    port: "443"
-    cipher: 2022-blake3-chacha20-poly1305
-    password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-    udp: true
-  - name: node-32-ss
-    type: ss
-    server: 18.130.74.52
     port: "443"
     cipher: 2022-blake3-chacha20-poly1305
     password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
@@ -385,21 +336,16 @@ proxy-groups:
       - node-15-vless
       - node-16-vless
       - " US 17 [vless]"
-      - node-18-vless
-      - node-19-vless
-      - " HK 20 [anytls]"
-      - " HK 21 [anytls]"
-      - " TW 22 [anytls]"
-      - " HK 23 [trojan]"
-      - " TW 24 [trojan]"
-      - " DE 25 [ss]"
+      - " HK 18 [anytls]"
+      - " HK 19 [anytls]"
+      - " TW 20 [anytls]"
+      - " HK 21 [trojan]"
+      - " TW 22 [trojan]"
+      - " DE 23 [ss]"
+      - node-24-ss
+      - node-25-ss
       - node-26-ss
       - node-27-ss
-      - node-28-ss
-      - node-29-ss
-      - node-30-ss
-      - node-31-ss
-      - node-32-ss
   - name: FALLBACK
     type: fallback
     url: 'https://www.gstatic.com/generate_204'
@@ -423,21 +369,16 @@ proxy-groups:
       - node-15-vless
       - node-16-vless
       - " US 17 [vless]"
-      - node-18-vless
-      - node-19-vless
-      - " HK 20 [anytls]"
-      - " HK 21 [anytls]"
-      - " TW 22 [anytls]"
-      - " HK 23 [trojan]"
-      - " TW 24 [trojan]"
-      - " DE 25 [ss]"
+      - " HK 18 [anytls]"
+      - " HK 19 [anytls]"
+      - " TW 20 [anytls]"
+      - " HK 21 [trojan]"
+      - " TW 22 [trojan]"
+      - " DE 23 [ss]"
+      - node-24-ss
+      - node-25-ss
       - node-26-ss
       - node-27-ss
-      - node-28-ss
-      - node-29-ss
-      - node-30-ss
-      - node-31-ss
-      - node-32-ss
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT
