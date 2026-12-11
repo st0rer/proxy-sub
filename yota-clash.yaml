@@ -5,7 +5,23 @@ log-level: info
 ipv6: false
 
 proxies:
-  - name: " HK 01 [anytls]"
+  - name: " US 01 [hy2]"
+    type: hysteria2
+    server: 38.76.150.108
+    port: "36712"
+    password: AIcYjw5Oc9Rrrr9SGDUBbBIC
+    sni: 38.76.150.108
+    skip-cert-verify: true
+    udp: true
+  - name: " NL 02 [hy2]"
+    type: hysteria2
+    server: 171.22.183.158
+    port: "42848"
+    password: 04920673-035c-410d-94e4-5b1469d3fb6f
+    sni: 171.22.183.158
+    skip-cert-verify: false
+    udp: true
+  - name: " HK 03 [anytls]"
     type: anytls
     server: ibsdsf.df6h451rh.xin
     port: "443"
@@ -14,16 +30,16 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " DE 02 [trojan]"
-    type: trojan
-    server: 45.129.228.124
-    port: "20003"
-    password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-    sni: hk.catxstar.com
+  - name: " TW 04 [anytls]"
+    type: anytls
+    server: rtifgjdr.df6h451rh.xin
+    port: "443"
+    password: 2902c46c8493
+    sni: docs.microsoft.com
     skip-cert-verify: true
-    udp: true
     client-fingerprint: chrome
-  - name: " US 03 [anytls]"
+    udp: true
+  - name: " US 05 [anytls]"
     type: anytls
     server: sdf65h46wr.df6h451rh.xin
     port: "443"
@@ -32,7 +48,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " US 04 [anytls]"
+  - name: " US 06 [anytls]"
     type: anytls
     server: sdf65h46wr.df6h451rh.xin
     port: "443"
@@ -50,20 +66,24 @@ proxy-groups:
     tolerance: 80
     lazy: false
     proxies:
-      - " HK 01 [anytls]"
-      - " DE 02 [trojan]"
-      - " US 03 [anytls]"
-      - " US 04 [anytls]"
+      - " US 01 [hy2]"
+      - " NL 02 [hy2]"
+      - " HK 03 [anytls]"
+      - " TW 04 [anytls]"
+      - " US 05 [anytls]"
+      - " US 06 [anytls]"
   - name: FALLBACK
     type: fallback
     url: 'https://www.gstatic.com/generate_204'
     interval: 120
     proxies:
       - AUTO
-      - " HK 01 [anytls]"
-      - " DE 02 [trojan]"
-      - " US 03 [anytls]"
-      - " US 04 [anytls]"
+      - " US 01 [hy2]"
+      - " NL 02 [hy2]"
+      - " HK 03 [anytls]"
+      - " TW 04 [anytls]"
+      - " US 05 [anytls]"
+      - " US 06 [anytls]"
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT

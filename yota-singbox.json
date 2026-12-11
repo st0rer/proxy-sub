@@ -44,8 +44,38 @@
   ],
   "outbounds": [
     {
-      "type": "anytls",
+      "type": "hysteria2",
       "tag": "node-1",
+      "server": "38.76.150.108",
+      "server_port": 36712,
+      "password": "AIcYjw5Oc9Rrrr9SGDUBbBIC",
+      "tls": {
+        "enabled": true,
+        "server_name": "38.76.150.108",
+        "insecure": true,
+        "alpn": [
+          "h3"
+        ]
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "node-2",
+      "server": "171.22.183.158",
+      "server_port": 42848,
+      "password": "04920673-035c-410d-94e4-5b1469d3fb6f",
+      "tls": {
+        "enabled": true,
+        "server_name": "171.22.183.158",
+        "insecure": true,
+        "alpn": [
+          "h3"
+        ]
+      }
+    },
+    {
+      "type": "anytls",
+      "tag": "node-3",
       "server": "ibsdsf.df6h451rh.xin",
       "server_port": 443,
       "password": "2902c46c8493",
@@ -64,14 +94,17 @@
       }
     },
     {
-      "type": "trojan",
-      "tag": "node-2",
-      "server": "45.129.228.124",
-      "server_port": 20003,
-      "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
+      "type": "anytls",
+      "tag": "node-4",
+      "server": "rtifgjdr.df6h451rh.xin",
+      "server_port": 443,
+      "password": "2902c46c8493",
+      "idle_session_check_interval": "30s",
+      "idle_session_timeout": "30s",
+      "min_idle_session": 0,
       "tls": {
         "enabled": true,
-        "server_name": "hk.catxstar.com",
+        "server_name": "docs.microsoft.com",
         "insecure": true,
         "utls": {
           "enabled": true,
@@ -82,7 +115,7 @@
     },
     {
       "type": "anytls",
-      "tag": "node-3",
+      "tag": "node-5",
       "server": "sdf65h46wr.df6h451rh.xin",
       "server_port": 443,
       "password": "0324fbc29561",
@@ -102,7 +135,7 @@
     },
     {
       "type": "anytls",
-      "tag": "node-4",
+      "tag": "node-6",
       "server": "sdf65h46wr.df6h451rh.xin",
       "server_port": 443,
       "password": "0324fbc29561",
@@ -127,7 +160,9 @@
         "node-1",
         "node-2",
         "node-3",
-        "node-4"
+        "node-4",
+        "node-5",
+        "node-6"
       ],
       "url": "https://api.telegram.org/",
       "interval": "8m",
@@ -143,7 +178,9 @@
         "node-1",
         "node-2",
         "node-3",
-        "node-4"
+        "node-4",
+        "node-5",
+        "node-6"
       ],
       "default": "auto"
     },
