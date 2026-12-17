@@ -22,30 +22,9 @@
     "network": "tcp",
     "followRedirect": true
    }
-  },
-  {
-   "tag": "wgprobe",
-   "listen": "127.0.0.1",
-   "port": 10809,
-   "protocol": "socks",
-   "settings": {
-    "udp": false
-   }
   }
  ],
  "outbounds": [
-  {
-   "tag": "my-wireguard",
-   "protocol": "socks",
-   "settings": {
-    "servers": [
-     {
-      "address": "127.0.0.1",
-      "port": 10810
-     }
-    ]
-   }
-  },
   {
    "tag": "node-1",
    "protocol": "vless",
@@ -2356,13 +2335,6 @@
  ],
  "routing": {
   "rules": [
-   {
-    "type": "field",
-    "inboundTag": [
-     "wgprobe"
-    ],
-    "outboundTag": "my-wireguard"
-   },
    {
     "type": "field",
     "inboundTag": [
