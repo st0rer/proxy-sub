@@ -49,7 +49,7 @@
         "server_name": "forum-nl3-p1.ovchinkasp.ru",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -82,9 +82,28 @@
     },
     {
       "type": "anytls",
-      "server": "rtifgjdr.df6h451rh.xin",
+      "server": "er8u54dh.df6h451rh.xin",
       "server_port": 443,
       "password": "2902c46c8493",
+      "idle_session_check_interval": "30s",
+      "idle_session_timeout": "30s",
+      "min_idle_session": 1,
+      "tls": {
+        "enabled": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "insecure": true,
+        "record_fragment": true
+      },
+      "tag": "anyt-2"
+    },
+    {
+      "type": "anytls",
+      "server": "a54ge.df6h451rh.xin",
+      "server_port": 443,
+      "password": "0324fbc29561",
       "idle_session_check_interval": "30s",
       "idle_session_timeout": "30s",
       "min_idle_session": 1,
@@ -98,28 +117,29 @@
         "insecure": true,
         "record_fragment": true
       },
-      "tag": "anyt-2"
+      "tag": "anyt-3"
     },
     {
       "type": "vless",
-      "server": "35.212.159.236",
-      "server_port": 59098,
-      "uuid": "d64cd1db-0720-4139-b366-ad6803ae53e3",
+      "server": "fi12.h1cloud.net",
+      "server_port": 25346,
+      "uuid": "eb49d7c0-b97f-470a-86eb-323587467980",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.tesla.com",
+        "server_name": "cdn-fi.floweb.club",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "4Pye4dawmsG6vNoc0Dz_0D958g4JfP_hCT3jlgNOWT4",
-          "short_id": "c7f3a060"
+          "public_key": "9QqUN8qVyrxdgyhtMiD_-H9NO7iTTMi9y7mG1OmNv1w",
+          "short_id": "f4b172a5760c2a5a"
         },
         "record_fragment": true
       },
-      "tag": "vles-3"
+      "tag": "vles-4"
     },
     {
       "type": "urltest",
@@ -128,7 +148,8 @@
         "vles-0",
         "vles-1",
         "anyt-2",
-        "vles-3"
+        "anyt-3",
+        "vles-4"
       ],
       "url": "https://api.telegram.org/",
       "interval": "3m",
@@ -143,7 +164,8 @@
         "vles-0",
         "vles-1",
         "anyt-2",
-        "vles-3"
+        "anyt-3",
+        "vles-4"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -160,7 +182,8 @@
         "vles-0",
         "vles-1",
         "anyt-2",
-        "vles-3"
+        "anyt-3",
+        "vles-4"
       ],
       "default": "video-auto"
     },
@@ -173,7 +196,8 @@
         "vles-0",
         "vles-1",
         "anyt-2",
-        "vles-3"
+        "anyt-3",
+        "vles-4"
       ],
       "default": "video-auto"
     },
@@ -184,7 +208,8 @@
         "vles-0",
         "vles-1",
         "anyt-2",
-        "vles-3",
+        "anyt-3",
+        "vles-4",
         "auto"
       ],
       "default": "auto"
@@ -197,7 +222,8 @@
         "vles-0",
         "vles-1",
         "anyt-2",
-        "vles-3"
+        "anyt-3",
+        "vles-4"
       ],
       "default": "auto"
     },
