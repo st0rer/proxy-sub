@@ -94,10 +94,32 @@
           "enabled": true,
           "fingerprint": "chrome"
         },
+        "server_name": "docs.microsoft.com",
         "insecure": true,
         "record_fragment": true
       },
       "tag": "anyt-2"
+    },
+    {
+      "type": "vless",
+      "server": "35.212.159.236",
+      "server_port": 59098,
+      "uuid": "d64cd1db-0720-4139-b366-ad6803ae53e3",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.tesla.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "4Pye4dawmsG6vNoc0Dz_0D958g4JfP_hCT3jlgNOWT4",
+          "short_id": "c7f3a060"
+        },
+        "record_fragment": true
+      },
+      "tag": "vles-3"
     },
     {
       "type": "urltest",
@@ -105,7 +127,8 @@
       "outbounds": [
         "vles-0",
         "vles-1",
-        "anyt-2"
+        "anyt-2",
+        "vles-3"
       ],
       "url": "https://api.telegram.org/",
       "interval": "3m",
@@ -119,7 +142,8 @@
       "outbounds": [
         "vles-0",
         "vles-1",
-        "anyt-2"
+        "anyt-2",
+        "vles-3"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -135,7 +159,8 @@
         "auto",
         "vles-0",
         "vles-1",
-        "anyt-2"
+        "anyt-2",
+        "vles-3"
       ],
       "default": "video-auto"
     },
@@ -147,7 +172,8 @@
         "auto",
         "vles-0",
         "vles-1",
-        "anyt-2"
+        "anyt-2",
+        "vles-3"
       ],
       "default": "video-auto"
     },
@@ -158,6 +184,7 @@
         "vles-0",
         "vles-1",
         "anyt-2",
+        "vles-3",
         "auto"
       ],
       "default": "auto"
@@ -169,7 +196,8 @@
         "auto",
         "vles-0",
         "vles-1",
-        "anyt-2"
+        "anyt-2",
+        "vles-3"
       ],
       "default": "auto"
     },
