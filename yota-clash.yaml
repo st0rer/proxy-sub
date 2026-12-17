@@ -7,21 +7,28 @@ ipv6: false
 proxies:
   - name: " FI 01 [vless]"
     type: vless
-    server: 37.139.40.128
+    server: saas.sin.fan
     port: "443"
-    uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
+    uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
     network: ws
     tls: true
     udp: true
-    servername: notes128.gazette.help
-    client-fingerprint: android
-    alpn:
-      - http/1.1
+    servername: v1-24z.pages.dev
+    client-fingerprint: chrome
     ws-opts:
-      path: /api/notes/v128-fi
+      path: /fp=chrome
       headers:
-        Host: notes128.gazette.help
-  - name: " DE 02 [vless]"
+        Host: v1-24z.pages.dev
+  - name: " DE 02 [trojan]"
+    type: trojan
+    server: 144.48.80.235
+    port: "20003"
+    password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+    sni: 144.48.80.235
+    skip-cert-verify: true
+    udp: true
+    client-fingerprint: chrome
+  - name: " DE 03 [vless]"
     type: vless
     server: 37.139.40.128
     port: "443"
@@ -37,20 +44,11 @@ proxies:
       path: /api/notes/v128-de
       headers:
         Host: notes128.gazette.help
-  - name: " TW 03 [anytls]"
+  - name: " TW 04 [anytls]"
     type: anytls
     server: a54ge.df6h451rh.xin
     port: "443"
     password: 0324fbc29561
-    sni: docs.microsoft.com
-    skip-cert-verify: true
-    client-fingerprint: chrome
-    udp: true
-  - name: " HK 04 [anytls]"
-    type: anytls
-    server: ibsdsf.df6h451rh.xin
-    port: "443"
-    password: 2902c46c8493
     sni: docs.microsoft.com
     skip-cert-verify: true
     client-fingerprint: chrome
@@ -60,19 +58,24 @@ proxies:
     server: rtifgjdr.df6h451rh.xin
     port: "443"
     password: 2902c46c8493
-    sni: docs.microsoft.com
-    skip-cert-verify: true
-    client-fingerprint: chrome
-    udp: true
-  - name: " TW 06 [anytls]"
-    type: anytls
-    server: rtifgjdr.df6h451rh.xin
-    port: "443"
-    password: 2902c46c8493
     sni: rtifgjdr.df6h451rh.xin
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
+  - name: node-06-vless
+    type: vless
+    server: 79.182.72.185
+    port: "443"
+    uuid: cd4d6821-8096-4f63-b853-9e587d72dadc
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: oMw0ocOjvY6yyQ1i187NroMtzgG4XPq_j5EJ62_QTnQ
+      short-id: f554254b25bde41e
+    servername: 652fcat.de1.safetunn.shop
+    client-fingerprint: firefox
   - name: " NL 07 [vless]"
     type: vless
     server: 50.7.176.65
@@ -86,7 +89,16 @@ proxies:
       public-key: lIZbI6KG18rkVDyMhLo7e6KvmffxR6fvFNzzC-O9vT8
     servername: smart2.khinikadze.com
     client-fingerprint: chrome
-  - name: " TW 08 [anytls]"
+  - name: " HK 08 [anytls]"
+    type: anytls
+    server: ibsdsf.df6h451rh.xin
+    port: "443"
+    password: 2902c46c8493
+    sni: docs.microsoft.com
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    udp: true
+  - name: " TW 09 [anytls]"
     type: anytls
     server: er8u54dh.df6h451rh.xin
     port: "443"
@@ -95,7 +107,25 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " DE 09 [hy2]"
+  - name: " TW 10 [anytls]"
+    type: anytls
+    server: rtifgjdr.df6h451rh.xin
+    port: "443"
+    password: 2902c46c8493
+    sni: docs.microsoft.com
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    udp: true
+  - name: " US 11 [anytls]"
+    type: anytls
+    server: sdf65h46wr.df6h451rh.xin
+    port: "443"
+    password: 0324fbc29561
+    sni: images.ctfassets.net
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    udp: true
+  - name: " DE 12 [hy2]"
     type: hysteria2
     server: 143.246.139.172
     port: "3478"
@@ -103,7 +133,7 @@ proxies:
     sni: germanone.lahey.one
     skip-cert-verify: false
     udp: true
-  - name: " DE 10 [vless]"
+  - name: " DE 13 [vless]"
     type: vless
     server: 162.159.152.118
     port: "2083"
@@ -127,15 +157,18 @@ proxy-groups:
     lazy: false
     proxies:
       - " FI 01 [vless]"
-      - " DE 02 [vless]"
-      - " TW 03 [anytls]"
-      - " HK 04 [anytls]"
+      - " DE 02 [trojan]"
+      - " DE 03 [vless]"
+      - " TW 04 [anytls]"
       - " TW 05 [anytls]"
-      - " TW 06 [anytls]"
+      - node-06-vless
       - " NL 07 [vless]"
-      - " TW 08 [anytls]"
-      - " DE 09 [hy2]"
-      - " DE 10 [vless]"
+      - " HK 08 [anytls]"
+      - " TW 09 [anytls]"
+      - " TW 10 [anytls]"
+      - " US 11 [anytls]"
+      - " DE 12 [hy2]"
+      - " DE 13 [vless]"
   - name: FALLBACK
     type: fallback
     url: 'https://www.gstatic.com/generate_204'
@@ -143,15 +176,18 @@ proxy-groups:
     proxies:
       - AUTO
       - " FI 01 [vless]"
-      - " DE 02 [vless]"
-      - " TW 03 [anytls]"
-      - " HK 04 [anytls]"
+      - " DE 02 [trojan]"
+      - " DE 03 [vless]"
+      - " TW 04 [anytls]"
       - " TW 05 [anytls]"
-      - " TW 06 [anytls]"
+      - node-06-vless
       - " NL 07 [vless]"
-      - " TW 08 [anytls]"
-      - " DE 09 [hy2]"
-      - " DE 10 [vless]"
+      - " HK 08 [anytls]"
+      - " TW 09 [anytls]"
+      - " TW 10 [anytls]"
+      - " US 11 [anytls]"
+      - " DE 12 [hy2]"
+      - " DE 13 [vless]"
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT
