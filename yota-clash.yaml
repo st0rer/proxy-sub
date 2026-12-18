@@ -5,36 +5,34 @@ log-level: info
 ipv6: false
 
 proxies:
-  - name: " FI 01 [vless]"
+  - name: " EE 01 [vless]"
     type: vless
-    server: 37.139.40.128
+    server: 4d4f0et.ee5.tidalnest.shop
     port: "443"
-    uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
-    network: ws
+    uuid: 63752397-93b6-4508-960e-d02af372e220
+    network: tcp
     tls: true
     udp: true
-    servername: notes128.gazette.help
-    client-fingerprint: android
-    alpn:
-      - http/1.1
-    ws-opts:
-      path: /api/notes/v128-fi
-      headers:
-        Host: notes128.gazette.help
-  - name: " DE 02 [vless]"
+    reality-opts:
+      public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
+      short-id: e8295d03424ff37a
+    servername: 4d4f0et.ee5.tidalnest.shop
+    client-fingerprint: firefox
+    packet-encoding: xudp
+  - name: " CA 02 [vless]"
     type: vless
-    server: 79.182.72.185
-    port: "443"
-    uuid: cd4d6821-8096-4f63-b853-9e587d72dadc
+    server: 178.93.212.187
+    port: "52014"
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     network: tcp
     tls: true
     udp: true
     flow: xtls-rprx-vision
     reality-opts:
-      public-key: oMw0ocOjvY6yyQ1i187NroMtzgG4XPq_j5EJ62_QTnQ
-      short-id: f554254b25bde41e
-    servername: 652fcat.de1.safetunn.shop
-    client-fingerprint: firefox
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    servername: cloudflare.com
+    client-fingerprint: chrome
   - name: " DE 03 [trojan]"
     type: trojan
     server: 144.48.80.235
@@ -44,51 +42,20 @@ proxies:
     skip-cert-verify: true
     udp: true
     client-fingerprint: chrome
-  - name: " DE 04 [vless]"
+  - name: " TR 04 [vless]"
     type: vless
-    server: 158.173.198.16
-    port: "52014"
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-    servername: cloudflare.com
-    client-fingerprint: chrome
-  - name: " DE 05 [vless]"
-    type: vless
-    server: 158.173.197.16
-    port: "52014"
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-    servername: cloudflare.com
-    client-fingerprint: chrome
-  - name: " DE 06 [vless]"
-    type: vless
-    server: 37.139.40.128
+    server: a13924t.de24.hopnode.icu
     port: "443"
-    uuid: e598c27d-3a29-4e29-83bb-58f0feb7a0c1
-    network: ws
+    uuid: 6289c848-d920-4fc2-a965-756a988d1cf4
+    network: tcp
     tls: true
     udp: true
-    servername: notes128.gazette.help
+    reality-opts:
+      public-key: lvc69X0urp7tW9BnORBQpzYoQ5-xkjkUOVu3Eq7tUQM
+      short-id: 2eb11e9d739cf7af
+    servername: a13924t.de24.hopnode.icu
     client-fingerprint: firefox
-    alpn:
-      - http/1.1
-    ws-opts:
-      path: /api/notes/v128-de
-      headers:
-        Host: notes128.gazette.help
-  - name: " TW 07 [anytls]"
+  - name: " TW 05 [anytls]"
     type: anytls
     server: a54ge.df6h451rh.xin
     port: "443"
@@ -97,7 +64,16 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " HK 08 [anytls]"
+  - name: " HK 06 [anytls]"
+    type: anytls
+    server: ibsdsf.df6h451rh.xin
+    port: "443"
+    password: 2902c46c8493
+    sni: docs.microsoft.com
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    udp: true
+  - name: " HK 07 [anytls]"
     type: anytls
     server: 5641sdds.df6h451rh.xin
     port: "443"
@@ -106,52 +82,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " DE 09 [vless]"
-    type: vless
-    server: 186.241.190.16
-    port: "52014"
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-    servername: cloudflare.com
-    client-fingerprint: chrome
-  - name: " DE 10 [vless]"
-    type: vless
-    server: 158.173.199.7
-    port: "52014"
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-    servername: cloudflare.com
-    client-fingerprint: chrome
-  - name: " US 11 [anytls]"
-    type: anytls
-    server: sdf65h46wr.df6h451rh.xin
-    port: "443"
-    password: 0324fbc29561
-    sni: images.ctfassets.net
-    skip-cert-verify: true
-    client-fingerprint: chrome
-    udp: true
-  - name: " DE 12 [hy2]"
-    type: hysteria2
-    server: 143.246.139.172
-    port: "3478"
-    password: NS7FURzCx_K7nfa50vG69q3qEUjgj5jy
-    sni: germanone.lahey.one
-    skip-cert-verify: false
-    udp: true
-  - name: " HK 13 [anytls]"
+  - name: " HK 08 [anytls]"
     type: anytls
     server: 56481.df6h451rh.xin
     port: "443"
@@ -160,20 +91,24 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " DE 14 [vless]"
-    type: vless
-    server: 162.159.152.118
-    port: "2083"
-    uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-    network: ws
-    tls: true
+  - name: " US 09 [anytls]"
+    type: anytls
+    server: sdf65h46wr.df6h451rh.xin
+    port: "443"
+    password: 0324fbc29561
+    sni: images.ctfassets.net
+    skip-cert-verify: true
+    client-fingerprint: chrome
     udp: true
-    servername: site.check-looks.space
-    client-fingerprint: ios
-    ws-opts:
-      path: /
-      headers:
-        Host: site.check-looks.space
+  - name: " TW 10 [anytls]"
+    type: anytls
+    server: rtifgjdr.df6h451rh.xin
+    port: "443"
+    password: 2902c46c8493
+    sni: docs.microsoft.com
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    udp: true
 
 proxy-groups:
   - name: AUTO
@@ -183,40 +118,32 @@ proxy-groups:
     tolerance: 80
     lazy: false
     proxies:
-      - " FI 01 [vless]"
-      - " DE 02 [vless]"
+      - " EE 01 [vless]"
+      - " CA 02 [vless]"
       - " DE 03 [trojan]"
-      - " DE 04 [vless]"
-      - " DE 05 [vless]"
-      - " DE 06 [vless]"
-      - " TW 07 [anytls]"
+      - " TR 04 [vless]"
+      - " TW 05 [anytls]"
+      - " HK 06 [anytls]"
+      - " HK 07 [anytls]"
       - " HK 08 [anytls]"
-      - " DE 09 [vless]"
-      - " DE 10 [vless]"
-      - " US 11 [anytls]"
-      - " DE 12 [hy2]"
-      - " HK 13 [anytls]"
-      - " DE 14 [vless]"
+      - " US 09 [anytls]"
+      - " TW 10 [anytls]"
   - name: FALLBACK
     type: fallback
     url: 'https://www.gstatic.com/generate_204'
     interval: 120
     proxies:
       - AUTO
-      - " FI 01 [vless]"
-      - " DE 02 [vless]"
+      - " EE 01 [vless]"
+      - " CA 02 [vless]"
       - " DE 03 [trojan]"
-      - " DE 04 [vless]"
-      - " DE 05 [vless]"
-      - " DE 06 [vless]"
-      - " TW 07 [anytls]"
+      - " TR 04 [vless]"
+      - " TW 05 [anytls]"
+      - " HK 06 [anytls]"
+      - " HK 07 [anytls]"
       - " HK 08 [anytls]"
-      - " DE 09 [vless]"
-      - " DE 10 [vless]"
-      - " US 11 [anytls]"
-      - " DE 12 [hy2]"
-      - " HK 13 [anytls]"
-      - " DE 14 [vless]"
+      - " US 09 [anytls]"
+      - " TW 10 [anytls]"
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT

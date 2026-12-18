@@ -59,31 +59,10 @@
       "tag": "anyt-0"
     },
     {
-      "type": "anytls",
-      "server": "rtifgjdr.df6h451rh.xin",
-      "server_port": 443,
-      "password": "2902c46c8493",
-      "idle_session_check_interval": "30s",
-      "idle_session_timeout": "30s",
-      "min_idle_session": 1,
-      "tls": {
-        "enabled": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "server_name": "docs.microsoft.com",
-        "insecure": true,
-        "record_fragment": true
-      },
-      "tag": "anyt-1"
-    },
-    {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "anyt-0",
-        "anyt-1"
+        "anyt-0"
       ],
       "url": "https://api.telegram.org/",
       "interval": "3m",
@@ -95,8 +74,7 @@
       "type": "urltest",
       "tag": "video-auto",
       "outbounds": [
-        "anyt-0",
-        "anyt-1"
+        "anyt-0"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -110,8 +88,7 @@
       "outbounds": [
         "video-auto",
         "auto",
-        "anyt-0",
-        "anyt-1"
+        "anyt-0"
       ],
       "default": "video-auto"
     },
@@ -121,8 +98,7 @@
       "outbounds": [
         "video-auto",
         "auto",
-        "anyt-0",
-        "anyt-1"
+        "anyt-0"
       ],
       "default": "video-auto"
     },
@@ -131,7 +107,6 @@
       "tag": "gcp",
       "outbounds": [
         "anyt-0",
-        "anyt-1",
         "auto"
       ],
       "default": "auto"
@@ -141,8 +116,7 @@
       "tag": "proxy",
       "outbounds": [
         "auto",
-        "anyt-0",
-        "anyt-1"
+        "anyt-0"
       ],
       "default": "auto"
     },
