@@ -59,23 +59,6 @@
       "tag": "anyt-0"
     },
     {
-      "type": "trojan",
-      "server": "iikk.j7qe.47mb.a.rros.cc",
-      "server_port": 9444,
-      "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
-      "tls": {
-        "enabled": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "server_name": "iikk.j7qe.47mb.a.rros.cc",
-        "insecure": true,
-        "record_fragment": true
-      },
-      "tag": "troj-1"
-    },
-    {
       "type": "anytls",
       "server": "rtifgjdr.df6h451rh.xin",
       "server_port": 443,
@@ -93,15 +76,14 @@
         "insecure": true,
         "record_fragment": true
       },
-      "tag": "anyt-2"
+      "tag": "anyt-1"
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
         "anyt-0",
-        "troj-1",
-        "anyt-2"
+        "anyt-1"
       ],
       "url": "https://api.telegram.org/",
       "interval": "3m",
@@ -114,8 +96,7 @@
       "tag": "video-auto",
       "outbounds": [
         "anyt-0",
-        "troj-1",
-        "anyt-2"
+        "anyt-1"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -130,8 +111,7 @@
         "video-auto",
         "auto",
         "anyt-0",
-        "troj-1",
-        "anyt-2"
+        "anyt-1"
       ],
       "default": "video-auto"
     },
@@ -142,8 +122,7 @@
         "video-auto",
         "auto",
         "anyt-0",
-        "troj-1",
-        "anyt-2"
+        "anyt-1"
       ],
       "default": "video-auto"
     },
@@ -152,8 +131,7 @@
       "tag": "gcp",
       "outbounds": [
         "anyt-0",
-        "troj-1",
-        "anyt-2",
+        "anyt-1",
         "auto"
       ],
       "default": "auto"
@@ -164,8 +142,7 @@
       "outbounds": [
         "auto",
         "anyt-0",
-        "troj-1",
-        "anyt-2"
+        "anyt-1"
       ],
       "default": "auto"
     },
