@@ -5,23 +5,7 @@ log-level: info
 ipv6: false
 
 proxies:
-  - name: " HK 01 [hysteria2]"
-    type: hysteria2
-    server: 103.73.67.112
-    port: "8402"
-    password: c877423b-e4de-4dfc-a256-58fb77d3e0bf
-    sni: 103.73.67.112
-    skip-cert-verify: true
-    udp: true
-  - name: " SG 02 [hy2]"
-    type: hysteria2
-    server: 40.119.237.233
-    port: "3488"
-    password: 137353e0-a209-49cd-a990-de409124deae
-    sni: admin.blob.core.windows.net
-    skip-cert-verify: true
-    udp: true
-  - name: " DE 03 [trojan]"
+  - name: " DE 01 [trojan]"
     type: trojan
     server: 144.48.80.235
     port: "20003"
@@ -30,39 +14,16 @@ proxies:
     skip-cert-verify: true
     udp: true
     client-fingerprint: chrome
-  - name: " HK 04 [anytls]"
+  - name: " TW 02 [anytls]"
     type: anytls
-    server: ibsdsf.df6h451rh.xin
+    server: rtifgjdr.df6h451rh.xin
     port: "443"
     password: 2902c46c8493
     sni: docs.microsoft.com
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " TW 05 [anytls]"
-    type: anytls
-    server: a54ge.df6h451rh.xin
-    port: "443"
-    password: 0324fbc29561
-    sni: docs.microsoft.com
-    skip-cert-verify: true
-    client-fingerprint: chrome
-    udp: true
-  - name: " TW 06 [trojan]"
-    type: trojan
-    server: 1.165.9.27
-    port: "443"
-    password: ba2fc863-a792-4163-b2e6-d8b529fec1e7
-    sni: zephyr-tw2.bpca2026.top
-    skip-cert-verify: true
-    udp: true
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /images
-      headers:
-        Host: zephyr-tw2.bpca2026.top
-  - name: " US 07 [vless]"
+  - name: " US 03 [vless]"
     type: vless
     server: 79.182.72.72
     port: "443"
@@ -77,30 +38,48 @@ proxies:
     client-fingerprint: safari
     grpc-opts:
       grpc-service-name: 
-  - name: " DE 08 [vless]"
+  - name: " US 04 [vless]"
     type: vless
-    server: 79.182.72.185
-    port: "443"
-    uuid: cd4d6821-8096-4f63-b853-9e587d72dadc
+    server: 216.122.186.52
+    port: "52014"
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     network: tcp
     tls: true
     udp: true
     flow: xtls-rprx-vision
     reality-opts:
-      public-key: oMw0ocOjvY6yyQ1i187NroMtzgG4XPq_j5EJ62_QTnQ
-      short-id: f554254b25bde41e
-    servername: 652fcat.de1.safetunn.shop
-    client-fingerprint: firefox
-  - name: " HK 09 [anytls]"
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    servername: cloudflare.com
+    client-fingerprint: random
+  - name: " HK 05 [anytls]"
     type: anytls
-    server: 56481.df6h451rh.xin
+    server: ibsdsf.df6h451rh.xin
     port: "443"
     password: 2902c46c8493
+    sni: docs.microsoft.com
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    udp: true
+  - name: " TW 06 [anytls]"
+    type: anytls
+    server: a54ge.df6h451rh.xin
+    port: "443"
+    password: 0324fbc29561
+    sni: docs.microsoft.com
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    udp: true
+  - name: " HK 07 [anytls]"
+    type: anytls
+    server: 5641sdds.df6h451rh.xin
+    port: "443"
+    password: 0324fbc29561
     sni: images.ctfassets.net
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " US 10 [anytls]"
+  - name: " US 08 [anytls]"
     type: anytls
     server: sdf65h46wr.df6h451rh.xin
     port: "443"
@@ -109,14 +88,13 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " TW 11 [anytls]"
-    type: anytls
-    server: rtifgjdr.df6h451rh.xin
-    port: "443"
-    password: 2902c46c8493
-    sni: docs.microsoft.com
+  - name: " HK 09 [hysteria2]"
+    type: hysteria2
+    server: 103.73.67.112
+    port: "8402"
+    password: c877423b-e4de-4dfc-a256-58fb77d3e0bf
+    sni: 103.73.67.112
     skip-cert-verify: true
-    client-fingerprint: chrome
     udp: true
 
 proxy-groups:
@@ -127,34 +105,30 @@ proxy-groups:
     tolerance: 80
     lazy: false
     proxies:
-      - " HK 01 [hysteria2]"
-      - " SG 02 [hy2]"
-      - " DE 03 [trojan]"
-      - " HK 04 [anytls]"
-      - " TW 05 [anytls]"
-      - " TW 06 [trojan]"
-      - " US 07 [vless]"
-      - " DE 08 [vless]"
-      - " HK 09 [anytls]"
-      - " US 10 [anytls]"
-      - " TW 11 [anytls]"
+      - " DE 01 [trojan]"
+      - " TW 02 [anytls]"
+      - " US 03 [vless]"
+      - " US 04 [vless]"
+      - " HK 05 [anytls]"
+      - " TW 06 [anytls]"
+      - " HK 07 [anytls]"
+      - " US 08 [anytls]"
+      - " HK 09 [hysteria2]"
   - name: FALLBACK
     type: fallback
     url: 'https://www.gstatic.com/generate_204'
     interval: 120
     proxies:
       - AUTO
-      - " HK 01 [hysteria2]"
-      - " SG 02 [hy2]"
-      - " DE 03 [trojan]"
-      - " HK 04 [anytls]"
-      - " TW 05 [anytls]"
-      - " TW 06 [trojan]"
-      - " US 07 [vless]"
-      - " DE 08 [vless]"
-      - " HK 09 [anytls]"
-      - " US 10 [anytls]"
-      - " TW 11 [anytls]"
+      - " DE 01 [trojan]"
+      - " TW 02 [anytls]"
+      - " US 03 [vless]"
+      - " US 04 [vless]"
+      - " HK 05 [anytls]"
+      - " TW 06 [anytls]"
+      - " HK 07 [anytls]"
+      - " US 08 [anytls]"
+      - " HK 09 [hysteria2]"
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT

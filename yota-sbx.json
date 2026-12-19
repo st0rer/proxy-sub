@@ -45,54 +45,6 @@
  "endpoints": [],
  "outbounds": [
   {
-   "type": "trojan",
-   "server": "1.165.9.27",
-   "server_port": 443,
-   "password": "ba2fc863-a792-4163-b2e6-d8b529fec1e7",
-   "tls": {
-    "enabled": true,
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "server_name": "zephyr-tw2.bpca2026.top",
-    "record_fragment": true
-   },
-   "transport": {
-    "type": "ws",
-    "path": "/images",
-    "headers": {
-     "Host": "zephyr-tw2.bpca2026.top"
-    }
-   },
-   "tag": "node-2"
-  },
-  {
-   "type": "vless",
-   "server": "188.72.112.2",
-   "server_port": 443,
-   "uuid": "2027186d-fb9c-4456-8d05-ee05405a3c49",
-   "tls": {
-    "enabled": true,
-    "server_name": "gaddne.claycloud.ru",
-    "alpn": [
-     "h2"
-    ],
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "record_fragment": true
-   },
-   "transport": {
-    "type": "xhttp",
-    "path": "/api/v2/ee/sync/",
-    "mode": "packet-up",
-    "host": "gaddne.claycloud.ru"
-   },
-   "tag": "node-6"
-  },
-  {
    "type": "vless",
    "server": "206.238.236.12",
    "server_port": 443,
@@ -112,7 +64,7 @@
     "mode": "auto",
     "host": "decdn3.gymyoga.ir"
    },
-   "tag": "node-7"
+   "tag": "node-3"
   },
   {
    "type": "vless",
@@ -138,32 +90,7 @@
     "path": "/",
     "mode": "packet-up"
    },
-   "tag": "node-8"
-  },
-  {
-   "type": "vless",
-   "server": "45.67.215.46",
-   "server_port": 443,
-   "uuid": "0dfd64b9-3592-40dd-a73a-194a5686cdc2",
-   "tls": {
-    "enabled": true,
-    "server_name": "decdn2.gymyoga.ir",
-    "alpn": [
-     "h2",
-     "h3"
-    ],
-    "utls": {
-     "enabled": true,
-     "fingerprint": "firefox"
-    },
-    "record_fragment": true
-   },
-   "transport": {
-    "type": "xhttp",
-    "path": "/assets/cdn/b8Rt5nWe1Zh6/stream",
-    "mode": "auto"
-   },
-   "tag": "node-9"
+   "tag": "node-4"
   },
   {
    "type": "vless",
@@ -181,132 +108,7 @@
     "mode": "auto",
     "host": "decdn3.gymyoga.ir"
    },
-   "tag": "node-10"
-  },
-  {
-   "type": "vless",
-   "server": "cpxaz1.azangooo.ir",
-   "server_port": 443,
-   "uuid": "0dfd64b9-3592-40dd-a73a-194a5686cdc2",
-   "tls": {
-    "enabled": true,
-    "server_name": "decdn3.gymyoga.ir",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "record_fragment": true
-   },
-   "transport": {
-    "type": "xhttp",
-    "path": "/assets/cdn/b8Rt5nWe1Zh6/stream",
-    "mode": "auto",
-    "host": "decdn3.gymyoga.ir"
-   },
-   "tag": "node-11"
-  },
-  {
-   "type": "vless",
-   "server": "cdn24.sharfvpn.top",
-   "server_port": 443,
-   "uuid": "366ef429-ac3f-4131-83ae-48616df5a281",
-   "tls": {
-    "enabled": true,
-    "server_name": "cdn24.sharfvpn.top",
-    "alpn": [
-     "h2",
-     "http/1.1"
-    ],
-    "utls": {
-     "enabled": true,
-     "fingerprint": "qq"
-    },
-    "record_fragment": true
-   },
-   "transport": {
-    "type": "xhttp",
-    "path": "/api/v4/media/session/poll",
-    "mode": "packet-up",
-    "host": "cdn24.sharfvpn.top"
-   },
-   "tag": "node-12"
-  },
-  {
-   "type": "vless",
-   "server": "201.24.55.203",
-   "server_port": 24805,
-   "uuid": "d2222681-3ca0-4e3d-8936-ad02aca5f638",
-   "tls": {
-    "enabled": true,
-    "server_name": "manitu.de",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "firefox"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "UtW9-8Qiu1WuAyEtU1fi03ACTTxKRGuNPzX4jUq7WRs",
-     "short_id": "81d75a75bd101798"
-    },
-    "record_fragment": true
-   },
-   "transport": {
-    "type": "xhttp",
-    "path": "/x",
-    "mode": "packet-up"
-   },
-   "tag": "node-13"
-  },
-  {
-   "type": "vless",
-   "server": "138.249.18.115",
-   "server_port": 443,
-   "uuid": "17729394-3976-4dbb-afc9-4939d4d4fabf",
-   "tls": {
-    "enabled": true,
-    "server_name": "sea.eidoslab.cc",
-    "alpn": [
-     "h2",
-     "http/1.1"
-    ],
-    "utls": {
-     "enabled": true,
-     "fingerprint": "firefox"
-    },
-    "record_fragment": true
-   },
-   "transport": {
-    "type": "xhttp",
-    "path": "/sync/v2/",
-    "mode": "packet-up"
-   },
-   "tag": "node-14"
-  },
-  {
-   "type": "vless",
-   "server": "109.66.98.87",
-   "server_port": 443,
-   "uuid": "251512ff-864f-5f97-a812-cf5a90cdc6c5",
-   "tls": {
-    "enabled": true,
-    "server_name": "45cc3bx.uk1.hopnode.icu",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "firefox"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "hggbwZo3vmiNRS27VFtVZhPm6TL4GNAsoQSgtM-roG8",
-     "short_id": "a4c81f3f585794c4"
-    },
-    "record_fragment": true
-   },
-   "transport": {
-    "type": "xhttp",
-    "path": "/032b3ba65372",
-    "mode": "auto"
-   },
-   "tag": "node-15"
+   "tag": "node-5"
   },
   {
    "type": "vless",
@@ -332,34 +134,7 @@
     "path": "/media/v11/segments",
     "mode": "auto"
    },
-   "tag": "node-16"
-  },
-  {
-   "type": "vless",
-   "server": "cf1.466688.xyz",
-   "server_port": 2083,
-   "uuid": "700bc1dc-9e1d-47e7-b40a-58e5e1143f20",
-   "tls": {
-    "enabled": true,
-    "server_name": "rnus1.466688.xyz",
-    "alpn": [
-     "h2",
-     "http/1.1",
-     "h3"
-    ],
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "record_fragment": true
-   },
-   "transport": {
-    "type": "xhttp",
-    "path": "/secure-xhttp?https://t.me/QiangLieTuiJian",
-    "mode": "packet-up",
-    "host": "rnus1.466688.xyz"
-   },
-   "tag": "node-17"
+   "tag": "node-6"
   },
   {
    "type": "vless",
@@ -385,7 +160,33 @@
     "mode": "packet-up",
     "host": "chapterroom.distantmoonlight.site"
    },
-   "tag": "node-18"
+   "tag": "node-7"
+  },
+  {
+   "type": "vless",
+   "server": "178.176.128.203",
+   "server_port": 443,
+   "uuid": "c0b4e3ab-ab4b-4736-898e-b04fa5e532f8",
+   "tls": {
+    "enabled": true,
+    "server_name": "chapterroom.distantmoonlight.site",
+    "alpn": [
+     "h2",
+     "http/1.1"
+    ],
+    "utls": {
+     "enabled": true,
+     "fingerprint": "firefox"
+    },
+    "record_fragment": true
+   },
+   "transport": {
+    "type": "xhttp",
+    "path": "/collections/reading-room/",
+    "mode": "packet-up",
+    "host": "chapterroom.distantmoonlight.site"
+   },
+   "tag": "node-8"
   },
   {
    "type": "vless",
@@ -411,28 +212,33 @@
     "mode": "packet-up",
     "host": "cdn-assets-v2.keno.su"
    },
-   "tag": "node-19"
+   "tag": "node-9"
   },
   {
    "type": "vless",
-   "server": "188.72.112.1",
+   "server": "cdn24.sharfvpn.top",
    "server_port": 443,
-   "uuid": "b58213a9-8137-4ed1-a901-a3d0de1f3fb8",
+   "uuid": "366ef429-ac3f-4131-83ae-48616df5a281",
    "tls": {
     "enabled": true,
-    "server_name": "yacdn3.omgcloud.ru",
+    "server_name": "cdn24.sharfvpn.top",
+    "alpn": [
+     "h2",
+     "http/1.1"
+    ],
     "utls": {
      "enabled": true,
-     "fingerprint": "edge"
+     "fingerprint": "qq"
     },
     "record_fragment": true
    },
    "transport": {
     "type": "xhttp",
-    "path": "/api/v2/sync",
-    "mode": "packet-up"
+    "path": "/api/v4/media/session/poll",
+    "mode": "packet-up",
+    "host": "cdn24.sharfvpn.top"
    },
-   "tag": "node-20"
+   "tag": "node-10"
   },
   {
    "type": "vless",
@@ -457,29 +263,7 @@
     "type": "grpc",
     "service_name": ""
    },
-   "tag": "node-21"
-  },
-  {
-   "type": "vless",
-   "server": "79.182.72.185",
-   "server_port": 443,
-   "uuid": "cd4d6821-8096-4f63-b853-9e587d72dadc",
-   "flow": "xtls-rprx-vision",
-   "tls": {
-    "enabled": true,
-    "server_name": "652fcat.de1.safetunn.shop",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "firefox"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "oMw0ocOjvY6yyQ1i187NroMtzgG4XPq_j5EJ62_QTnQ",
-     "short_id": "f554254b25bde41e"
-    },
-    "record_fragment": true
-   },
-   "tag": "node-22"
+   "tag": "node-11"
   },
   {
    "type": "trojan",
@@ -496,58 +280,29 @@
     "insecure": true,
     "record_fragment": true
    },
-   "tag": "node-23"
+   "tag": "node-12"
   },
   {
    "type": "vless",
-   "server": "cnam2.avngshop.ir",
-   "server_port": 443,
-   "uuid": "0dfd64b9-3592-40dd-a73a-194a5686cdc2",
+   "server": "216.122.186.52",
+   "server_port": 52014,
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "flow": "xtls-rprx-vision",
    "tls": {
     "enabled": true,
-    "server_name": "decdn3.gymyoga.ir",
-    "alpn": [
-     "h3",
-     "h2"
-    ],
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "record_fragment": true
-   },
-   "transport": {
-    "type": "xhttp",
-    "path": "/assets/cdn/b8Rt5nWe1Zh6/stream",
-    "mode": "auto"
-   },
-   "tag": "node-27"
-  },
-  {
-   "type": "vless",
-   "server": "pl9.h1cloud.net",
-   "server_port": 25945,
-   "uuid": "eb49d7c0-b97f-470a-86eb-323587467980",
-   "tls": {
-    "enabled": true,
-    "server_name": "cdn-pl.floweb.club",
+    "server_name": "cloudflare.com",
     "utls": {
      "enabled": true,
      "fingerprint": "chrome"
     },
     "reality": {
      "enabled": true,
-     "public_key": "KYtJJ_vpgfSod4XHA1vFE4_xe5nABx5_jel5P-asd2U",
-     "short_id": "022706ea9525069e"
+     "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+     "short_id": "d4b7e8c1a9f2b3e5"
     },
     "record_fragment": true
    },
-   "transport": {
-    "type": "xhttp",
-    "path": "/assets",
-    "mode": "auto"
-   },
-   "tag": "node-28"
+   "tag": "node-14"
   },
   {
    "type": "vless",
@@ -574,7 +329,7 @@
     "path": "/",
     "mode": "packet-up"
    },
-   "tag": "node-29"
+   "tag": "node-18"
   },
   {
    "type": "vless",
@@ -600,7 +355,7 @@
     "mode": "packet-up",
     "host": "marginindex.timelessmotion.shop"
    },
-   "tag": "node-30"
+   "tag": "node-19"
   },
   {
    "type": "vless",
@@ -626,85 +381,7 @@
     "path": "/media/v8/segments",
     "mode": "auto"
    },
-   "tag": "node-31"
-  },
-  {
-   "type": "vless",
-   "server": "kx7.pythonmakemigreat.wiki",
-   "server_port": 8443,
-   "uuid": "f8d52ece-fad4-478d-875d-df6eed3befa7",
-   "tls": {
-    "enabled": true,
-    "server_name": "cdn.study.golangwikito.cfd",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "ios"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI",
-     "short_id": "40a4b9403abe554c"
-    },
-    "record_fragment": true
-   },
-   "transport": {
-    "type": "xhttp",
-    "path": "/",
-    "mode": "packet-up"
-   },
-   "tag": "node-32"
-  },
-  {
-   "type": "vless",
-   "server": "r8.pythonmakemigreat.wiki",
-   "server_port": 443,
-   "uuid": "f8d52ece-fad4-478d-875d-df6eed3befa7",
-   "tls": {
-    "enabled": true,
-    "server_name": "cdn.study.golangwikito.cfd",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "firefox"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI",
-     "short_id": ""
-    },
-    "record_fragment": true
-   },
-   "transport": {
-    "type": "xhttp",
-    "path": "/",
-    "mode": "packet-up"
-   },
-   "tag": "node-33"
-  },
-  {
-   "type": "vless",
-   "server": "cdn.oldertown.ru",
-   "server_port": 443,
-   "uuid": "29777784-b5ad-4e2a-be7b-335f033ab97c",
-   "tls": {
-    "enabled": true,
-    "server_name": "cdn.oldertown.ru",
-    "alpn": [
-     "h2",
-     " http/1.1"
-    ],
-    "utls": {
-     "enabled": true,
-     "fingerprint": "firefox"
-    },
-    "record_fragment": true
-   },
-   "transport": {
-    "type": "xhttp",
-    "path": "/api/v4/media/session/poll",
-    "mode": "packet-up",
-    "host": "cdn.oldertown.ru"
-   },
-   "tag": "node-34"
+   "tag": "node-20"
   },
   {
    "type": "vless",
@@ -731,7 +408,7 @@
     "mode": "auto",
     "host": "168.222.43.177"
    },
-   "tag": "node-35"
+   "tag": "node-21"
   },
   {
    "type": "vless",
@@ -756,7 +433,7 @@
     "path": "/assets/cdn/b8Rt5nWe1Zh6/stream",
     "mode": "auto"
    },
-   "tag": "node-36"
+   "tag": "node-22"
   },
   {
    "type": "vless",
@@ -781,7 +458,7 @@
     "path": "/assets/cdn/b8Rt5nWe1Zh6/stream",
     "mode": "auto"
    },
-   "tag": "node-37"
+   "tag": "node-23"
   },
   {
    "type": "vless",
@@ -808,47 +485,46 @@
     "mode": "auto",
     "host": "72c566x.pl9.pellwick.top"
    },
-   "tag": "node-38"
+   "tag": "node-24"
   },
   {
    "type": "vless",
-   "server": "h7.w-5.de5.net",
+   "server": "r8.pythonmakemigreat.wiki",
    "server_port": 443,
-   "uuid": "64911c54-3cac-42ba-9b7d-9627941790d6",
+   "uuid": "f8d52ece-fad4-478d-875d-df6eed3befa7",
    "tls": {
     "enabled": true,
-    "server_name": "h7.w-5.de5.net",
-    "alpn": [
-     "h2"
-    ],
+    "server_name": "cdn.study.golangwikito.cfd",
     "utls": {
      "enabled": true,
-     "fingerprint": "chrome"
+     "fingerprint": "firefox"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI",
+     "short_id": ""
     },
     "record_fragment": true
    },
    "transport": {
     "type": "xhttp",
-    "path": "/ipoAYNPrIqf132Dj6oj9Ti",
-    "mode": "auto",
-    "host": "h7.w-5.de5.net"
+    "path": "/",
+    "mode": "packet-up"
    },
-   "tag": "node-39"
+   "tag": "node-25"
   },
   {
    "type": "urltest",
    "tag": "auto",
    "outbounds": [
+    "node-3",
+    "node-4",
+    "node-5",
     "node-6",
     "node-7",
     "node-8",
     "node-9",
-    "node-10",
-    "node-11",
-    "node-12",
-    "node-13",
-    "node-14",
-    "node-15"
+    "node-10"
    ],
    "url": "https://www.gstatic.com/generate_204",
    "interval": "2m",
@@ -860,7 +536,9 @@
    "type": "urltest",
    "tag": "auto-all",
    "outbounds": [
-    "node-2",
+    "node-3",
+    "node-4",
+    "node-5",
     "node-6",
     "node-7",
     "node-8",
@@ -868,30 +546,15 @@
     "node-10",
     "node-11",
     "node-12",
-    "node-13",
     "node-14",
-    "node-15",
-    "node-16",
-    "node-17",
     "node-18",
     "node-19",
     "node-20",
     "node-21",
     "node-22",
     "node-23",
-    "node-27",
-    "node-28",
-    "node-29",
-    "node-30",
-    "node-31",
-    "node-32",
-    "node-33",
-    "node-34",
-    "node-35",
-    "node-36",
-    "node-37",
-    "node-38",
-    "node-39"
+    "node-24",
+    "node-25"
    ],
    "url": "https://www.gstatic.com/generate_204",
    "interval": "3m",
@@ -903,18 +566,10 @@
    "type": "urltest",
    "tag": "fast",
    "outbounds": [
-    "node-6",
-    "node-7",
-    "node-8",
-    "node-9",
-    "node-10",
-    "node-11",
-    "node-12",
-    "node-13",
-    "node-14",
-    "node-15",
-    "node-27",
-    "node-28"
+    "node-3",
+    "node-4",
+    "node-5",
+    "node-18"
    ],
    "url": "https://www.gstatic.com/generate_204",
    "interval": "2m",

@@ -40,65 +40,26 @@
   "outbounds": [
     {
       "type": "vless",
-      "server": "216.122.186.52",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
+      "server": "91zlcpezu9as.l3z9dgeuu58s.workers.dev",
+      "server_port": 443,
+      "uuid": "50414e45-4c5f-5a45-5553-270e33e17925",
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare.com",
+        "server_name": "91zlcpezu9as.l3z9dgeuu58s.workers.dev",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        },
         "record_fragment": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/stream/PANEL_ZEUS/270e33e17925",
+        "headers": {
+          "Host": "91zlcpezu9as.l3z9dgeuu58s.workers.dev"
+        }
       },
       "tag": "vles-0"
-    },
-    {
-      "type": "anytls",
-      "server": "rtifgjdr.df6h451rh.xin",
-      "server_port": 443,
-      "password": "2902c46c8493",
-      "idle_session_check_interval": "30s",
-      "idle_session_timeout": "30s",
-      "min_idle_session": 1,
-      "tls": {
-        "enabled": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "server_name": "docs.microsoft.com",
-        "insecure": true,
-        "record_fragment": true
-      },
-      "tag": "anyt-1"
-    },
-    {
-      "type": "anytls",
-      "server": "a54ge.df6h451rh.xin",
-      "server_port": 443,
-      "password": "0324fbc29561",
-      "idle_session_check_interval": "30s",
-      "idle_session_timeout": "30s",
-      "min_idle_session": 1,
-      "tls": {
-        "enabled": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "server_name": "docs.microsoft.com",
-        "insecure": true,
-        "record_fragment": true
-      },
-      "tag": "anyt-2"
     },
     {
       "type": "vless",
@@ -120,7 +81,20 @@
         },
         "record_fragment": true
       },
-      "tag": "vles-3"
+      "tag": "vles-1"
+    },
+    {
+      "type": "vmess",
+      "server": "104.247.222.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com"
+      },
+      "tag": "vmes-2"
     },
     {
       "type": "vless",
@@ -143,40 +117,51 @@
           "Host": "shazam.wbciran.com"
         }
       },
-      "tag": "vles-4"
-    },
-    {
-      "type": "vmess",
-      "server": "104.247.222.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com"
-      },
-      "tag": "vmes-5"
+      "tag": "vles-3"
     },
     {
       "type": "vless",
-      "server": "cf.meiqiu816.top",
-      "server_port": 2083,
-      "uuid": "cf9b375b-0eff-4762-b312-1ed73c051940",
+      "server": "5.161.29.23",
+      "server_port": 443,
+      "uuid": "cdb5ab76-8610-45d9-b22d-dbb351e2b135",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "cf.meiqiu816.top",
+        "server_name": "www.python.org",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk",
+          "short_id": "f79125b987dc2e81"
         },
         "record_fragment": true
       },
-      "transport": {
-        "type": "ws",
-        "path": "/cfws"
+      "tag": "vles-4"
+    },
+    {
+      "type": "vless",
+      "server": "104.247.222.16",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "record_fragment": true
       },
-      "tag": "vles-6"
+      "tag": "vles-5"
     },
     {
       "type": "vless",
@@ -198,7 +183,43 @@
         },
         "record_fragment": true
       },
+      "tag": "vles-6"
+    },
+    {
+      "type": "vless",
+      "server": "cf.meiqiu816.top",
+      "server_port": 2083,
+      "uuid": "cf9b375b-0eff-4762-b312-1ed73c051940",
+      "tls": {
+        "enabled": true,
+        "server_name": "cf.meiqiu816.top",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "record_fragment": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/cfws"
+      },
       "tag": "vles-7"
+    },
+    {
+      "type": "trojan",
+      "server": "34.142.148.208",
+      "server_port": 443,
+      "password": "123456",
+      "tls": {
+        "enabled": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "server_name": "sg.ctt25.uk",
+        "record_fragment": true
+      },
+      "tag": "troj-8"
     },
     {
       "type": "anytls",
@@ -225,13 +246,12 @@
       "tag": "auto",
       "outbounds": [
         "vles-0",
-        "anyt-1",
-        "anyt-2",
-        "vles-4",
+        "vles-1",
+        "vmes-2",
         "vles-3",
-        "vmes-5",
-        "vles-6",
-        "vles-7"
+        "vles-4",
+        "vles-5",
+        "vles-6"
       ],
       "url": "https://api.telegram.org/",
       "interval": "3m",
@@ -244,12 +264,11 @@
       "tag": "gcp-auto",
       "outbounds": [
         "anyt-8",
-        "vles-0",
-        "anyt-1",
-        "anyt-2",
-        "vles-3",
-        "vmes-5",
-        "vles-7"
+        "vles-1",
+        "vmes-2",
+        "vles-5",
+        "vles-6",
+        "troj-8"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -262,13 +281,12 @@
       "tag": "video-auto",
       "outbounds": [
         "vles-0",
-        "anyt-1",
-        "anyt-2",
-        "vles-4",
+        "vles-1",
+        "vmes-2",
         "vles-3",
-        "vmes-5",
-        "vles-6",
-        "vles-7"
+        "vles-4",
+        "vles-5",
+        "vles-6"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -283,13 +301,12 @@
         "video-auto",
         "auto",
         "vles-0",
-        "anyt-1",
-        "anyt-2",
-        "vles-4",
+        "vles-1",
+        "vmes-2",
         "vles-3",
-        "vmes-5",
-        "vles-6",
-        "vles-7"
+        "vles-4",
+        "vles-5",
+        "vles-6"
       ],
       "default": "video-auto"
     },
@@ -300,13 +317,12 @@
         "video-auto",
         "auto",
         "vles-0",
-        "anyt-1",
-        "anyt-2",
-        "vles-4",
+        "vles-1",
+        "vmes-2",
         "vles-3",
-        "vmes-5",
-        "vles-6",
-        "vles-7"
+        "vles-4",
+        "vles-5",
+        "vles-6"
       ],
       "default": "video-auto"
     },
@@ -315,12 +331,11 @@
       "tag": "gcp",
       "outbounds": [
         "anyt-8",
-        "vles-0",
-        "anyt-1",
-        "anyt-2",
-        "vles-3",
-        "vmes-5",
-        "vles-7",
+        "vles-1",
+        "vmes-2",
+        "vles-5",
+        "vles-6",
+        "troj-8",
         "gcp-auto",
         "auto"
       ],
@@ -332,13 +347,14 @@
       "outbounds": [
         "auto",
         "vles-0",
-        "anyt-1",
-        "anyt-2",
+        "vles-1",
+        "vmes-2",
         "vles-3",
         "vles-4",
-        "vmes-5",
+        "vles-5",
         "vles-6",
         "vles-7",
+        "troj-8",
         "anyt-8"
       ],
       "default": "auto"

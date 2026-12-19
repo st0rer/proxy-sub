@@ -44,38 +44,8 @@
   ],
   "outbounds": [
     {
-      "type": "hysteria2",
-      "tag": "node-1",
-      "server": "103.73.67.112",
-      "server_port": 8402,
-      "password": "c877423b-e4de-4dfc-a256-58fb77d3e0bf",
-      "tls": {
-        "enabled": true,
-        "server_name": "103.73.67.112",
-        "insecure": true,
-        "alpn": [
-          "h3"
-        ]
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "node-2",
-      "server": "40.119.237.233",
-      "server_port": 3488,
-      "password": "137353e0-a209-49cd-a990-de409124deae",
-      "tls": {
-        "enabled": true,
-        "server_name": "admin.blob.core.windows.net",
-        "insecure": true,
-        "alpn": [
-          "h3"
-        ]
-      }
-    },
-    {
       "type": "trojan",
-      "tag": "node-3",
+      "tag": "node-1",
       "server": "144.48.80.235",
       "server_port": 20003,
       "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
@@ -92,8 +62,8 @@
     },
     {
       "type": "anytls",
-      "tag": "node-4",
-      "server": "ibsdsf.df6h451rh.xin",
+      "tag": "node-2",
+      "server": "rtifgjdr.df6h451rh.xin",
       "server_port": 443,
       "password": "2902c46c8493",
       "idle_session_check_interval": "30s",
@@ -111,52 +81,8 @@
       }
     },
     {
-      "type": "anytls",
-      "tag": "node-5",
-      "server": "a54ge.df6h451rh.xin",
-      "server_port": 443,
-      "password": "0324fbc29561",
-      "idle_session_check_interval": "30s",
-      "idle_session_timeout": "30s",
-      "min_idle_session": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "docs.microsoft.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "record_fragment": true
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "node-6",
-      "server": "1.165.9.27",
-      "server_port": 443,
-      "password": "ba2fc863-a792-4163-b2e6-d8b529fec1e7",
-      "tls": {
-        "enabled": true,
-        "server_name": "zephyr-tw2.bpca2026.top",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "record_fragment": true
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/images",
-        "headers": {
-          "Host": "zephyr-tw2.bpca2026.top"
-        }
-      }
-    },
-    {
       "type": "vless",
-      "tag": "node-7",
+      "tag": "node-3",
       "server": "79.182.72.72",
       "server_port": 443,
       "uuid": "08ae41ec-500a-4050-a549-99fd7ed666ed",
@@ -182,31 +108,31 @@
     },
     {
       "type": "vless",
-      "tag": "node-8",
-      "server": "79.182.72.185",
-      "server_port": 443,
-      "uuid": "cd4d6821-8096-4f63-b853-9e587d72dadc",
+      "tag": "node-4",
+      "server": "216.122.186.52",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "652fcat.de1.safetunn.shop",
+        "server_name": "cloudflare.com",
         "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "record_fragment": true,
         "reality": {
           "enabled": true,
-          "public_key": "oMw0ocOjvY6yyQ1i187NroMtzgG4XPq_j5EJ62_QTnQ",
-          "short_id": "f554254b25bde41e"
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
         }
       }
     },
     {
       "type": "anytls",
-      "tag": "node-9",
-      "server": "56481.df6h451rh.xin",
+      "tag": "node-5",
+      "server": "ibsdsf.df6h451rh.xin",
       "server_port": 443,
       "password": "2902c46c8493",
       "idle_session_check_interval": "30s",
@@ -214,7 +140,7 @@
       "min_idle_session": 0,
       "tls": {
         "enabled": true,
-        "server_name": "images.ctfassets.net",
+        "server_name": "docs.microsoft.com",
         "insecure": true,
         "utls": {
           "enabled": true,
@@ -225,8 +151,28 @@
     },
     {
       "type": "anytls",
-      "tag": "node-10",
-      "server": "sdf65h46wr.df6h451rh.xin",
+      "tag": "node-6",
+      "server": "a54ge.df6h451rh.xin",
+      "server_port": 443,
+      "password": "0324fbc29561",
+      "idle_session_check_interval": "30s",
+      "idle_session_timeout": "30s",
+      "min_idle_session": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "docs.microsoft.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "record_fragment": true
+      }
+    },
+    {
+      "type": "anytls",
+      "tag": "node-7",
+      "server": "5641sdds.df6h451rh.xin",
       "server_port": 443,
       "password": "0324fbc29561",
       "idle_session_check_interval": "30s",
@@ -245,22 +191,37 @@
     },
     {
       "type": "anytls",
-      "tag": "node-11",
-      "server": "rtifgjdr.df6h451rh.xin",
+      "tag": "node-8",
+      "server": "sdf65h46wr.df6h451rh.xin",
       "server_port": 443,
-      "password": "2902c46c8493",
+      "password": "0324fbc29561",
       "idle_session_check_interval": "30s",
       "idle_session_timeout": "30s",
       "min_idle_session": 0,
       "tls": {
         "enabled": true,
-        "server_name": "docs.microsoft.com",
+        "server_name": "images.ctfassets.net",
         "insecure": true,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "record_fragment": true
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "node-9",
+      "server": "103.73.67.112",
+      "server_port": 8402,
+      "password": "c877423b-e4de-4dfc-a256-58fb77d3e0bf",
+      "tls": {
+        "enabled": true,
+        "server_name": "103.73.67.112",
+        "insecure": true,
+        "alpn": [
+          "h3"
+        ]
       }
     },
     {
@@ -275,9 +236,7 @@
         "node-6",
         "node-7",
         "node-8",
-        "node-9",
-        "node-10",
-        "node-11"
+        "node-9"
       ],
       "url": "https://api.telegram.org/",
       "interval": "8m",
@@ -298,9 +257,7 @@
         "node-6",
         "node-7",
         "node-8",
-        "node-9",
-        "node-10",
-        "node-11"
+        "node-9"
       ],
       "default": "auto"
     },
