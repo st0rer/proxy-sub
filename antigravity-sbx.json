@@ -39,51 +39,68 @@
   "endpoints": [],
   "outbounds": [
     {
-      "type": "trojan",
-      "server": "f01.fzvip1.com",
-      "server_port": 27250,
-      "password": "bd596c57-76fe-4da7-8832-4fa46c67d02d",
+      "type": "anytls",
+      "server": "a54ge.df6h451rh.xin",
+      "server_port": 443,
+      "password": "0324fbc29561",
+      "idle_session_check_interval": "30s",
+      "idle_session_timeout": "30s",
+      "min_idle_session": 1,
       "tls": {
         "enabled": true,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
-        "server_name": "www.biliimg.com",
+        "server_name": "docs.microsoft.com",
         "insecure": true,
         "record_fragment": true
       },
-      "tag": "troj-0"
+      "tag": "anyt-0"
     },
     {
-      "type": "vmess",
-      "server": "104.247.222.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
+      "type": "vless",
+      "server": "104.247.222.16",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com"
-      },
-      "tag": "vmes-1"
-    },
-    {
-      "type": "trojan",
-      "server": "f01.fzvip1.com",
-      "server_port": 27260,
-      "password": "bd596c57-76fe-4da7-8832-4fa46c67d02d",
-      "tls": {
-        "enabled": true,
+        "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
-        "server_name": "www.biliimg.com",
-        "insecure": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
         "record_fragment": true
       },
-      "tag": "troj-2"
+      "tag": "vles-1"
+    },
+    {
+      "type": "vless",
+      "server": "104.247.222.34",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "record_fragment": true
+      },
+      "tag": "vles-2"
     },
     {
       "type": "anytls",
@@ -109,10 +126,8 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "troj-0",
-        "vmes-1",
-        "anyt-8",
-        "troj-2"
+        "vles-1",
+        "vles-2"
       ],
       "url": "https://api.telegram.org/",
       "interval": "3m",
@@ -125,9 +140,9 @@
       "tag": "gcp-auto",
       "outbounds": [
         "anyt-8",
-        "troj-0",
-        "vmes-1",
-        "troj-2"
+        "anyt-0",
+        "vles-1",
+        "vles-2"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -139,10 +154,8 @@
       "type": "urltest",
       "tag": "video-auto",
       "outbounds": [
-        "troj-0",
-        "vmes-1",
-        "anyt-8",
-        "troj-2"
+        "vles-1",
+        "vles-2"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -156,10 +169,8 @@
       "outbounds": [
         "video-auto",
         "auto",
-        "troj-0",
-        "vmes-1",
-        "anyt-8",
-        "troj-2"
+        "vles-1",
+        "vles-2"
       ],
       "default": "video-auto"
     },
@@ -169,10 +180,8 @@
       "outbounds": [
         "video-auto",
         "auto",
-        "troj-0",
-        "vmes-1",
-        "anyt-8",
-        "troj-2"
+        "vles-1",
+        "vles-2"
       ],
       "default": "video-auto"
     },
@@ -181,9 +190,9 @@
       "tag": "gcp",
       "outbounds": [
         "anyt-8",
-        "troj-0",
-        "vmes-1",
-        "troj-2",
+        "anyt-0",
+        "vles-1",
+        "vles-2",
         "gcp-auto",
         "auto"
       ],
@@ -194,9 +203,9 @@
       "tag": "proxy",
       "outbounds": [
         "auto",
-        "troj-0",
-        "vmes-1",
-        "troj-2",
+        "anyt-0",
+        "vles-1",
+        "vles-2",
         "anyt-8"
       ],
       "default": "auto"
