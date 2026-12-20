@@ -40,59 +40,26 @@
   "outbounds": [
     {
       "type": "vless",
-      "server": "38.128.66.160",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
+      "server": "162.159.249.219",
+      "server_port": 443,
+      "uuid": "b538377e-c372-414d-bd02-becfed21852f",
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare.com",
+        "server_name": "shazam.wbciran.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        },
         "record_fragment": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/usJ7vui",
+        "headers": {
+          "Host": "shazam.wbciran.com"
+        }
       },
       "tag": "vles-0"
-    },
-    {
-      "type": "vmess",
-      "server": "104.247.222.33",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true
-      },
-      "tag": "vmes-1"
-    },
-    {
-      "type": "vless",
-      "server": "104.247.222.25",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        },
-        "record_fragment": true
-      },
-      "tag": "vles-2"
     },
     {
       "type": "vless",
@@ -114,29 +81,19 @@
         },
         "record_fragment": true
       },
-      "tag": "vles-3"
+      "tag": "vles-1"
     },
     {
-      "type": "vless",
-      "server": "104.247.222.7",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
+      "type": "vmess",
+      "server": "104.247.222.33",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
       "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        },
-        "record_fragment": true
+        "enabled": true
       },
-      "tag": "vles-4"
+      "tag": "vmes-2"
     },
     {
       "type": "vless",
@@ -158,24 +115,43 @@
         },
         "record_fragment": true
       },
-      "tag": "vles-5"
+      "tag": "vles-3"
     },
     {
-      "type": "trojan",
-      "server": "34.142.148.208",
+      "type": "anytls",
+      "server": "a54ge.df6h451rh.xin",
       "server_port": 443,
-      "password": "123456",
+      "password": "0324fbc29561",
+      "idle_session_check_interval": "30s",
+      "idle_session_timeout": "30s",
+      "min_idle_session": 1,
       "tls": {
         "enabled": true,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
-        "server_name": "sg.ctt25.uk",
+        "server_name": "docs.microsoft.com",
         "insecure": true,
         "record_fragment": true
       },
-      "tag": "troj-6"
+      "tag": "anyt-4"
+    },
+    {
+      "type": "vless",
+      "server": "cf.meiqiu816.top",
+      "server_port": 2083,
+      "uuid": "cf9b375b-0eff-4762-b312-1ed73c051940",
+      "tls": {
+        "enabled": true,
+        "server_name": "cf.meiqiu816.top",
+        "record_fragment": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/cfws"
+      },
+      "tag": "vles-5"
     },
     {
       "type": "anytls",
@@ -202,11 +178,11 @@
       "tag": "auto",
       "outbounds": [
         "vles-0",
-        "vmes-1",
-        "vles-2",
+        "vles-1",
+        "vmes-2",
         "vles-3",
-        "vles-4",
-        "vles-5"
+        "anyt-8",
+        "anyt-4"
       ],
       "url": "https://api.telegram.org/",
       "interval": "3m",
@@ -219,13 +195,10 @@
       "tag": "gcp-auto",
       "outbounds": [
         "anyt-8",
-        "vles-0",
-        "vmes-1",
-        "vles-2",
+        "vles-1",
+        "vmes-2",
         "vles-3",
-        "vles-4",
-        "vles-5",
-        "troj-6"
+        "anyt-4"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -238,11 +211,11 @@
       "tag": "video-auto",
       "outbounds": [
         "vles-0",
-        "vmes-1",
-        "vles-2",
+        "vles-1",
+        "vmes-2",
         "vles-3",
-        "vles-4",
-        "vles-5"
+        "anyt-8",
+        "anyt-4"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -257,11 +230,11 @@
         "video-auto",
         "auto",
         "vles-0",
-        "vmes-1",
-        "vles-2",
+        "vles-1",
+        "vmes-2",
         "vles-3",
-        "vles-4",
-        "vles-5"
+        "anyt-8",
+        "anyt-4"
       ],
       "default": "video-auto"
     },
@@ -272,11 +245,11 @@
         "video-auto",
         "auto",
         "vles-0",
-        "vmes-1",
-        "vles-2",
+        "vles-1",
+        "vmes-2",
         "vles-3",
-        "vles-4",
-        "vles-5"
+        "anyt-8",
+        "anyt-4"
       ],
       "default": "video-auto"
     },
@@ -285,13 +258,10 @@
       "tag": "gcp",
       "outbounds": [
         "anyt-8",
-        "vles-0",
-        "vmes-1",
-        "vles-2",
+        "vles-1",
+        "vmes-2",
         "vles-3",
-        "vles-4",
-        "vles-5",
-        "troj-6",
+        "anyt-4",
         "gcp-auto",
         "auto"
       ],
@@ -303,12 +273,11 @@
       "outbounds": [
         "auto",
         "vles-0",
-        "vmes-1",
-        "vles-2",
+        "vles-1",
+        "vmes-2",
         "vles-3",
-        "vles-4",
+        "anyt-4",
         "vles-5",
-        "troj-6",
         "anyt-8"
       ],
       "default": "auto"
