@@ -36,24 +36,6 @@
    "listen_port": 1080
   },
   {
-   "type": "socks",
-   "tag": "socks-own1",
-   "listen": "127.0.0.1",
-   "listen_port": 1081
-  },
-  {
-   "type": "socks",
-   "tag": "socks-own2",
-   "listen": "127.0.0.1",
-   "listen_port": 1082
-  },
-  {
-   "type": "socks",
-   "tag": "socks-own3",
-   "listen": "127.0.0.1",
-   "listen_port": 1083
-  },
-  {
    "type": "tun",
    "tag": "tun-in",
    "interface_name": "sb0",
@@ -1344,24 +1326,6 @@
  ],
  "route": {
   "rules": [
-   {
-    "inbound": [
-     "socks-own1"
-    ],
-    "outbound": "my-naive-play2go"
-   },
-   {
-    "inbound": [
-     "socks-own2"
-    ],
-    "outbound": "my-naive"
-   },
-   {
-    "inbound": [
-     "socks-own3"
-    ],
-    "outbound": "storervpn-xhttp"
-   },
    {
     "inbound": [
      "socks-in",
