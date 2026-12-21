@@ -85,25 +85,6 @@
     },
     {
       "type": "anytls",
-      "server": "rtifgjdr.df6h451rh.xin",
-      "server_port": 443,
-      "password": "2902c46c8493",
-      "idle_session_check_interval": "30s",
-      "idle_session_timeout": "30s",
-      "min_idle_session": 1,
-      "tls": {
-        "enabled": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "record_fragment": true
-      },
-      "tag": "anyt-2"
-    },
-    {
-      "type": "anytls",
-      "tag": "anyt-8",
       "server": "er8u54dh.df6h451rh.xin",
       "server_port": 443,
       "password": "2902c46c8493",
@@ -112,21 +93,87 @@
       "min_idle_session": 1,
       "tls": {
         "enabled": true,
-        "server_name": "er8u54dh.df6h451rh.xin",
-        "insecure": true,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
+        "server_name": "px.ads.linkedin.com",
+        "insecure": true,
         "record_fragment": true
-      }
+      },
+      "tag": "anyt-2"
+    },
+    {
+      "type": "vless",
+      "server": "47.80.19.173",
+      "server_port": 2053,
+      "uuid": "319d5ffb-57e8-4bbd-ac0c-5d55d0c253de",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "gateway.icloud.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "DfFU5OG93GxB1x25Dl2BTkxKsBTFF4Su4PXYPbYvmms",
+          "short_id": "3c4041d3"
+        },
+        "record_fragment": true
+      },
+      "tag": "vles-3"
+    },
+    {
+      "type": "anytls",
+      "server": "a54ge.df6h451rh.xin",
+      "server_port": 443,
+      "password": "0324fbc29561",
+      "idle_session_check_interval": "30s",
+      "idle_session_timeout": "30s",
+      "min_idle_session": 1,
+      "tls": {
+        "enabled": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "server_name": "docs.microsoft.com",
+        "insecure": true,
+        "record_fragment": true
+      },
+      "tag": "anyt-4"
+    },
+    {
+      "type": "anytls",
+      "server": "taiji.lol",
+      "server_port": 11987,
+      "password": "1aec6745-e793-4326-9b0a-486175a8adb8",
+      "idle_session_check_interval": "30s",
+      "idle_session_timeout": "30s",
+      "min_idle_session": 1,
+      "tls": {
+        "enabled": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "insecure": true,
+        "record_fragment": true
+      },
+      "tag": "anyt-5"
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
         "vles-0",
-        "vles-1"
+        "vles-1",
+        "anyt-2",
+        "vles-3",
+        "anyt-4",
+        "anyt-5"
       ],
       "url": "https://api.telegram.org/",
       "interval": "3m",
@@ -138,9 +185,11 @@
       "type": "urltest",
       "tag": "gcp-auto",
       "outbounds": [
-        "anyt-8",
+        "anyt-2",
         "vles-1",
-        "anyt-2"
+        "vles-3",
+        "anyt-4",
+        "anyt-5"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -153,7 +202,11 @@
       "tag": "video-auto",
       "outbounds": [
         "vles-0",
-        "anyt-2"
+        "vles-1",
+        "anyt-2",
+        "vles-3",
+        "anyt-4",
+        "anyt-5"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -168,7 +221,11 @@
         "video-auto",
         "auto",
         "vles-0",
-        "anyt-2"
+        "vles-1",
+        "anyt-2",
+        "vles-3",
+        "anyt-4",
+        "anyt-5"
       ],
       "default": "video-auto"
     },
@@ -179,7 +236,11 @@
         "video-auto",
         "auto",
         "vles-0",
-        "anyt-2"
+        "vles-1",
+        "anyt-2",
+        "vles-3",
+        "anyt-4",
+        "anyt-5"
       ],
       "default": "video-auto"
     },
@@ -187,9 +248,11 @@
       "type": "selector",
       "tag": "gcp",
       "outbounds": [
-        "anyt-8",
-        "vles-1",
         "anyt-2",
+        "vles-1",
+        "vles-3",
+        "anyt-4",
+        "anyt-5",
         "gcp-auto",
         "auto"
       ],
@@ -203,7 +266,9 @@
         "vles-0",
         "vles-1",
         "anyt-2",
-        "anyt-8"
+        "vles-3",
+        "anyt-4",
+        "anyt-5"
       ],
       "default": "auto"
     },
