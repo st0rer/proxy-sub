@@ -5,7 +5,52 @@ log-level: info
 ipv6: false
 
 proxies:
-  - name: " US 01 [vless]"
+  - name: " SE 01 [vless]"
+    type: vless
+    server: saas.sin.fan
+    port: "2053"
+    uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+    network: ws
+    tls: true
+    udp: true
+    servername: vp11.1145678.xyz
+    client-fingerprint: chrome
+    packet-encoding: xudp
+    ws-opts:
+      path: /videos/forum
+      headers:
+        Host: vp11.1145678.xyz
+  - name: " SE 02 [vless]"
+    type: vless
+    server: saas.sin.fan
+    port: "8443"
+    uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+    network: ws
+    tls: true
+    udp: true
+    servername: vp17.1145678.xyz
+    client-fingerprint: chrome
+    packet-encoding: xudp
+    ws-opts:
+      path: /class/toolfp=chrome
+      headers:
+        Host: vp17.1145678.xyz
+  - name: " SE 03 [vless]"
+    type: vless
+    server: 162.159.130.234
+    port: "2053"
+    uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+    network: ws
+    tls: true
+    udp: true
+    servername: vp21.1145678.xyz
+    client-fingerprint: chrome
+    packet-encoding: xudp
+    ws-opts:
+      path: /items/downloads
+      headers:
+        Host: vp21.1145678.xyz
+  - name: " US 04 [vless]"
     type: vless
     server: 162.159.249.219
     port: "443"
@@ -15,99 +60,52 @@ proxies:
     udp: true
     servername: shazam.wbciran.com
     client-fingerprint: chrome
+    packet-encoding: xudp
     ws-opts:
       path: /usJ7vui
       headers:
         Host: shazam.wbciran.com
-  - name: node-02-vmess
-    type: vmess
-    server: 151.242.31.150
-    port: "11371"
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: "0"
-    cipher: auto
-    udp: true
-    tls: true
-    servername: 151.242.31.150
-    skip-cert-verify: true
-    client-fingerprint: chrome
-  - name: node-03-vless
-    type: vless
-    server: saas.sin.fan
+  - name: " SG 05 [trojan]"
+    type: trojan
+    server: 34.142.148.208
     port: "443"
-    uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+    password: "123456"
+    sni: sg.ctt25.uk
+    skip-cert-verify: true
+    udp: true
+    client-fingerprint: chrome
+  - name: " US 06 [vless]"
+    type: vless
+    server: 8.35.211.87
+    port: "443"
+    uuid: 56e4896e-90a9-4fe0-8480-90d3d68b9928
     network: ws
     tls: true
     udp: true
-    servername: v1n6.11676767.xyz
+    servername: go.iranfree.de5.net
+    client-fingerprint: chrome
+    ws-opts:
+      path: /fp=chrome
+      headers:
+        Host: go.iranfree.de5.net
+  - name: node-07-vless
+    type: vless
+    server: 162.159.236.234
+    port: "2053"
+    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+    network: ws
+    tls: true
+    udp: true
+    servername: jghj-4yv.pages.dev
     client-fingerprint: chrome
     packet-encoding: xudp
     ws-opts:
-      path: /documents/document/ad
+      path: /favs/proxyip=ProxyIP.US.CMLiussss.netfp=chrome
       headers:
-        Host: v1n6.11676767.xyz
-  - name: node-04-anytls
-    type: anytls
-    server: dnsjp.85s.me
-    port: "14789"
-    password: bf2a2884-d60e-4b50-a45e-90120755360a
-    sni: dnsjp.85s.me
-    skip-cert-verify: true
-    client-fingerprint: chrome
-    udp: true
-  - name: node-05-vless
-    type: vless
-    server: 170.62.194.103
-    port: "443"
-    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-      short-id: eb3f70d5c2adb308
-    servername: anytype.io
-    client-fingerprint: chrome
-  - name: node-06-hysteria2
-    type: hysteria2
-    server: 13.143.139.126
-    port: "3053"
-    password: e186734b-fcbc-4806-9fc5-ce9450fed9e7
-    sni: adminvpn-hysteria.local
-    skip-cert-verify: true
-    udp: true
-    obfs: salamander
-    obfs-password: 8232da09c4f52dedea435231c297db75cc1affcb8aa53a3b7956e180ec7ad13e
-  - name: node-07-hy2
-    type: hysteria2
-    server: dehys.federal-usa.com
-    port: "8443"
-    password: 4a82826f-1721-4d9c-b654-2515983ee729
-    sni: dehys.federal-usa.com
-    skip-cert-verify: false
-    udp: true
-  - name: node-08-anytls
-    type: anytls
-    server: taiji.lol
-    port: "11987"
-    password: 1aec6745-e793-4326-9b0a-486175a8adb8
-    sni: taiji.lol
-    skip-cert-verify: true
-    client-fingerprint: chrome
-    udp: true
-  - name: node-09-anytls
-    type: anytls
-    server: taiji.lol
-    port: "42105"
-    password: 1aec6745-e793-4326-9b0a-486175a8adb8
-    sni: taiji.lol
-    skip-cert-verify: true
-    client-fingerprint: chrome
-    udp: true
-  - name: node-10-vmess
+        Host: jghj-4yv.pages.dev
+  - name: node-08-vmess
     type: vmess
-    server: 178.83.209.6
+    server: 64.204.147.249
     port: "11371"
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: "0"
@@ -117,147 +115,31 @@ proxies:
     servername: xmfhlpy.com
     skip-cert-verify: true
     client-fingerprint: chrome
-  - name: node-11-vless
-    type: vless
-    server: saas.sin.fan
-    port: "2083"
-    uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-    network: ws
-    tls: true
-    udp: true
-    servername: vp7.1145678.xyz
-    client-fingerprint: chrome
-    ws-opts:
-      path: /
-      headers:
-        Host: vp7.1145678.xyz
-  - name: node-12-vless
-    type: vless
-    server: 162.159.130.234
-    port: "443"
-    uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-    network: ws
-    tls: true
-    udp: true
-    servername: vp5.1145678.xyz
-    client-fingerprint: chrome
-    packet-encoding: xudp
-    ws-opts:
-      path: /servicefp
-      headers:
-        Host: vp5.1145678.xyz
-  - name: " US 13 [vless]"
-    type: vless
-    server: 8.6.112.0
-    port: "443"
-    uuid: e324f793-580c-43b7-9d23-58119efbcc9d
-    network: ws
-    tls: true
-    udp: true
-    servername: worker3.cexop17836.workers.dev
-    client-fingerprint: chrome
-    packet-encoding: xudp
-    ws-opts:
-      path: /
-      headers:
-        Host: worker3.cexop17836.workers.dev
-  - name: node-14-vless
-    type: vless
-    server: chatgpt.com
-    port: "2053"
-    uuid: 50414e45-4c5f-5a45-5553-07902cac71cb
-    network: ws
-    tls: true
-    udp: true
-    servername: drzv20e4uihs.pages.dev
-    client-fingerprint: chrome
-    ws-opts:
-      path: /stream/PANEL_ZEUS/07902cac71cb
-      headers:
-        Host: drzv20e4uihs.pages.dev
-  - name: node-15-vmess
+  - name: node-09-vmess
     type: vmess
-    server: 186.241.190.17
-    port: "1270"
+    server: 151.242.31.87
+    port: "11371"
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: "0"
     cipher: auto
     udp: true
     tls: true
-    servername: 186.241.190.17
+    servername: xmfhlpy.com
     skip-cert-verify: true
     client-fingerprint: chrome
-  - name: node-16-vless
-    type: vless
-    server: chatgpt.com
-    port: "2087"
-    uuid: 50414e45-4c5f-5a45-5553-07902cac71cb
-    network: ws
+  - name: node-10-vmess
+    type: vmess
+    server: 151.242.31.96
+    port: "11371"
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: "0"
+    cipher: auto
+    udp: true
     tls: true
-    udp: true
-    servername: drzv20e4uihs.pages.dev
-    client-fingerprint: chrome
-    ws-opts:
-      path: /stream/PANEL_ZEUS/07902cac71cb
-      headers:
-        Host: drzv20e4uihs.pages.dev
-  - name: node-17-vless
-    type: vless
-    server: 104.247.222.25
-    port: "52014"
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-    servername: cloudflare.com
-    client-fingerprint: chrome
-  - name: node-18-anytls
-    type: anytls
-    server: er8u54dh.df6h451rh.xin
-    port: "443"
-    password: 2902c46c8493
-    sni: er8u54dh.df6h451rh.xin
+    servername: 151.242.31.96
     skip-cert-verify: true
     client-fingerprint: chrome
-    udp: true
-  - name: node-19-anytls
-    type: anytls
-    server: ibsdsf.df6h451rh.xin
-    port: "443"
-    password: 2902c46c8493
-    sni: docs.microsoft.com
-    skip-cert-verify: true
-    client-fingerprint: chrome
-    udp: true
-  - name: node-20-anytls
-    type: anytls
-    server: a54ge.df6h451rh.xin
-    port: "443"
-    password: 0324fbc29561
-    sni: docs.microsoft.com
-    skip-cert-verify: true
-    client-fingerprint: chrome
-    udp: true
-  - name: " US 21 [vless]"
-    type: vless
-    server: 162.159.250.246
-    port: "443"
-    uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
-    network: ws
-    tls: true
-    udp: true
-    servername: xstack.mahanfixe.workers.dev
-    client-fingerprint: chrome
-    packet-encoding: xudp
-    ws-opts:
-      path: /xiron
-      headers:
-        Host: xstack.mahanfixe.workers.dev
-  - name: " US 22 [vless]"
+  - name: " US 11 [vless]"
     type: vless
     server: 104.247.222.16
     port: "52014"
@@ -271,7 +153,7 @@ proxies:
       short-id: d4b7e8c1a9f2b3e5
     servername: cloudflare.com
     client-fingerprint: chrome
-  - name: " US 23 [vless]"
+  - name: " US 12 [vless]"
     type: vless
     server: 34.31.250.243
     port: "49202"
@@ -285,46 +167,44 @@ proxies:
       short-id: 404101ae
     servername: apple.com
     client-fingerprint: chrome
-  - name: " US 24 [trojan]"
+  - name: " KR 13 [trojan]"
     type: trojan
     server: f01.fzvip1.com
-    port: "27260"
+    port: "27190"
     password: bd596c57-76fe-4da7-8832-4fa46c67d02d
     sni: www.biliimg.com
     skip-cert-verify: true
     udp: true
     client-fingerprint: chrome
-  - name: " SE 25 [vless]"
+  - name: " SE 14 [vless]"
     type: vless
-    server: 162.159.158.179
-    port: "443"
-    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+    server: chatgpt.com
+    port: "2053"
+    uuid: 50414e45-4c5f-5a45-5553-07902cac71cb
     network: ws
     tls: true
     udp: true
-    servername: iok990.pages.dev
+    servername: drzv20e4uihs.pages.dev
     client-fingerprint: chrome
-    packet-encoding: xudp
     ws-opts:
-      path: "/%2F"
+      path: /stream/PANEL_ZEUS/07902cac71cb
       headers:
-        Host: iok990.pages.dev
-  - name: " SE 26 [vless]"
+        Host: drzv20e4uihs.pages.dev
+  - name: " SE 15 [vless]"
     type: vless
-    server: 162.159.138.210
-    port: "8443"
-    uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+    server: chatgpt.com
+    port: "2087"
+    uuid: 50414e45-4c5f-5a45-5553-07902cac71cb
     network: ws
     tls: true
     udp: true
-    servername: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
+    servername: drzv20e4uihs.pages.dev
     client-fingerprint: chrome
-    packet-encoding: xudp
     ws-opts:
-      path: /
+      path: /stream/PANEL_ZEUS/07902cac71cb
       headers:
-        Host: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
-  - name: " SE 27 [vless]"
+        Host: drzv20e4uihs.pages.dev
+  - name: " SE 16 [vless]"
     type: vless
     server: 162.159.158.123
     port: "2053"
@@ -339,37 +219,40 @@ proxies:
       path: /
       headers:
         Host: ns4t32a2zc38o0on-ghqgwsswrh4mqda.pages.dev
-  - name: " SE 28 [vless]"
+  - name: " DE 17 [vless]"
     type: vless
-    server: openai.com
+    server: 8.6.112.0
     port: "443"
-    uuid: d985d8b3-0000-4000-8000-db8cd8b12dd8
+    uuid: e324f793-580c-43b7-9d23-58119efbcc9d
     network: ws
     tls: true
     udp: true
-    servername: turbo-sky-260.boomshakalalalallalalalalala.workers.dev
-    client-fingerprint: chrome
-    packet-encoding: xudp
-    ws-opts:
-      path: /-?proxyip=proxyip.cmliussss.net
-      headers:
-        Host: turbo-sky-260.boomshakalalalallalalalalala.workers.dev
-  - name: " SE 29 [vless]"
-    type: vless
-    server: 162.159.149.225
-    port: "2053"
-    uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-    network: ws
-    tls: true
-    udp: true
-    servername: j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev
+    servername: worker3.cexop17836.workers.dev
     client-fingerprint: chrome
     packet-encoding: xudp
     ws-opts:
       path: /
       headers:
-        Host: j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev
-  - name: " SE 30 [vless]"
+        Host: worker3.cexop17836.workers.dev
+  - name: " US 18 [trojan]"
+    type: trojan
+    server: f01.fzvip1.com
+    port: "27260"
+    password: bd596c57-76fe-4da7-8832-4fa46c67d02d
+    sni: www.biliimg.com
+    skip-cert-verify: true
+    udp: true
+    client-fingerprint: chrome
+  - name: " US 19 [trojan]"
+    type: trojan
+    server: f01.fzvip1.com
+    port: "27250"
+    password: bd596c57-76fe-4da7-8832-4fa46c67d02d
+    sni: www.biliimg.com
+    skip-cert-verify: true
+    udp: true
+    client-fingerprint: chrome
+  - name: " SE 20 [vless]"
     type: vless
     server: 162.159.138.110
     port: "2087"
@@ -384,10 +267,10 @@ proxies:
       path: "/%2F"
       headers:
         Host: iok990.pages.dev
-  - name: " SE 31 [vless]"
+  - name: " SE 21 [vless]"
     type: vless
-    server: 162.159.152.114
-    port: "8443"
+    server: 162.159.158.179
+    port: "443"
     uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
     network: ws
     tls: true
@@ -396,28 +279,84 @@ proxies:
     client-fingerprint: chrome
     packet-encoding: xudp
     ws-opts:
-      path: /fp=chrome
+      path: "/%2F"
       headers:
         Host: iok990.pages.dev
-  - name: " SG 32 [trojan]"
-    type: trojan
-    server: 34.142.148.208
+  - name: " SE 22 [vless]"
+    type: vless
+    server: 162.159.138.210
+    port: "8443"
+    uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+    network: ws
+    tls: true
+    udp: true
+    servername: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
+    client-fingerprint: chrome
+    packet-encoding: xudp
+    ws-opts:
+      path: /
+      headers:
+        Host: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
+  - name: " SE 23 [vless]"
+    type: vless
+    server: 162.159.149.225
+    port: "2053"
+    uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+    network: ws
+    tls: true
+    udp: true
+    servername: j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev
+    client-fingerprint: chrome
+    packet-encoding: xudp
+    ws-opts:
+      path: /
+      headers:
+        Host: j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev
+  - name: " US 24 [vless]"
+    type: vless
+    server: 162.159.250.246
     port: "443"
-    password: "123456"
-    sni: sg.ctt25.uk
-    skip-cert-verify: true
+    uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
+    network: ws
+    tls: true
     udp: true
+    servername: xstack.mahanfixe.workers.dev
     client-fingerprint: chrome
-  - name: " US 33 [trojan]"
-    type: trojan
-    server: f01.fzvip1.com
-    port: "27250"
-    password: bd596c57-76fe-4da7-8832-4fa46c67d02d
-    sni: www.biliimg.com
-    skip-cert-verify: true
+    packet-encoding: xudp
+    ws-opts:
+      path: /xiron
+      headers:
+        Host: xstack.mahanfixe.workers.dev
+  - name: " US 25 [vless]"
+    type: vless
+    server: 104.247.222.25
+    port: "52014"
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    network: tcp
+    tls: true
     udp: true
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    servername: cloudflare.com
     client-fingerprint: chrome
-  - name: " US 34 [vless]"
+  - name: " SE 26 [vless]"
+    type: vless
+    server: openai.com
+    port: "443"
+    uuid: d985d8b3-0000-4000-8000-db8cd8b12dd8
+    network: ws
+    tls: true
+    udp: true
+    servername: turbo-sky-260.boomshakalalalallalalalalala.workers.dev
+    client-fingerprint: chrome
+    packet-encoding: xudp
+    ws-opts:
+      path: /-?proxyip=proxyip.cmliussss.net
+      headers:
+        Host: turbo-sky-260.boomshakalalalallalalalalala.workers.dev
+  - name: " US 27 [vless]"
     type: vless
     server: 104.247.222.34
     port: "52014"
@@ -431,16 +370,106 @@ proxies:
       short-id: d4b7e8c1a9f2b3e5
     servername: cloudflare.com
     client-fingerprint: firefox
-  - name: " KR 35 [trojan]"
-    type: trojan
-    server: f01.fzvip1.com
-    port: "27190"
-    password: bd596c57-76fe-4da7-8832-4fa46c67d02d
-    sni: www.biliimg.com
+  - name: node-28-anytls
+    type: anytls
+    server: taiji.lol
+    port: "15782"
+    password: 1aec6745-e793-4326-9b0a-486175a8adb8
+    sni: taiji.lol
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    udp: true
+  - name: " TW 29 [anytls]"
+    type: anytls
+    server: rtifgjdr.df6h451rh.xin
+    port: "443"
+    password: 2902c46c8493
+    sni: docs.microsoft.com
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    udp: true
+  - name: node-30-anytls
+    type: anytls
+    server: male.windd.pics
+    port: "34027"
+    password: 501360df-b016-4a2f-afad-bfc224b19253
+    sni: male.windd.pics
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    udp: true
+  - name: node-31-anytls
+    type: anytls
+    server: dnsjp.85s.me
+    port: "14789"
+    password: bf2a2884-d60e-4b50-a45e-90120755360a
+    sni: dnsjp.85s.me
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    udp: true
+  - name: node-32-hysteria2
+    type: hysteria2
+    server: 13.143.139.126
+    port: "3053"
+    password: e186734b-fcbc-4806-9fc5-ce9450fed9e7
+    sni: adminvpn-hysteria.local
     skip-cert-verify: true
     udp: true
+    obfs: salamander
+    obfs-password: 8232da09c4f52dedea435231c297db75cc1affcb8aa53a3b7956e180ec7ad13e
+  - name: node-33-hy2
+    type: hysteria2
+    server: dehys.federal-usa.com
+    port: "8443"
+    password: 4a82826f-1721-4d9c-b654-2515983ee729
+    sni: dehys.federal-usa.com
+    skip-cert-verify: false
+    udp: true
+  - name: node-34-anytls
+    type: anytls
+    server: taiji.lol
+    port: "11987"
+    password: 1aec6745-e793-4326-9b0a-486175a8adb8
+    sni: taiji.lol
+    skip-cert-verify: true
     client-fingerprint: chrome
-  - name: node-36-hysteria2
+    udp: true
+  - name: node-35-anytls
+    type: anytls
+    server: taiji.lol
+    port: "42105"
+    password: 1aec6745-e793-4326-9b0a-486175a8adb8
+    sni: taiji.lol
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    udp: true
+  - name: node-36-anytls
+    type: anytls
+    server: er8u54dh.df6h451rh.xin
+    port: "443"
+    password: 2902c46c8493
+    sni: er8u54dh.df6h451rh.xin
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    udp: true
+  - name: node-37-anytls
+    type: anytls
+    server: ibsdsf.df6h451rh.xin
+    port: "443"
+    password: 2902c46c8493
+    sni: docs.microsoft.com
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    udp: true
+  - name: node-38-anytls
+    type: anytls
+    server: a54ge.df6h451rh.xin
+    port: "443"
+    password: 0324fbc29561
+    sni: docs.microsoft.com
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    udp: true
+  - name: node-39-hysteria2
     type: hysteria2
     server: 130.94.48.39
     port: "56001"
@@ -448,7 +477,7 @@ proxies:
     sni: ae-1-d.nebulacloud.win
     skip-cert-verify: false
     udp: true
-  - name: node-37-hysteria2
+  - name: node-40-hysteria2
     type: hysteria2
     server: 130.94.38.90
     port: "26001"
@@ -456,16 +485,30 @@ proxies:
     sni: rsa-2.nebulacloud.win
     skip-cert-verify: false
     udp: true
-  - name: node-38-anytls
+  - name: node-41-anytls
     type: anytls
-    server: taiji.lol
-    port: "27456"
-    password: 1aec6745-e793-4326-9b0a-486175a8adb8
-    sni: taiji.lol
+    server: 5641sdds.df6h451rh.xin
+    port: "443"
+    password: 0324fbc29561
+    sni: images.ctfassets.net
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: node-39-vless
+  - name: node-42-vless
+    type: vless
+    server: 170.62.194.103
+    port: "443"
+    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+      short-id: eb3f70d5c2adb308
+    servername: anytype.io
+    client-fingerprint: chrome
+  - name: node-43-vless
     type: vless
     server: toolymusic.pcsfolder.ir
     port: "54801"
@@ -478,34 +521,7 @@ proxies:
       short-id: 8dcc0808
     servername: www.telewebion.ir
     client-fingerprint: firefox
-  - name: " US 40 [anytls]"
-    type: anytls
-    server: sdf65h46wr.df6h451rh.xin
-    port: "443"
-    password: 0324fbc29561
-    sni: images.ctfassets.net
-    skip-cert-verify: true
-    client-fingerprint: chrome
-    udp: true
-  - name: node-41-anytls
-    type: anytls
-    server: 5641sdds.df6h451rh.xin
-    port: "443"
-    password: 0324fbc29561
-    sni: images.ctfassets.net
-    skip-cert-verify: true
-    client-fingerprint: chrome
-    udp: true
-  - name: node-42-anytls
-    type: anytls
-    server: 56481.df6h451rh.xin
-    port: "443"
-    password: 2902c46c8493
-    sni: images.ctfassets.net
-    skip-cert-verify: true
-    client-fingerprint: chrome
-    udp: true
-  - name: node-43-vless
+  - name: node-44-vless
     type: vless
     server: 162.159.198.1
     port: "443"
@@ -519,7 +535,7 @@ proxies:
       path: /
       headers:
         Host: v6-95o.pages.dev
-  - name: node-44-vless
+  - name: node-45-vless
     type: vless
     server: 79.182.72.97
     port: "443"
@@ -532,7 +548,21 @@ proxies:
       short-id: 9c2e0554927f104f
     servername: d3c3bdt.de38.lindqvist.icu
     client-fingerprint: firefox
-  - name: node-45-vmess
+  - name: node-46-vless
+    type: vless
+    server: dh4vwwgmsx80v.cloudfront.net
+    port: "443"
+    uuid: cf140a83-9a10-4ab8-bfd4-9742b9a449e4
+    network: ws
+    tls: true
+    udp: true
+    servername: dh4vwwgmsx80v.cloudfront.net
+    client-fingerprint: chrome
+    alpn:
+      - http/1.1
+    ws-opts:
+      path: /Cpanel/logs/api/key65456454564
+  - name: node-47-vmess
     type: vmess
     server: saas.sin.fan
     port: "80"
@@ -546,7 +576,7 @@ proxies:
       path: /08d8a02f-115b-484b-8055-14983e4add13-vm
       headers:
         Host: cf5.634193.xyz
-  - name: node-46-vmess
+  - name: node-48-vmess
     type: vmess
     server: 169.197.141.159
     port: "443"
@@ -561,40 +591,63 @@ proxies:
     network: ws
     ws-opts:
       path: /linkvws
-  - name: node-47-ss
+  - name: node-49-ss
     type: ss
     server: 13.36.170.247
     port: "443"
     cipher: 2022-blake3-chacha20-poly1305
     password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
     udp: true
-  - name: node-48-ss
+  - name: node-50-ss
     type: ss
     server: 54.195.167.96
     port: "443"
     cipher: 2022-blake3-chacha20-poly1305
     password: v97Hz5ediHp2BrJcq5Vknn10Xw6w/Lz/q7xQ3+/mCj8=
     udp: true
-  - name: node-49-ss
+  - name: node-51-ss
     type: ss
     server: 3.250.10.240
     port: "443"
     cipher: 2022-blake3-chacha20-poly1305
     password: mb6KeGSEgVq/rwEX4CtjrWELOepdsgBojZyWwQ+P+hM=
     udp: true
-  - name: node-50-ss
+  - name: " DE 52 [ss]"
     type: ss
     server: 18.203.221.205
     port: "443"
     cipher: 2022-blake3-chacha20-poly1305
     password: Z8yy3mrTNggga+EFt6YONkom0phLrgz3AO5EYBilQI8=
     udp: true
-  - name: node-51-ss
+  - name: node-53-ss
     type: ss
     server: 3.76.248.46
     port: "443"
     cipher: 2022-blake3-chacha20-poly1305
     password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    udp: true
+  - name: node-54-ss
+    type: ss
+    server: 34.243.61.14
+    port: "443"
+    cipher: 2022-blake3-chacha20-poly1305
+    password: fm8CL5jyZM9rt9PW1BLZjVQUvhtm5fZo0v9bFn4EYwg=
+    udp: true
+  - name: node-55-ss
+    type: ss
+    server: 34.247.67.35
+    port: "443"
+    cipher: 2022-blake3-chacha20-poly1305
+    password: 6YSUXkR17cOCbPeVMrgK6Pe6dC47fMdnRUyqhg4V5FM=
+    udp: true
+  - name: " US 56 [anytls]"
+    type: anytls
+    server: sdf65h46wr.df6h451rh.xin
+    port: "443"
+    password: 0324fbc29561
+    sni: images.ctfassets.net
+    skip-cert-verify: true
+    client-fingerprint: chrome
     udp: true
 
 proxy-groups:
@@ -605,114 +658,124 @@ proxy-groups:
     tolerance: 80
     lazy: false
     proxies:
-      - " US 01 [vless]"
-      - node-02-vmess
-      - node-03-vless
-      - node-04-anytls
-      - node-05-vless
-      - node-06-hysteria2
-      - node-07-hy2
-      - node-08-anytls
-      - node-09-anytls
+      - " SE 01 [vless]"
+      - " SE 02 [vless]"
+      - " SE 03 [vless]"
+      - " US 04 [vless]"
+      - " SG 05 [trojan]"
+      - " US 06 [vless]"
+      - node-07-vless
+      - node-08-vmess
+      - node-09-vmess
       - node-10-vmess
-      - node-11-vless
-      - node-12-vless
-      - " US 13 [vless]"
-      - node-14-vless
-      - node-15-vmess
-      - node-16-vless
-      - node-17-vless
-      - node-18-anytls
-      - node-19-anytls
-      - node-20-anytls
-      - " US 21 [vless]"
-      - " US 22 [vless]"
-      - " US 23 [vless]"
-      - " US 24 [trojan]"
-      - " SE 25 [vless]"
+      - " US 11 [vless]"
+      - " US 12 [vless]"
+      - " KR 13 [trojan]"
+      - " SE 14 [vless]"
+      - " SE 15 [vless]"
+      - " SE 16 [vless]"
+      - " DE 17 [vless]"
+      - " US 18 [trojan]"
+      - " US 19 [trojan]"
+      - " SE 20 [vless]"
+      - " SE 21 [vless]"
+      - " SE 22 [vless]"
+      - " SE 23 [vless]"
+      - " US 24 [vless]"
+      - " US 25 [vless]"
       - " SE 26 [vless]"
-      - " SE 27 [vless]"
-      - " SE 28 [vless]"
-      - " SE 29 [vless]"
-      - " SE 30 [vless]"
-      - " SE 31 [vless]"
-      - " SG 32 [trojan]"
-      - " US 33 [trojan]"
-      - " US 34 [vless]"
-      - " KR 35 [trojan]"
-      - node-36-hysteria2
-      - node-37-hysteria2
+      - " US 27 [vless]"
+      - node-28-anytls
+      - " TW 29 [anytls]"
+      - node-30-anytls
+      - node-31-anytls
+      - node-32-hysteria2
+      - node-33-hy2
+      - node-34-anytls
+      - node-35-anytls
+      - node-36-anytls
+      - node-37-anytls
       - node-38-anytls
-      - node-39-vless
-      - " US 40 [anytls]"
+      - node-39-hysteria2
+      - node-40-hysteria2
       - node-41-anytls
-      - node-42-anytls
+      - node-42-vless
       - node-43-vless
       - node-44-vless
-      - node-45-vmess
-      - node-46-vmess
-      - node-47-ss
-      - node-48-ss
+      - node-45-vless
+      - node-46-vless
+      - node-47-vmess
+      - node-48-vmess
       - node-49-ss
       - node-50-ss
       - node-51-ss
+      - " DE 52 [ss]"
+      - node-53-ss
+      - node-54-ss
+      - node-55-ss
+      - " US 56 [anytls]"
   - name: FALLBACK
     type: fallback
     url: 'https://www.gstatic.com/generate_204'
     interval: 120
     proxies:
       - AUTO
-      - " US 01 [vless]"
-      - node-02-vmess
-      - node-03-vless
-      - node-04-anytls
-      - node-05-vless
-      - node-06-hysteria2
-      - node-07-hy2
-      - node-08-anytls
-      - node-09-anytls
+      - " SE 01 [vless]"
+      - " SE 02 [vless]"
+      - " SE 03 [vless]"
+      - " US 04 [vless]"
+      - " SG 05 [trojan]"
+      - " US 06 [vless]"
+      - node-07-vless
+      - node-08-vmess
+      - node-09-vmess
       - node-10-vmess
-      - node-11-vless
-      - node-12-vless
-      - " US 13 [vless]"
-      - node-14-vless
-      - node-15-vmess
-      - node-16-vless
-      - node-17-vless
-      - node-18-anytls
-      - node-19-anytls
-      - node-20-anytls
-      - " US 21 [vless]"
-      - " US 22 [vless]"
-      - " US 23 [vless]"
-      - " US 24 [trojan]"
-      - " SE 25 [vless]"
+      - " US 11 [vless]"
+      - " US 12 [vless]"
+      - " KR 13 [trojan]"
+      - " SE 14 [vless]"
+      - " SE 15 [vless]"
+      - " SE 16 [vless]"
+      - " DE 17 [vless]"
+      - " US 18 [trojan]"
+      - " US 19 [trojan]"
+      - " SE 20 [vless]"
+      - " SE 21 [vless]"
+      - " SE 22 [vless]"
+      - " SE 23 [vless]"
+      - " US 24 [vless]"
+      - " US 25 [vless]"
       - " SE 26 [vless]"
-      - " SE 27 [vless]"
-      - " SE 28 [vless]"
-      - " SE 29 [vless]"
-      - " SE 30 [vless]"
-      - " SE 31 [vless]"
-      - " SG 32 [trojan]"
-      - " US 33 [trojan]"
-      - " US 34 [vless]"
-      - " KR 35 [trojan]"
-      - node-36-hysteria2
-      - node-37-hysteria2
+      - " US 27 [vless]"
+      - node-28-anytls
+      - " TW 29 [anytls]"
+      - node-30-anytls
+      - node-31-anytls
+      - node-32-hysteria2
+      - node-33-hy2
+      - node-34-anytls
+      - node-35-anytls
+      - node-36-anytls
+      - node-37-anytls
       - node-38-anytls
-      - node-39-vless
-      - " US 40 [anytls]"
+      - node-39-hysteria2
+      - node-40-hysteria2
       - node-41-anytls
-      - node-42-anytls
+      - node-42-vless
       - node-43-vless
       - node-44-vless
-      - node-45-vmess
-      - node-46-vmess
-      - node-47-ss
-      - node-48-ss
+      - node-45-vless
+      - node-46-vless
+      - node-47-vmess
+      - node-48-vmess
       - node-49-ss
       - node-50-ss
       - node-51-ss
+      - " DE 52 [ss]"
+      - node-53-ss
+      - node-54-ss
+      - node-55-ss
+      - " US 56 [anytls]"
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT
