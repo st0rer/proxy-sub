@@ -18,7 +18,7 @@ proxies:
       public-key: 2oShGm2uYyfEGfUYqWTrtH8XFVga6Q5K2COdR0GyXWI
       short-id: 404101ae
     servername: apple.com
-    client-fingerprint: firefox
+    client-fingerprint: chrome
   - name: " SG 02 [trojan]"
     type: trojan
     server: 34.142.148.208
@@ -28,188 +28,17 @@ proxies:
     skip-cert-verify: true
     udp: true
     client-fingerprint: chrome
-  - name: " MO 03 [anytls]"
-    type: anytls
-    server: dnsjp.85s.me
-    port: "14789"
-    password: bf2a2884-d60e-4b50-a45e-90120755360a
-    sni: dnsjp.85s.me
-    skip-cert-verify: true
-    client-fingerprint: chrome
+  - name: " EE 03 [hysteria2]"
+    type: hysteria2
+    server: daa92e0e9a3f276b529e6a07.excloud.fun
+    port: "25005"
+    password: 3736a333-65ab-4d59-a7c8-6f2023b4c930
+    sni: daa92e0e9a3f276b529e6a07.excloud.fun
+    skip-cert-verify: false
     udp: true
-  - name: " SE 04 [vless]"
-    type: vless
-    server: saas.sin.fan
-    port: "2096"
-    uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-    network: ws
-    tls: true
-    udp: true
-    servername: vp13.1145678.xyz
-    client-fingerprint: chrome
-    ws-opts:
-      path: /index/contentfp=chrome
-      headers:
-        Host: vp13.1145678.xyz
-  - name: " DE 05 [vless]"
-    type: vless
-    server: d2bd69g.de7.corvelin.icu
-    port: "443"
-    uuid: 9c4a26fc-cacb-4beb-a13a-9d4df0916277
-    network: grpc
-    tls: true
-    udp: true
-    reality-opts:
-      public-key: UqxMdZ05_ZNjzjI9pv2x1PChwpeYBAAU71uaOm4BZAo
-      short-id: 6e8f5bdb8a02461f
-    servername: d2bd69g.de7.corvelin.icu
-    client-fingerprint: firefox
-    grpc-opts:
-      grpc-service-name: c6169bcbcff1
-  - name: " AM 06 [trojan]"
-    type: trojan
-    server: news.zoom.us
-    port: "2053"
-    password: DshW5O0mdNDw
-    sni: raYan85-9vyq3Pln-t2.rAyan-85.wOrkErs.dEv
-    skip-cert-verify: true
-    udp: true
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: raYan85-9vyq3Pln-t2.rAyan-85.wOrkErs.dEv
-  - name: " SE 07 [vless]"
-    type: vless
-    server: saas.sin.fan
-    port: "443"
-    uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-    network: ws
-    tls: true
-    udp: true
-    servername: vp18.1145678.xyz
-    client-fingerprint: chrome
-    packet-encoding: xudp
-    ws-opts:
-      path: /
-      headers:
-        Host: vp18.1145678.xyz
-  - name: " NL 08 [vless]"
-    type: vless
-    server: saas.sin.fan
-    port: "443"
-    uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-    network: ws
-    tls: true
-    udp: true
-    servername: v1n6.11676767.xyz
-    client-fingerprint: chrome
-    packet-encoding: xudp
-    ws-opts:
-      path: /documents/document/ad
-      headers:
-        Host: v1n6.11676767.xyz
-  - name: " FR 09 [vless]"
-    type: vless
-    server: toolymusic.pcsfolder.ir
-    port: "54801"
-    uuid: 93c9d2a7-b277-15b7-f7b5-2f7bd4671fba
-    network: tcp
-    tls: true
-    udp: true
-    reality-opts:
-      public-key: _smP2DagpmFYrm52Q2YekfWUQ9yjKO6peKWCb9d1jWo
-      short-id: 8dcc0808
-    servername: www.telewebion.ir
-    client-fingerprint: firefox
-  - name: " KR 10 [vless]"
-    type: vless
-    server: saas.sin.fan
-    port: "443"
-    uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-    network: ws
-    tls: true
-    udp: true
-    servername: vp18.1145678.xyz
-    client-fingerprint: chrome
-    ws-opts:
-      path: /img/video/TkZDG0RVE1kPREsSEQ8YEEBHSEpZUwhIFF4WRBIIFUkVRQQQRhNYEFASC0FbR1ZETQ9cXUZAQ1laV0cXFBJEXFBRBl0PDF1XAUpYElFeVhQDWV0SQwEWQlpGWRoNC1wYSw==
-      headers:
-        Host: vp18.1145678.xyz
-  - name: " US 11 [trojan]"
-    type: trojan
-    server: f01.fzvip1.com
-    port: "27260"
-    password: bd596c57-76fe-4da7-8832-4fa46c67d02d
-    sni: www.biliimg.com
-    skip-cert-verify: true
-    udp: true
-    client-fingerprint: chrome
-  - name: " US 12 [trojan]"
-    type: trojan
-    server: f01.fzvip1.com
-    port: "27250"
-    password: bd596c57-76fe-4da7-8832-4fa46c67d02d
-    sni: www.biliimg.com
-    skip-cert-verify: true
-    udp: true
-    client-fingerprint: chrome
-  - name: " HK 13 [anytls]"
-    type: anytls
-    server: 5641sdds.df6h451rh.xin
-    port: "443"
-    password: 0324fbc29561
-    sni: images.ctfassets.net
-    skip-cert-verify: true
-    client-fingerprint: chrome
-    udp: true
-  - name: " KR 14 [trojan]"
-    type: trojan
-    server: f01.fzvip1.com
-    port: "27190"
-    password: bd596c57-76fe-4da7-8832-4fa46c67d02d
-    sni: www.biliimg.com
-    skip-cert-verify: true
-    udp: true
-    client-fingerprint: chrome
-  - name: " TW 15 [anytls]"
-    type: anytls
-    server: a54ge.df6h451rh.xin
-    port: "443"
-    password: 0324fbc29561
-    sni: docs.microsoft.com
-    skip-cert-verify: true
-    client-fingerprint: chrome
-    udp: true
-  - name: " US 16 [anytls]"
-    type: anytls
-    server: sdf65h46wr.df6h451rh.xin
-    port: "443"
-    password: 0324fbc29561
-    sni: images.ctfassets.net
-    skip-cert-verify: true
-    client-fingerprint: chrome
-    udp: true
-  - name: " TW 17 [anytls]"
-    type: anytls
-    server: rtifgjdr.df6h451rh.xin
-    port: "443"
-    password: 2902c46c8493
-    sni: docs.microsoft.com
-    skip-cert-verify: true
-    client-fingerprint: chrome
-    udp: true
-  - name: " TW 18 [anytls]"
-    type: anytls
-    server: er8u54dh.df6h451rh.xin
-    port: "443"
-    password: 2902c46c8493
-    sni: er8u54dh.df6h451rh.xin
-    skip-cert-verify: true
-    client-fingerprint: chrome
-    udp: true
-  - name: " DE 19 [vless]"
+    alpn:
+      - h3
+  - name: " DE 04 [vless]"
     type: vless
     server: e62810g.de38.lindqvist.icu
     port: "443"
@@ -224,7 +53,94 @@ proxies:
     client-fingerprint: firefox
     grpc-opts:
       grpc-service-name: f96e79dee0d2
-  - name: " DE 20 [anytls]"
+  - name: " DE 05 [vless]"
+    type: vless
+    server: d3c3bdt.de38.lindqvist.icu
+    port: "443"
+    uuid: 2fd63417-41cd-49a4-837f-19b897ac218f
+    network: tcp
+    tls: true
+    udp: true
+    reality-opts:
+      public-key: OtP0U-z9Pa8Df-wv-ssTr_kL3w47DZmGvxJvM3EPgkg
+      short-id: 9c2e0554927f104f
+    servername: d3c3bdt.de38.lindqvist.icu
+    client-fingerprint: firefox
+  - name: " NL 06 [vless]"
+    type: vless
+    server: saas.sin.fan
+    port: "443"
+    uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+    network: ws
+    tls: true
+    udp: true
+    servername: v1n6.11676767.xyz
+    client-fingerprint: chrome
+    packet-encoding: xudp
+    ws-opts:
+      path: /documents/document/ad
+      headers:
+        Host: v1n6.11676767.xyz
+  - name: " KR 07 [vless]"
+    type: vless
+    server: saas.sin.fan
+    port: "443"
+    uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+    network: ws
+    tls: true
+    udp: true
+    servername: vp18.1145678.xyz
+    client-fingerprint: chrome
+    ws-opts:
+      path: /img/video/TkZDG0RVE1kPREsSEQ8YEEBHSEpZUwhIFF4WRBIIFUkVRQQQRhNYEFASC0FbR1ZETQ9cXUZAQ1laV0cXFBJEXFBRBl0PDF1XAUpYElFeVhQDWV0SQwEWQlpGWRoNC1wYSw==
+      headers:
+        Host: vp18.1145678.xyz
+  - name: " US 08 [trojan]"
+    type: trojan
+    server: f01.fzvip1.com
+    port: "27260"
+    password: bd596c57-76fe-4da7-8832-4fa46c67d02d
+    sni: www.biliimg.com
+    skip-cert-verify: true
+    udp: true
+    client-fingerprint: chrome
+  - name: " US 09 [trojan]"
+    type: trojan
+    server: f01.fzvip1.com
+    port: "27250"
+    password: bd596c57-76fe-4da7-8832-4fa46c67d02d
+    sni: www.biliimg.com
+    skip-cert-verify: true
+    udp: true
+    client-fingerprint: chrome
+  - name: " TW 10 [anytls]"
+    type: anytls
+    server: rtifgjdr.df6h451rh.xin
+    port: "443"
+    password: 2902c46c8493
+    sni: docs.microsoft.com
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    udp: true
+  - name: " TW 11 [anytls]"
+    type: anytls
+    server: a54ge.df6h451rh.xin
+    port: "443"
+    password: 0324fbc29561
+    sni: docs.microsoft.com
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    udp: true
+  - name: " DE 12 [anytls]"
+    type: anytls
+    server: male.windd.pics
+    port: "34027"
+    password: 501360df-b016-4a2f-afad-bfc224b19253
+    sni: male.windd.pics
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    udp: true
+  - name: " DE 13 [anytls]"
     type: anytls
     server: see.dongliyun.click
     port: "65304"
@@ -233,20 +149,82 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " SE 21 [vless]"
-    type: vless
-    server: 162.159.130.234
+  - name: " TW 14 [anytls]"
+    type: anytls
+    server: er8u54dh.df6h451rh.xin
     port: "443"
-    uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-    network: ws
+    password: 2902c46c8493
+    sni: er8u54dh.df6h451rh.xin
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    udp: true
+  - name: " DE 15 [vless]"
+    type: vless
+    server: 79.182.72.97
+    port: "443"
+    uuid: 2fd63417-41cd-49a4-837f-19b897ac218f
+    network: tcp
     tls: true
     udp: true
-    servername: v2n1.11676767.xyz
+    reality-opts:
+      public-key: OtP0U-z9Pa8Df-wv-ssTr_kL3w47DZmGvxJvM3EPgkg
+      short-id: 9c2e0554927f104f
+    servername: d3c3bdt.de38.lindqvist.icu
+    client-fingerprint: firefox
+  - name: " US 16 [anytls]"
+    type: anytls
+    server: noded13.gykisjdcth.top
+    port: "10022"
+    password: ba8ae6ca-a28d-422d-8887-251c132f6f6d
+    sni: noded13.gykisjdcth.top
+    skip-cert-verify: true
     client-fingerprint: chrome
-    ws-opts:
-      path: /static/cart
-      headers:
-        Host: v2n1.11676767.xyz
+    udp: true
+  - name: " US 17 [anytls]"
+    type: anytls
+    server: noded14.gykisjdcth.top
+    port: "10022"
+    password: c04f2d81-255f-454f-a27e-d5e671b9a807
+    sni: noded14.gykisjdcth.top
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    udp: true
+  - name: " HK 18 [anytls]"
+    type: anytls
+    server: 56481.df6h451rh.xin
+    port: "443"
+    password: 2902c46c8493
+    sni: images.ctfassets.net
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    udp: true
+  - name: " KR 19 [trojan]"
+    type: trojan
+    server: f01.fzvip1.com
+    port: "27190"
+    password: bd596c57-76fe-4da7-8832-4fa46c67d02d
+    sni: www.biliimg.com
+    skip-cert-verify: true
+    udp: true
+    client-fingerprint: chrome
+  - name: " US 20 [anytls]"
+    type: anytls
+    server: sdf65h46wr.df6h451rh.xin
+    port: "443"
+    password: 0324fbc29561
+    sni: images.ctfassets.net
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    udp: true
+  - name: " HK 21 [anytls]"
+    type: anytls
+    server: 5641sdds.df6h451rh.xin
+    port: "443"
+    password: 0324fbc29561
+    sni: images.ctfassets.net
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    udp: true
   - name: " US 22 [vless]"
     type: vless
     server: 162.159.249.219
@@ -269,13 +247,12 @@ proxies:
     network: ws
     tls: true
     udp: true
-    servername: vp5.1145678.xyz
+    servername: v2n1.11676767.xyz
     client-fingerprint: chrome
-    packet-encoding: xudp
     ws-opts:
-      path: /servicefp
+      path: /static/cart
       headers:
-        Host: vp5.1145678.xyz
+        Host: v2n1.11676767.xyz
 
 proxy-groups:
   - name: AUTO
@@ -287,25 +264,25 @@ proxy-groups:
     proxies:
       - " US 01 [vless]"
       - " SG 02 [trojan]"
-      - " MO 03 [anytls]"
-      - " SE 04 [vless]"
+      - " EE 03 [hysteria2]"
+      - " DE 04 [vless]"
       - " DE 05 [vless]"
-      - " AM 06 [trojan]"
-      - " SE 07 [vless]"
-      - " NL 08 [vless]"
-      - " FR 09 [vless]"
-      - " KR 10 [vless]"
-      - " US 11 [trojan]"
-      - " US 12 [trojan]"
-      - " HK 13 [anytls]"
-      - " KR 14 [trojan]"
-      - " TW 15 [anytls]"
+      - " NL 06 [vless]"
+      - " KR 07 [vless]"
+      - " US 08 [trojan]"
+      - " US 09 [trojan]"
+      - " TW 10 [anytls]"
+      - " TW 11 [anytls]"
+      - " DE 12 [anytls]"
+      - " DE 13 [anytls]"
+      - " TW 14 [anytls]"
+      - " DE 15 [vless]"
       - " US 16 [anytls]"
-      - " TW 17 [anytls]"
-      - " TW 18 [anytls]"
-      - " DE 19 [vless]"
-      - " DE 20 [anytls]"
-      - " SE 21 [vless]"
+      - " US 17 [anytls]"
+      - " HK 18 [anytls]"
+      - " KR 19 [trojan]"
+      - " US 20 [anytls]"
+      - " HK 21 [anytls]"
       - " US 22 [vless]"
       - " SE 23 [vless]"
   - name: FALLBACK
@@ -316,25 +293,25 @@ proxy-groups:
       - AUTO
       - " US 01 [vless]"
       - " SG 02 [trojan]"
-      - " MO 03 [anytls]"
-      - " SE 04 [vless]"
+      - " EE 03 [hysteria2]"
+      - " DE 04 [vless]"
       - " DE 05 [vless]"
-      - " AM 06 [trojan]"
-      - " SE 07 [vless]"
-      - " NL 08 [vless]"
-      - " FR 09 [vless]"
-      - " KR 10 [vless]"
-      - " US 11 [trojan]"
-      - " US 12 [trojan]"
-      - " HK 13 [anytls]"
-      - " KR 14 [trojan]"
-      - " TW 15 [anytls]"
+      - " NL 06 [vless]"
+      - " KR 07 [vless]"
+      - " US 08 [trojan]"
+      - " US 09 [trojan]"
+      - " TW 10 [anytls]"
+      - " TW 11 [anytls]"
+      - " DE 12 [anytls]"
+      - " DE 13 [anytls]"
+      - " TW 14 [anytls]"
+      - " DE 15 [vless]"
       - " US 16 [anytls]"
-      - " TW 17 [anytls]"
-      - " TW 18 [anytls]"
-      - " DE 19 [vless]"
-      - " DE 20 [anytls]"
-      - " SE 21 [vless]"
+      - " US 17 [anytls]"
+      - " HK 18 [anytls]"
+      - " KR 19 [trojan]"
+      - " US 20 [anytls]"
+      - " HK 21 [anytls]"
       - " US 22 [vless]"
       - " SE 23 [vless]"
 
