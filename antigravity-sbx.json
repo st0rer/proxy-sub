@@ -40,10 +40,150 @@
   "outbounds": [
     {
       "type": "vless",
+      "server": "saas.sin.fan",
+      "server_port": 8443,
+      "uuid": "5d7b401c-78fa-4254-872e-6d42bf7e75ec",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "vp17.1145678.xyz",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "record_fragment": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/class/toolfp=chrome",
+        "headers": {
+          "Host": "vp17.1145678.xyz"
+        }
+      },
+      "tag": "vles-0"
+    },
+    {
+      "type": "vless",
+      "server": "cloudinary.com",
+      "server_port": 443,
+      "uuid": "e818a20d-9bcd-4744-9061-ca51b9c8aeea",
+      "tls": {
+        "enabled": true,
+        "server_name": "wallweb-4ez.pages.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "record_fragment": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "wallweb-4ez.pages.dev"
+        }
+      },
+      "tag": "vles-1"
+    },
+    {
+      "type": "vless",
+      "server": "162.159.130.234",
+      "server_port": 2087,
+      "uuid": "5d7b401c-78fa-4254-872e-6d42bf7e75ec",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "vp3.1145678.xyz",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "record_fragment": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/new/comics",
+        "headers": {
+          "Host": "vp3.1145678.xyz"
+        }
+      },
+      "tag": "vles-2"
+    },
+    {
+      "type": "vless",
+      "server": "104.18.33.45",
+      "server_port": 443,
+      "uuid": "386d67dc-bf88-49fd-a570-301cbb013a33",
+      "tls": {
+        "enabled": true,
+        "server_name": "9t94roac1ew8n93sdrq.pages.dev",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "record_fragment": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/vl/x1qQUZWxHs5IRVeRUjz7AteYS",
+        "headers": {
+          "Host": "9t94roac1ew8n93sdrq.pages.dev"
+        },
+        "max_early_data": 2560,
+        "early_data_header_name": "Sec-WebSocket-Protocol"
+      },
+      "tag": "vles-3"
+    },
+    {
+      "type": "vless",
+      "server": "square.com",
+      "server_port": 443,
+      "uuid": "e818a20d-9bcd-4744-9061-ca51b9c8aeea",
+      "tls": {
+        "enabled": true,
+        "server_name": "wallweb-4ez.pages.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "record_fragment": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "wallweb-4ez.pages.dev"
+        }
+      },
+      "tag": "vles-4"
+    },
+    {
+      "type": "vless",
+      "server": "columbia.edu",
+      "server_port": 443,
+      "uuid": "e818a20d-9bcd-4744-9061-ca51b9c8aeea",
+      "tls": {
+        "enabled": true,
+        "server_name": "wallweb-4ez.pages.dev",
+        "record_fragment": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "wallweb-4ez.pages.dev"
+        }
+      },
+      "tag": "vles-5"
+    },
+    {
+      "type": "vless",
       "server": "162.159.249.219",
       "server_port": 443,
       "uuid": "b538377e-c372-414d-bd02-becfed21852f",
-      "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
         "server_name": "shazam.wbciran.com",
@@ -60,7 +200,7 @@
           "Host": "shazam.wbciran.com"
         }
       },
-      "tag": "vles-0"
+      "tag": "vles-6"
     },
     {
       "type": "vless",
@@ -82,29 +222,7 @@
         },
         "record_fragment": true
       },
-      "tag": "vles-1"
-    },
-    {
-      "type": "vless",
-      "server": "104.247.222.16",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        },
-        "record_fragment": true
-      },
-      "tag": "vles-2"
+      "tag": "vles-7"
     },
     {
       "type": "trojan",
@@ -121,7 +239,24 @@
         "insecure": true,
         "record_fragment": true
       },
-      "tag": "troj-3"
+      "tag": "troj-8"
+    },
+    {
+      "type": "trojan",
+      "server": "f01.fzvip1.com",
+      "server_port": 27250,
+      "password": "bd596c57-76fe-4da7-8832-4fa46c67d02d",
+      "tls": {
+        "enabled": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "server_name": "www.biliimg.com",
+        "insecure": true,
+        "record_fragment": true
+      },
+      "tag": "troj-9"
     },
     {
       "type": "anytls",
@@ -140,66 +275,7 @@
         "insecure": true,
         "record_fragment": true
       },
-      "tag": "anyt-4"
-    },
-    {
-      "type": "trojan",
-      "server": "f01.fzvip1.com",
-      "server_port": 27250,
-      "password": "bd596c57-76fe-4da7-8832-4fa46c67d02d",
-      "tls": {
-        "enabled": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "server_name": "www.biliimg.com",
-        "insecure": true,
-        "record_fragment": true
-      },
-      "tag": "troj-5"
-    },
-    {
-      "type": "vless",
-      "server": "47.80.19.173",
-      "server_port": 2053,
-      "uuid": "319d5ffb-57e8-4bbd-ac0c-5d55d0c253de",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "gateway.icloud.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "DfFU5OG93GxB1x25Dl2BTkxKsBTFF4Su4PXYPbYvmms",
-          "short_id": "3c4041d3"
-        },
-        "record_fragment": true
-      },
-      "tag": "vles-6"
-    },
-    {
-      "type": "anytls",
-      "server": "a54ge.df6h451rh.xin",
-      "server_port": 443,
-      "password": "0324fbc29561",
-      "idle_session_check_interval": "30s",
-      "idle_session_timeout": "30s",
-      "min_idle_session": 1,
-      "tls": {
-        "enabled": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "server_name": "docs.microsoft.com",
-        "insecure": true,
-        "record_fragment": true
-      },
-      "tag": "anyt-7"
+      "tag": "anyt-10"
     },
     {
       "type": "trojan",
@@ -215,15 +291,22 @@
         "server_name": "sg.ctt25.uk",
         "record_fragment": true
       },
-      "tag": "troj-8"
+      "tag": "troj-11"
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
+        "vles-0",
         "vles-1",
+        "vles-3",
         "vles-2",
-        "troj-3"
+        "vles-4",
+        "vles-5",
+        "vles-6",
+        "vles-7",
+        "troj-8",
+        "troj-9"
       ],
       "url": "https://api.telegram.org/",
       "interval": "3m",
@@ -235,14 +318,11 @@
       "type": "urltest",
       "tag": "gcp-auto",
       "outbounds": [
-        "anyt-4",
-        "vles-1",
-        "vles-2",
-        "troj-3",
-        "troj-5",
-        "vles-6",
-        "anyt-7",
-        "troj-8"
+        "anyt-10",
+        "vles-7",
+        "troj-8",
+        "troj-9",
+        "troj-11"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -254,9 +334,16 @@
       "type": "urltest",
       "tag": "video-auto",
       "outbounds": [
+        "vles-0",
         "vles-1",
+        "vles-3",
         "vles-2",
-        "troj-3"
+        "vles-4",
+        "vles-5",
+        "vles-6",
+        "vles-7",
+        "troj-8",
+        "troj-9"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -270,9 +357,16 @@
       "outbounds": [
         "video-auto",
         "auto",
+        "vles-0",
         "vles-1",
+        "vles-3",
         "vles-2",
-        "troj-3"
+        "vles-4",
+        "vles-5",
+        "vles-6",
+        "vles-7",
+        "troj-8",
+        "troj-9"
       ],
       "default": "video-auto"
     },
@@ -282,9 +376,16 @@
       "outbounds": [
         "video-auto",
         "auto",
+        "vles-0",
         "vles-1",
+        "vles-3",
         "vles-2",
-        "troj-3"
+        "vles-4",
+        "vles-5",
+        "vles-6",
+        "vles-7",
+        "troj-8",
+        "troj-9"
       ],
       "default": "video-auto"
     },
@@ -292,14 +393,11 @@
       "type": "selector",
       "tag": "gcp",
       "outbounds": [
-        "anyt-4",
-        "vles-1",
-        "vles-2",
-        "troj-3",
-        "troj-5",
-        "vles-6",
-        "anyt-7",
+        "anyt-10",
+        "vles-7",
         "troj-8",
+        "troj-9",
+        "troj-11",
         "gcp-auto",
         "auto"
       ],
@@ -313,12 +411,15 @@
         "vles-0",
         "vles-1",
         "vles-2",
-        "troj-3",
-        "anyt-4",
-        "troj-5",
+        "vles-3",
+        "vles-4",
+        "vles-5",
         "vles-6",
-        "anyt-7",
-        "troj-8"
+        "vles-7",
+        "troj-8",
+        "troj-9",
+        "anyt-10",
+        "troj-11"
       ],
       "default": "auto"
     },
