@@ -39,26 +39,20 @@
   "endpoints": [],
   "outbounds": [
     {
-      "type": "vless",
-      "server": "34.31.250.243",
-      "server_port": 49202,
-      "uuid": "65cce62b-c419-4c6b-9471-7f909217ac49",
-      "flow": "xtls-rprx-vision",
+      "type": "trojan",
+      "server": "34.142.148.208",
+      "server_port": 443,
+      "password": "123456",
       "tls": {
         "enabled": true,
-        "server_name": "apple.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
-        "reality": {
-          "enabled": true,
-          "public_key": "2oShGm2uYyfEGfUYqWTrtH8XFVga6Q5K2COdR0GyXWI",
-          "short_id": "404101ae"
-        },
+        "server_name": "sg.ctt25.uk",
         "record_fragment": true
       },
-      "tag": "vles-0"
+      "tag": "troj-0"
     },
     {
       "type": "anytls",
@@ -80,11 +74,34 @@
       "tag": "anyt-1"
     },
     {
+      "type": "vless",
+      "server": "104.247.222.16",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "record_fragment": true
+      },
+      "tag": "vles-2"
+    },
+    {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "vles-0",
-        "anyt-1"
+        "troj-0",
+        "anyt-1",
+        "vles-2"
       ],
       "url": "https://api.telegram.org/",
       "interval": "3m",
@@ -97,7 +114,8 @@
       "tag": "gcp-auto",
       "outbounds": [
         "anyt-1",
-        "vles-0"
+        "troj-0",
+        "vles-2"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -109,8 +127,9 @@
       "type": "urltest",
       "tag": "video-auto",
       "outbounds": [
-        "vles-0",
-        "anyt-1"
+        "troj-0",
+        "anyt-1",
+        "vles-2"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -124,8 +143,9 @@
       "outbounds": [
         "video-auto",
         "auto",
-        "vles-0",
-        "anyt-1"
+        "troj-0",
+        "anyt-1",
+        "vles-2"
       ],
       "default": "video-auto"
     },
@@ -135,8 +155,9 @@
       "outbounds": [
         "video-auto",
         "auto",
-        "vles-0",
-        "anyt-1"
+        "troj-0",
+        "anyt-1",
+        "vles-2"
       ],
       "default": "video-auto"
     },
@@ -145,7 +166,8 @@
       "tag": "gcp",
       "outbounds": [
         "anyt-1",
-        "vles-0",
+        "troj-0",
+        "vles-2",
         "gcp-auto",
         "auto"
       ],
@@ -156,8 +178,9 @@
       "tag": "proxy",
       "outbounds": [
         "auto",
-        "vles-0",
-        "anyt-1"
+        "troj-0",
+        "anyt-1",
+        "vles-2"
       ],
       "default": "auto"
     },
