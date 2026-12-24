@@ -88,6 +88,48 @@
     },
     {
       "type": "vless",
+      "server": "34.31.250.243",
+      "server_port": 49202,
+      "uuid": "65cce62b-c419-4c6b-9471-7f909217ac49",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "2oShGm2uYyfEGfUYqWTrtH8XFVga6Q5K2COdR0GyXWI",
+          "short_id": "404101ae"
+        },
+        "record_fragment": true
+      },
+      "tag": "vles-2"
+    },
+    {
+      "type": "vmess",
+      "server": "172.64.154.211",
+      "server_port": 443,
+      "uuid": "e6b39bae-ee37-4565-b8af-8bb35189013b",
+      "security": "aes-128-gcm",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "raising-brunette-pointing-orbit.trycloudflare.com"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/e6b39bae-ee37-4565-b8af-8bb35189013b-vmess",
+        "headers": {
+          "Host": "raising-brunette-pointing-orbit.trycloudflare.com"
+        }
+      },
+      "tag": "vmes-3"
+    },
+    {
+      "type": "vless",
       "server": "104.247.222.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -106,7 +148,33 @@
         },
         "record_fragment": true
       },
-      "tag": "vles-2"
+      "tag": "vles-4"
+    },
+    {
+      "type": "vless",
+      "server": "138.124.36.151",
+      "server_port": 443,
+      "uuid": "4cd1939b-fe50-441a-91de-b4b1d500e3a8",
+      "tls": {
+        "enabled": true,
+        "server_name": "otium-api-7.vpnto.cc",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "record_fragment": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/upload",
+        "headers": {
+          "Host": "otium-api-7.vpnto.cc"
+        }
+      },
+      "tag": "vles-5"
     },
     {
       "type": "vless",
@@ -129,7 +197,7 @@
           "Host": "shazam.wbciran.com"
         }
       },
-      "tag": "vles-3"
+      "tag": "vles-6"
     },
     {
       "type": "anytls",
@@ -148,7 +216,7 @@
         "insecure": true,
         "record_fragment": true
       },
-      "tag": "anyt-4"
+      "tag": "anyt-7"
     },
     {
       "type": "urltest",
@@ -157,7 +225,10 @@
         "vles-0",
         "vles-1",
         "vles-2",
-        "vles-3"
+        "vmes-3",
+        "vles-4",
+        "vles-5",
+        "vles-6"
       ],
       "url": "https://api.telegram.org/",
       "interval": "3m",
@@ -169,8 +240,9 @@
       "type": "urltest",
       "tag": "gcp-auto",
       "outbounds": [
-        "anyt-4",
-        "vles-2"
+        "anyt-7",
+        "vles-2",
+        "vles-4"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -185,7 +257,10 @@
         "vles-0",
         "vles-1",
         "vles-2",
-        "vles-3"
+        "vmes-3",
+        "vles-4",
+        "vles-5",
+        "vles-6"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -202,7 +277,10 @@
         "vles-0",
         "vles-1",
         "vles-2",
-        "vles-3"
+        "vmes-3",
+        "vles-4",
+        "vles-5",
+        "vles-6"
       ],
       "default": "video-auto"
     },
@@ -215,7 +293,10 @@
         "vles-0",
         "vles-1",
         "vles-2",
-        "vles-3"
+        "vmes-3",
+        "vles-4",
+        "vles-5",
+        "vles-6"
       ],
       "default": "video-auto"
     },
@@ -223,8 +304,9 @@
       "type": "selector",
       "tag": "gcp",
       "outbounds": [
-        "anyt-4",
+        "anyt-7",
         "vles-2",
+        "vles-4",
         "gcp-auto",
         "auto"
       ],
@@ -238,8 +320,11 @@
         "vles-0",
         "vles-1",
         "vles-2",
-        "vles-3",
-        "anyt-4"
+        "vmes-3",
+        "vles-4",
+        "vles-5",
+        "vles-6",
+        "anyt-7"
       ],
       "default": "auto"
     },
