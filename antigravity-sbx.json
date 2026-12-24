@@ -40,58 +40,12 @@
   "outbounds": [
     {
       "type": "vless",
-      "server": "34.31.250.243",
-      "server_port": 49202,
-      "uuid": "65cce62b-c419-4c6b-9471-7f909217ac49",
-      "flow": "xtls-rprx-vision",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "2oShGm2uYyfEGfUYqWTrtH8XFVga6Q5K2COdR0GyXWI",
-          "short_id": "404101ae"
-        },
-        "record_fragment": true
-      },
-      "tag": "vles-0"
-    },
-    {
-      "type": "vless",
-      "server": "104.247.222.16",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        },
-        "record_fragment": true
-      },
-      "tag": "vles-1"
-    },
-    {
-      "type": "vless",
-      "server": "162.159.249.219",
+      "server": "162.159.237.72",
       "server_port": 443,
-      "uuid": "b538377e-c372-414d-bd02-becfed21852f",
-      "packet_encoding": "xudp",
+      "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
       "tls": {
         "enabled": true,
-        "server_name": "shazam.wbciran.com",
+        "server_name": "xx.jimobenpao.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -100,12 +54,38 @@
       },
       "transport": {
         "type": "ws",
-        "path": "/usJ7vui",
+        "path": "/",
         "headers": {
-          "Host": "shazam.wbciran.com"
+          "Host": "xx.jimobenpao.com"
         }
       },
-      "tag": "vles-2"
+      "tag": "vles-0"
+    },
+    {
+      "type": "vless",
+      "server": "162.159.153.209",
+      "server_port": 443,
+      "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
+      "tls": {
+        "enabled": true,
+        "server_name": "xx.jimobenpao.com",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "record_fragment": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "xx.jimobenpao.com"
+        }
+      },
+      "tag": "vles-1"
     },
     {
       "type": "anytls",
@@ -125,11 +105,59 @@
         "insecure": true,
         "record_fragment": true
       },
-      "tag": "anyt-3"
+      "tag": "anyt-2"
+    },
+    {
+      "type": "vless",
+      "server": "162.159.249.219",
+      "server_port": 443,
+      "uuid": "b538377e-c372-414d-bd02-becfed21852f",
+      "tls": {
+        "enabled": true,
+        "server_name": "shazam.wbciran.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "record_fragment": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/usJ7vui",
+        "headers": {
+          "Host": "shazam.wbciran.com"
+        }
+      },
+      "tag": "vles-3"
+    },
+    {
+      "type": "vless",
+      "server": "cu.090227.xyz",
+      "server_port": 443,
+      "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
+      "tls": {
+        "enabled": true,
+        "server_name": "xx.jimobenpao.com",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "record_fragment": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "xx.jimobenpao.com"
+        }
+      },
+      "tag": "vles-4"
     },
     {
       "type": "anytls",
-      "tag": "anyt-8",
       "server": "er8u54dh.df6h451rh.xin",
       "server_port": 443,
       "password": "2902c46c8493",
@@ -138,21 +166,92 @@
       "min_idle_session": 1,
       "tls": {
         "enabled": true,
-        "server_name": "er8u54dh.df6h451rh.xin",
-        "insecure": true,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
+        "insecure": true,
         "record_fragment": true
-      }
+      },
+      "tag": "anyt-5"
+    },
+    {
+      "type": "vless",
+      "server": "34.3.99.122",
+      "server_port": 40715,
+      "uuid": "713fa0ab-72af-4e50-b42e-474125c56795",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "amazon.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "yOR7lE6IaVPBWISiIYvTQf5wUx6HaQBb-KfgPTMaCVE",
+          "short_id": "cf"
+        },
+        "record_fragment": true
+      },
+      "tag": "vles-6"
+    },
+    {
+      "type": "anytls",
+      "server": "a54ge.df6h451rh.xin",
+      "server_port": 443,
+      "password": "0324fbc29561",
+      "idle_session_check_interval": "30s",
+      "idle_session_timeout": "30s",
+      "min_idle_session": 1,
+      "tls": {
+        "enabled": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "server_name": "docs.microsoft.com",
+        "insecure": true,
+        "record_fragment": true
+      },
+      "tag": "anyt-7"
+    },
+    {
+      "type": "vless",
+      "server": "34.31.250.243",
+      "server_port": 49202,
+      "uuid": "65cce62b-c419-4c6b-9471-7f909217ac49",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "2oShGm2uYyfEGfUYqWTrtH8XFVga6Q5K2COdR0GyXWI",
+          "short_id": "404101ae"
+        },
+        "record_fragment": true
+      },
+      "tag": "vles-8"
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
         "vles-0",
-        "vles-2"
+        "vles-1",
+        "anyt-2",
+        "vles-3",
+        "vles-4",
+        "anyt-5",
+        "vles-6",
+        "anyt-7",
+        "vles-8"
       ],
       "url": "https://api.telegram.org/",
       "interval": "3m",
@@ -164,10 +263,11 @@
       "type": "urltest",
       "tag": "gcp-auto",
       "outbounds": [
-        "anyt-8",
-        "vles-0",
-        "vles-1",
-        "anyt-3"
+        "anyt-5",
+        "anyt-2",
+        "vles-6",
+        "anyt-7",
+        "vles-8"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -180,7 +280,14 @@
       "tag": "video-auto",
       "outbounds": [
         "vles-0",
-        "vles-2"
+        "vles-1",
+        "anyt-2",
+        "vles-3",
+        "vles-4",
+        "anyt-5",
+        "vles-6",
+        "anyt-7",
+        "vles-8"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -195,7 +302,14 @@
         "video-auto",
         "auto",
         "vles-0",
-        "vles-2"
+        "vles-1",
+        "anyt-2",
+        "vles-3",
+        "vles-4",
+        "anyt-5",
+        "vles-6",
+        "anyt-7",
+        "vles-8"
       ],
       "default": "video-auto"
     },
@@ -206,7 +320,14 @@
         "video-auto",
         "auto",
         "vles-0",
-        "vles-2"
+        "vles-1",
+        "anyt-2",
+        "vles-3",
+        "vles-4",
+        "anyt-5",
+        "vles-6",
+        "anyt-7",
+        "vles-8"
       ],
       "default": "video-auto"
     },
@@ -214,10 +335,11 @@
       "type": "selector",
       "tag": "gcp",
       "outbounds": [
-        "anyt-8",
-        "vles-0",
-        "vles-1",
-        "anyt-3",
+        "anyt-5",
+        "anyt-2",
+        "vles-6",
+        "anyt-7",
+        "vles-8",
         "gcp-auto",
         "auto"
       ],
@@ -230,9 +352,13 @@
         "auto",
         "vles-0",
         "vles-1",
-        "vles-2",
-        "anyt-3",
-        "anyt-8"
+        "anyt-2",
+        "vles-3",
+        "vles-4",
+        "anyt-5",
+        "vles-6",
+        "anyt-7",
+        "vles-8"
       ],
       "default": "auto"
     },
