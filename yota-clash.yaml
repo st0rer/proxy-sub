@@ -5,29 +5,29 @@ log-level: info
 ipv6: false
 
 proxies:
-  - name: " US 01 [vless]"
+  - name: " PL 01 [vless]"
     type: vless
-    server: 34.31.250.243
-    port: "49202"
-    uuid: 65cce62b-c419-4c6b-9471-7f909217ac49
-    network: raw
+    server: 109.66.98.170
+    port: "443"
+    uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+    network: tcp
     tls: true
     udp: true
-    flow: xtls-rprx-vision
     reality-opts:
-      public-key: 2oShGm2uYyfEGfUYqWTrtH8XFVga6Q5K2COdR0GyXWI
-      short-id: 404101ae
-    servername: apple.com
-    client-fingerprint: chrome
-  - name: " SG 02 [trojan]"
-    type: trojan
-    server: 34.142.148.208
-    port: "443"
-    password: "123456"
-    sni: sg.ctt25.uk
-    skip-cert-verify: true
+      public-key: pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8
+      short-id: 3fa7061ba75a8305
+    servername: 6bab49t.pl4.fernpath.top
+    client-fingerprint: firefox
+  - name: " US 02 [hysteria2]"
+    type: hysteria2
+    server: 84.38.185.57
+    port: "36117"
+    password: "1798449136:4d35323b-a292-4fc3-b61d-2d9dc5b51cfe:eegxCTkvj8Go8eBjADsyWdKtLR37V7rjCujzjESokc0"
+    sni: us3.lumacache.com
+    skip-cert-verify: false
     udp: true
-    client-fingerprint: chrome
+    obfs: salamander
+    obfs-password: fbc3a41c559ee748addc954c9528734684c2235f486fed5d
   - name: " NL 03 [hysteria2]"
     type: hysteria2
     server: 84.38.185.57
@@ -50,20 +50,7 @@ proxies:
     udp: true
     obfs: salamander
     obfs-password: aef2161e904b6499eb1f8dbe880f344f293f59dcb8ca667b
-  - name: " PL 05 [vless]"
-    type: vless
-    server: 109.66.98.170
-    port: "443"
-    uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
-    network: tcp
-    tls: true
-    udp: true
-    reality-opts:
-      public-key: pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8
-      short-id: 3fa7061ba75a8305
-    servername: 6bab49t.pl4.fernpath.top
-    client-fingerprint: firefox
-  - name: " HK 06 [anytls]"
+  - name: " HK 05 [anytls]"
     type: anytls
     server: ibsdsf.df6h451rh.xin
     port: "443"
@@ -72,7 +59,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " HK 07 [anytls]"
+  - name: " HK 06 [anytls]"
     type: anytls
     server: 5641sdds.df6h451rh.xin
     port: "443"
@@ -81,7 +68,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " HK 08 [anytls]"
+  - name: " HK 07 [anytls]"
     type: anytls
     server: 56481.df6h451rh.xin
     port: "443"
@@ -90,7 +77,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " US 09 [anytls]"
+  - name: " US 08 [anytls]"
     type: anytls
     server: sdf65h46wr.df6h451rh.xin
     port: "443"
@@ -99,7 +86,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " TW 10 [anytls]"
+  - name: " TW 09 [anytls]"
     type: anytls
     server: a54ge.df6h451rh.xin
     port: "443"
@@ -108,7 +95,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " TW 11 [anytls]"
+  - name: " TW 10 [anytls]"
     type: anytls
     server: mfjh645drfj1dr6j5.df6h451rh.xin
     port: "443"
@@ -117,7 +104,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " TW 12 [anytls]"
+  - name: " TW 11 [anytls]"
     type: anytls
     server: er8u54dh.df6h451rh.xin
     port: "443"
@@ -126,7 +113,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " DE 13 [hysteria2]"
+  - name: " DE 12 [hysteria2]"
     type: hysteria2
     server: althys2.superbuba.top
     port: "44445"
@@ -136,112 +123,7 @@ proxies:
     udp: true
     alpn:
       - h3
-  - name: " SG 14 [vless]"
-    type: vless
-    server: 162.159.152.81
-    port: "443"
-    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-    network: ws
-    tls: true
-    udp: true
-    servername: xx.jimobenpao.com
-    client-fingerprint: chrome
-    alpn:
-      - http/1.1
-    ws-opts:
-      path: /
-      headers:
-        Host: xx.jimobenpao.com
-  - name: " DE 15 [vless]"
-    type: vless
-    server: 162.159.153.144
-    port: "443"
-    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-    network: ws
-    tls: true
-    udp: true
-    servername: xx.jimobenpao.com
-    client-fingerprint: chrome
-    alpn:
-      - http/1.1
-    ws-opts:
-      path: /
-      headers:
-        Host: xx.jimobenpao.com
-  - name: " TR 16 [vless]"
-    type: vless
-    server: 162.159.249.219
-    port: "443"
-    uuid: b538377e-c372-414d-bd02-becfed21852f
-    network: ws
-    tls: true
-    udp: true
-    servername: shazam.wbciran.com
-    client-fingerprint: chrome
-    ws-opts:
-      path: /trn7TJz
-      headers:
-        Host: shazam.wbciran.com
-  - name: " US 17 [vless]"
-    type: vless
-    server: 162.159.152.69
-    port: "443"
-    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-    network: ws
-    tls: true
-    udp: true
-    servername: xx.jimobenpao.com
-    client-fingerprint: chrome
-    alpn:
-      - http/1.1
-    ws-opts:
-      path: /
-      headers:
-        Host: xx.jimobenpao.com
-  - name: " US 18 [vless]"
-    type: vless
-    server: 162.159.153.209
-    port: "443"
-    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-    network: ws
-    tls: true
-    udp: true
-    servername: xx.jimobenpao.com
-    skip-cert-verify: true
-    client-fingerprint: chrome
-    ws-opts:
-      path: /
-      headers:
-        Host: xx.jimobenpao.com
-  - name: " DE 19 [vless]"
-    type: vless
-    server: 162.159.128.248
-    port: "8443"
-    uuid: 9955847f-fa71-4179-8123-1a30c275f51a
-    network: ws
-    tls: true
-    udp: true
-    servername: uk.safebridge.ir
-    client-fingerprint: chrome
-    ws-opts:
-      path: /
-      headers:
-        Host: uk.safebridge.ir
-  - name: " US 20 [vless]"
-    type: vless
-    server: 162.159.249.219
-    port: "443"
-    uuid: b538377e-c372-414d-bd02-becfed21852f
-    network: ws
-    tls: true
-    udp: true
-    servername: shazam.wbciran.com
-    client-fingerprint: chrome
-    ws-opts:
-      path: /usJ7vui
-      headers:
-        Host: shazam.wbciran.com
-  - name: " US 21 [vless]"
+  - name: " SG 13 [vless]"
     type: vless
     server: 104.17.134.117
     port: "443"
@@ -257,7 +139,54 @@ proxies:
       path: /
       headers:
         Host: xx.jimobenpao.com
-  - name: " AU 22 [vless]"
+  - name: " AU 14 [vless]"
+    type: vless
+    server: 162.159.152.69
+    port: "443"
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    network: ws
+    tls: true
+    udp: true
+    servername: xx.jimobenpao.com
+    client-fingerprint: chrome
+    alpn:
+      - http/1.1
+    ws-opts:
+      path: /
+      headers:
+        Host: xx.jimobenpao.com
+  - name: " US 15 [vless]"
+    type: vless
+    server: 162.159.153.209
+    port: "443"
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    network: ws
+    tls: true
+    udp: true
+    servername: xx.jimobenpao.com
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    ws-opts:
+      path: /
+      headers:
+        Host: xx.jimobenpao.com
+  - name: " SG 16 [vless]"
+    type: vless
+    server: 162.159.152.81
+    port: "443"
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    network: ws
+    tls: true
+    udp: true
+    servername: xx.jimobenpao.com
+    client-fingerprint: chrome
+    alpn:
+      - http/1.1
+    ws-opts:
+      path: /
+      headers:
+        Host: xx.jimobenpao.com
+  - name: " US 17 [vless]"
     type: vless
     server: 162.159.237.72
     port: "443"
@@ -271,7 +200,7 @@ proxies:
       path: /
       headers:
         Host: xx.jimobenpao.com
-  - name: " SE 23 [vless]"
+  - name: " SE 18 [vless]"
     type: vless
     server: 162.159.135.234
     port: "2053"
@@ -286,7 +215,7 @@ proxies:
       path: /items/downloads
       headers:
         Host: vp21.1145678.xyz
-  - name: " JP 24 [vless]"
+  - name: " CA 19 [vless]"
     type: vless
     server: 162.159.152.53
     port: "443"
@@ -312,60 +241,50 @@ proxy-groups:
     tolerance: 80
     lazy: false
     proxies:
-      - " US 01 [vless]"
-      - " SG 02 [trojan]"
+      - " PL 01 [vless]"
+      - " US 02 [hysteria2]"
       - " NL 03 [hysteria2]"
       - " KZ 04 [hy2]"
-      - " PL 05 [vless]"
+      - " HK 05 [anytls]"
       - " HK 06 [anytls]"
       - " HK 07 [anytls]"
-      - " HK 08 [anytls]"
-      - " US 09 [anytls]"
+      - " US 08 [anytls]"
+      - " TW 09 [anytls]"
       - " TW 10 [anytls]"
       - " TW 11 [anytls]"
-      - " TW 12 [anytls]"
-      - " DE 13 [hysteria2]"
-      - " SG 14 [vless]"
-      - " DE 15 [vless]"
-      - " TR 16 [vless]"
+      - " DE 12 [hysteria2]"
+      - " SG 13 [vless]"
+      - " AU 14 [vless]"
+      - " US 15 [vless]"
+      - " SG 16 [vless]"
       - " US 17 [vless]"
-      - " US 18 [vless]"
-      - " DE 19 [vless]"
-      - " US 20 [vless]"
-      - " US 21 [vless]"
-      - " AU 22 [vless]"
-      - " SE 23 [vless]"
-      - " JP 24 [vless]"
+      - " SE 18 [vless]"
+      - " CA 19 [vless]"
   - name: FALLBACK
     type: fallback
     url: 'https://www.gstatic.com/generate_204'
     interval: 120
     proxies:
       - AUTO
-      - " US 01 [vless]"
-      - " SG 02 [trojan]"
+      - " PL 01 [vless]"
+      - " US 02 [hysteria2]"
       - " NL 03 [hysteria2]"
       - " KZ 04 [hy2]"
-      - " PL 05 [vless]"
+      - " HK 05 [anytls]"
       - " HK 06 [anytls]"
       - " HK 07 [anytls]"
-      - " HK 08 [anytls]"
-      - " US 09 [anytls]"
+      - " US 08 [anytls]"
+      - " TW 09 [anytls]"
       - " TW 10 [anytls]"
       - " TW 11 [anytls]"
-      - " TW 12 [anytls]"
-      - " DE 13 [hysteria2]"
-      - " SG 14 [vless]"
-      - " DE 15 [vless]"
-      - " TR 16 [vless]"
+      - " DE 12 [hysteria2]"
+      - " SG 13 [vless]"
+      - " AU 14 [vless]"
+      - " US 15 [vless]"
+      - " SG 16 [vless]"
       - " US 17 [vless]"
-      - " US 18 [vless]"
-      - " DE 19 [vless]"
-      - " US 20 [vless]"
-      - " US 21 [vless]"
-      - " AU 22 [vless]"
-      - " SE 23 [vless]"
-      - " JP 24 [vless]"
+      - " SE 18 [vless]"
+      - " CA 19 [vless]"
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT
