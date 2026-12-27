@@ -40,7 +40,7 @@
   "outbounds": [
     {
       "type": "vless",
-      "server": "cu.090227.xyz",
+      "server": "162.159.141.215",
       "server_port": 443,
       "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
       "tls": {
@@ -65,29 +65,17 @@
       "tag": "vles-0"
     },
     {
-      "type": "vmess",
-      "server": "104.247.222.26",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com"
-      },
-      "tag": "vmes-1"
-    },
-    {
       "type": "vless",
-      "server": "162.159.153.144",
+      "server": "162.159.237.72",
       "server_port": 443,
       "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
       "tls": {
         "enabled": true,
         "server_name": "xx.jimobenpao.com",
-        "alpn": [
-          "http/1.1"
-        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
         "record_fragment": true
       },
       "transport": {
@@ -97,7 +85,7 @@
           "Host": "xx.jimobenpao.com"
         }
       },
-      "tag": "vles-2"
+      "tag": "vles-1"
     },
     {
       "type": "vless",
@@ -118,6 +106,29 @@
           "short_id": "404101ae"
         },
         "record_fragment": true
+      },
+      "tag": "vles-2"
+    },
+    {
+      "type": "vless",
+      "server": "162.159.249.219",
+      "server_port": 443,
+      "uuid": "b538377e-c372-414d-bd02-becfed21852f",
+      "tls": {
+        "enabled": true,
+        "server_name": "shazam.wbciran.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "record_fragment": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/usJ7vui",
+        "headers": {
+          "Host": "shazam.wbciran.com"
+        }
       },
       "tag": "vles-3"
     },
@@ -145,73 +156,25 @@
     },
     {
       "type": "vless",
-      "server": "104.247.222.25",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "server": "irkutsk.forno-pizza.online",
+      "server_port": 443,
+      "uuid": "073ae8ca-120b-47d1-b3e7-711f262511d0",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare.com",
+        "server_name": "irkutsk.forno-pizza.online",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
+          "public_key": "H4efe61sv44dG-bvdEC0pPxFoV3Y3R90dYKNpHllrE0",
+          "short_id": "9c989c8cbb588401"
         },
         "record_fragment": true
       },
       "tag": "vles-5"
-    },
-    {
-      "type": "vless",
-      "server": "104.247.222.7",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        },
-        "record_fragment": true
-      },
-      "tag": "vles-6"
-    },
-    {
-      "type": "vless",
-      "server": "162.159.152.69",
-      "server_port": 443,
-      "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
-      "tls": {
-        "enabled": true,
-        "server_name": "xx.jimobenpao.com",
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "record_fragment": true
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "xx.jimobenpao.com"
-        }
-      },
-      "tag": "vles-7"
     },
     {
       "type": "anytls",
@@ -238,12 +201,10 @@
       "tag": "auto",
       "outbounds": [
         "vles-0",
+        "vles-1",
         "vles-2",
-        "vmes-1",
         "vles-3",
-        "vles-4",
-        "vles-5",
-        "vles-6"
+        "vles-4"
       ],
       "url": "https://api.telegram.org/",
       "interval": "3m",
@@ -256,11 +217,9 @@
       "tag": "gcp-auto",
       "outbounds": [
         "anyt-8",
-        "vmes-1",
-        "vles-3",
+        "vles-2",
         "vles-4",
-        "vles-5",
-        "vles-6"
+        "vles-5"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -273,11 +232,10 @@
       "tag": "video-auto",
       "outbounds": [
         "vles-0",
-        "vmes-1",
+        "vles-1",
+        "vles-2",
         "vles-3",
-        "vles-4",
-        "vles-5",
-        "vles-6"
+        "vles-4"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -292,11 +250,10 @@
         "video-auto",
         "auto",
         "vles-0",
-        "vmes-1",
+        "vles-1",
+        "vles-2",
         "vles-3",
-        "vles-4",
-        "vles-5",
-        "vles-6"
+        "vles-4"
       ],
       "default": "video-auto"
     },
@@ -307,11 +264,10 @@
         "video-auto",
         "auto",
         "vles-0",
-        "vmes-1",
+        "vles-1",
+        "vles-2",
         "vles-3",
-        "vles-4",
-        "vles-5",
-        "vles-6"
+        "vles-4"
       ],
       "default": "video-auto"
     },
@@ -320,11 +276,9 @@
       "tag": "gcp",
       "outbounds": [
         "anyt-8",
-        "vmes-1",
-        "vles-3",
+        "vles-2",
         "vles-4",
         "vles-5",
-        "vles-6",
         "gcp-auto",
         "auto"
       ],
@@ -336,13 +290,11 @@
       "outbounds": [
         "auto",
         "vles-0",
-        "vmes-1",
+        "vles-1",
         "vles-2",
         "vles-3",
         "vles-4",
         "vles-5",
-        "vles-6",
-        "vles-7",
         "anyt-8"
       ],
       "default": "auto"
