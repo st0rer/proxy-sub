@@ -39,50 +39,17 @@
   "endpoints": [],
   "outbounds": [
     {
-      "type": "vless",
-      "server": "imaginary-warren.video-streams.org",
-      "server_port": 443,
-      "uuid": "d2285863-72f2-4ba5-8046-21f5066877ab",
-      "packet_encoding": "xudp",
+      "type": "vmess",
+      "server": "104.247.222.26",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "imaginary-warren.video-streams.org",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "record_fragment": true
+        "server_name": "xmfhlpy.com"
       },
-      "transport": {
-        "type": "ws",
-        "path": "/ws",
-        "headers": {
-          "Host": "imaginary-warren.video-streams.org"
-        }
-      },
-      "tag": "vles-0"
-    },
-    {
-      "type": "vless",
-      "server": "104.247.222.16",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        },
-        "record_fragment": true
-      },
-      "tag": "vles-1"
+      "tag": "vmes-0"
     },
     {
       "type": "vless",
@@ -104,28 +71,49 @@
         },
         "record_fragment": true
       },
-      "tag": "vles-2"
+      "tag": "vles-1"
     },
     {
       "type": "vless",
-      "server": "151.101.65.242",
-      "server_port": 443,
-      "uuid": "d2285863-72f2-4ba5-8046-21f5066877ab",
+      "server": "104.247.222.25",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "barbered-mattocks.video-streams.org",
+        "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
         "record_fragment": true
       },
-      "transport": {
-        "type": "ws",
-        "path": "/ws",
-        "headers": {
-          "Host": "barbered-mattocks.video-streams.org"
-        }
+      "tag": "vles-2"
+    },
+    {
+      "type": "vless",
+      "server": "104.247.222.16",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "record_fragment": true
       },
       "tag": "vles-3"
     },
@@ -153,7 +141,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "vles-0",
+        "vmes-0",
         "vles-1",
         "vles-2",
         "vles-3"
@@ -169,8 +157,10 @@
       "tag": "gcp-auto",
       "outbounds": [
         "anyt-8",
+        "vmes-0",
         "vles-1",
-        "vles-2"
+        "vles-2",
+        "vles-3"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -182,7 +172,7 @@
       "type": "urltest",
       "tag": "video-auto",
       "outbounds": [
-        "vles-0",
+        "vmes-0",
         "vles-1",
         "vles-2",
         "vles-3"
@@ -199,7 +189,7 @@
       "outbounds": [
         "video-auto",
         "auto",
-        "vles-0",
+        "vmes-0",
         "vles-1",
         "vles-2",
         "vles-3"
@@ -212,7 +202,7 @@
       "outbounds": [
         "video-auto",
         "auto",
-        "vles-0",
+        "vmes-0",
         "vles-1",
         "vles-2",
         "vles-3"
@@ -224,8 +214,10 @@
       "tag": "gcp",
       "outbounds": [
         "anyt-8",
+        "vmes-0",
         "vles-1",
         "vles-2",
+        "vles-3",
         "gcp-auto",
         "auto"
       ],
@@ -236,7 +228,7 @@
       "tag": "proxy",
       "outbounds": [
         "auto",
-        "vles-0",
+        "vmes-0",
         "vles-1",
         "vles-2",
         "vles-3",
