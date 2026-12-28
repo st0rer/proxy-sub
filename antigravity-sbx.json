@@ -40,15 +40,13 @@
   "outbounds": [
     {
       "type": "vless",
-      "server": "162.159.141.215",
+      "server": "imaginary-warren.video-streams.org",
       "server_port": 443,
-      "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
+      "uuid": "d2285863-72f2-4ba5-8046-21f5066877ab",
+      "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "xx.jimobenpao.com",
-        "alpn": [
-          "http/1.1"
-        ],
+        "server_name": "imaginary-warren.video-streams.org",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -57,50 +55,12 @@
       },
       "transport": {
         "type": "ws",
-        "path": "/",
+        "path": "/ws",
         "headers": {
-          "Host": "xx.jimobenpao.com"
+          "Host": "imaginary-warren.video-streams.org"
         }
       },
       "tag": "vles-0"
-    },
-    {
-      "type": "vless",
-      "server": "34.31.250.243",
-      "server_port": 49202,
-      "uuid": "65cce62b-c419-4c6b-9471-7f909217ac49",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "2oShGm2uYyfEGfUYqWTrtH8XFVga6Q5K2COdR0GyXWI",
-          "short_id": "404101ae"
-        },
-        "record_fragment": true
-      },
-      "tag": "vles-1"
-    },
-    {
-      "type": "vmess",
-      "server": "163.192.11.87",
-      "server_port": 2086,
-      "uuid": "d42471c0-1e0a-49f2-888c-3629869e4d78",
-      "security": "auto",
-      "alter_id": 0,
-      "transport": {
-        "type": "ws",
-        "path": "/d42471c0-1e0a-49f2-888c-3629869e4d78-vm",
-        "headers": {
-          "Host": "www.bing.com"
-        }
-      },
-      "tag": "vmes-2"
     },
     {
       "type": "vless",
@@ -122,64 +82,52 @@
         },
         "record_fragment": true
       },
-      "tag": "vles-3"
-    },
-    {
-      "type": "vmess",
-      "server": "104.247.222.26",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com"
-      },
-      "tag": "vmes-4"
+      "tag": "vles-1"
     },
     {
       "type": "vless",
-      "server": "104.247.222.25",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "server": "34.31.250.243",
+      "server_port": 49202,
+      "uuid": "65cce62b-c419-4c6b-9471-7f909217ac49",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare.com",
+        "server_name": "apple.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
+          "public_key": "2oShGm2uYyfEGfUYqWTrtH8XFVga6Q5K2COdR0GyXWI",
+          "short_id": "404101ae"
         },
         "record_fragment": true
       },
-      "tag": "vles-5"
+      "tag": "vles-2"
     },
     {
       "type": "vless",
-      "server": "104.17.134.117",
+      "server": "151.101.65.242",
       "server_port": 443,
-      "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
+      "uuid": "d2285863-72f2-4ba5-8046-21f5066877ab",
       "tls": {
         "enabled": true,
-        "server_name": "xx.jimobenpao.com",
-        "alpn": [
-          "http/1.1"
-        ],
+        "server_name": "barbered-mattocks.video-streams.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
         "record_fragment": true
       },
       "transport": {
         "type": "ws",
-        "path": "/",
+        "path": "/ws",
         "headers": {
-          "Host": "xx.jimobenpao.com"
+          "Host": "barbered-mattocks.video-streams.org"
         }
       },
-      "tag": "vles-6"
+      "tag": "vles-3"
     },
     {
       "type": "anytls",
@@ -207,10 +155,8 @@
       "outbounds": [
         "vles-0",
         "vles-1",
-        "vmes-2",
-        "vles-3",
-        "vles-5",
-        "vmes-4"
+        "vles-2",
+        "vles-3"
       ],
       "url": "https://api.telegram.org/",
       "interval": "3m",
@@ -224,9 +170,7 @@
       "outbounds": [
         "anyt-8",
         "vles-1",
-        "vles-3",
-        "vmes-4",
-        "vles-5"
+        "vles-2"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -240,10 +184,8 @@
       "outbounds": [
         "vles-0",
         "vles-1",
-        "vmes-2",
-        "vles-3",
-        "vles-5",
-        "vmes-4"
+        "vles-2",
+        "vles-3"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -259,10 +201,8 @@
         "auto",
         "vles-0",
         "vles-1",
-        "vmes-2",
-        "vles-3",
-        "vles-5",
-        "vmes-4"
+        "vles-2",
+        "vles-3"
       ],
       "default": "video-auto"
     },
@@ -274,10 +214,8 @@
         "auto",
         "vles-0",
         "vles-1",
-        "vmes-2",
-        "vles-3",
-        "vles-5",
-        "vmes-4"
+        "vles-2",
+        "vles-3"
       ],
       "default": "video-auto"
     },
@@ -287,9 +225,7 @@
       "outbounds": [
         "anyt-8",
         "vles-1",
-        "vles-3",
-        "vmes-4",
-        "vles-5",
+        "vles-2",
         "gcp-auto",
         "auto"
       ],
@@ -302,11 +238,8 @@
         "auto",
         "vles-0",
         "vles-1",
-        "vmes-2",
+        "vles-2",
         "vles-3",
-        "vmes-4",
-        "vles-5",
-        "vles-6",
         "anyt-8"
       ],
       "default": "auto"
