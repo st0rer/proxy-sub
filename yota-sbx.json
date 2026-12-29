@@ -72,32 +72,6 @@
   },
   {
    "type": "vless",
-   "server": "142.251.154.158",
-   "server_port": 443,
-   "uuid": "800a232e-97a0-4025-a3ab-afe7636ccacb",
-   "tls": {
-    "enabled": true,
-    "server_name": "www.google.com",
-    "alpn": [
-     "http/1.1"
-    ],
-    "utls": {
-     "enabled": true,
-     "fingerprint": "firefox"
-    },
-    "record_fragment": true
-   },
-   "transport": {
-    "type": "ws",
-    "path": "/",
-    "headers": {
-     "Host": "tm-google-cloud-129624482720.europe-central2.run.app"
-    }
-   },
-   "tag": "node-2"
-  },
-  {
-   "type": "vless",
    "server": "162.159.249.219",
    "server_port": 443,
    "uuid": "b538377e-c372-414d-bd02-becfed21852f",
@@ -117,7 +91,7 @@
      "Host": "shazam.wbciran.com"
     }
    },
-   "tag": "node-3"
+   "tag": "node-2"
   },
   {
    "type": "vless",
@@ -145,7 +119,7 @@
    "type": "vless",
    "server": "prem-n1.go-cdn.dev",
    "server_port": 34038,
-   "uuid": "E236E279-7C1B-4A20-9AD6-DA0E067D0282",
+   "uuid": "E236E279-7C1B-4A20-9AD6-DA0E067D0616",
    "flow": "xtls-rprx-vision",
    "tls": {
     "enabled": true,
@@ -163,98 +137,6 @@
    "type": "vless",
    "server": "prem-n1.go-cdn.dev",
    "server_port": 34038,
-   "uuid": "E236E279-7C1B-4A20-9AD6-DA0E067D0566",
-   "flow": "xtls-rprx-vision",
-   "tls": {
-    "enabled": true,
-    "server_name": "prem.pythoncdn.com",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "insecure": true,
-    "record_fragment": true
-   },
-   "tag": "node-6"
-  },
-  {
-   "type": "vless",
-   "server": "prem-n1.go-cdn.dev",
-   "server_port": 34038,
-   "uuid": "E236E279-7C1B-4A20-9AD6-DA0E067D0556",
-   "flow": "xtls-rprx-vision",
-   "tls": {
-    "enabled": true,
-    "server_name": "prem.pythoncdn.com",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "insecure": true,
-    "record_fragment": true
-   },
-   "tag": "node-8"
-  },
-  {
-   "type": "trojan",
-   "server": "78.40.209.171",
-   "server_port": 443,
-   "password": "cR74pVvfJgwhjf0YtD11XroaoGCkryD4",
-   "tls": {
-    "enabled": true,
-    "utls": {
-     "enabled": true,
-     "fingerprint": "firefox"
-    },
-    "server_name": "fl.global-cdn.org",
-    "alpn": [
-     "h2"
-    ],
-    "record_fragment": true
-   },
-   "transport": {
-    "type": "grpc",
-    "service_name": "ajv"
-   },
-   "tag": "node-9"
-  },
-  {
-   "type": "vless",
-   "server": "prem-n1.go-cdn.dev",
-   "server_port": 34038,
-   "uuid": "E236E279-7C1B-4A20-9AD6-DA0E067D0082",
-   "flow": "xtls-rprx-vision",
-   "packet_encoding": "xudp",
-   "tls": {
-    "enabled": true,
-    "server_name": "prem.pythoncdn.com",
-    "insecure": true,
-    "record_fragment": true
-   },
-   "tag": "node-10"
-  },
-  {
-   "type": "vless",
-   "server": "prem-n1.go-cdn.dev",
-   "server_port": 34038,
-   "uuid": "E236E279-7C1B-4A20-9AD6-DA0E067D0616",
-   "flow": "xtls-rprx-vision",
-   "tls": {
-    "enabled": true,
-    "server_name": "prem.pythoncdn.com",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "insecure": true,
-    "record_fragment": true
-   },
-   "tag": "node-11"
-  },
-  {
-   "type": "vless",
-   "server": "prem-n1.go-cdn.dev",
-   "server_port": 34038,
    "uuid": "E236E279-7C1B-4A20-9AD6-DA0E067D0289",
    "flow": "xtls-rprx-vision",
    "tls": {
@@ -267,7 +149,7 @@
     "insecure": true,
     "record_fragment": true
    },
-   "tag": "node-12"
+   "tag": "node-6"
   },
   {
    "type": "vless",
@@ -293,7 +175,7 @@
      "Host": "xx.jimobenpao.com"
     }
    },
-   "tag": "node-13"
+   "tag": "node-7"
   },
   {
    "type": "urltest",
@@ -301,11 +183,10 @@
    "outbounds": [
     "node-1",
     "node-2",
-    "node-3",
     "node-4",
+    "node-5",
     "node-6",
-    "node-8",
-    "node-9"
+    "node-7"
    ],
    "url": "https://www.gstatic.com/generate_204",
    "interval": "2m",
@@ -319,16 +200,10 @@
    "outbounds": [
     "node-1",
     "node-2",
-    "node-3",
     "node-4",
     "node-5",
     "node-6",
-    "node-8",
-    "node-9",
-    "node-10",
-    "node-11",
-    "node-12",
-    "node-13"
+    "node-7"
    ],
    "url": "https://www.gstatic.com/generate_204",
    "interval": "3m",
@@ -342,16 +217,10 @@
    "outbounds": [
     "node-1",
     "node-2",
-    "node-3",
     "node-4",
     "node-5",
     "node-6",
-    "node-8",
-    "node-9",
-    "node-10",
-    "node-11",
-    "node-12",
-    "node-13"
+    "node-7"
    ],
    "url": "https://www.gstatic.com/generate_204",
    "interval": "2m",

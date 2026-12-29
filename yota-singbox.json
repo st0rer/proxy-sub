@@ -94,89 +94,8 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "node-3",
-      "server": "142.251.154.158",
-      "server_port": 443,
-      "uuid": "800a232e-97a0-4025-a3ab-afe7636ccacb",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.google.com",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "record_fragment": true
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "tm-google-cloud-129624482720.europe-central2.run.app"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-4",
-      "server": "prem-n1.go-cdn.dev",
-      "server_port": 34038,
-      "uuid": "E236E279-7C1B-4A20-9AD6-DA0E067D0282",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "prem.pythoncdn.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "record_fragment": true
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-5",
-      "server": "prem-n1.go-cdn.dev",
-      "server_port": 34038,
-      "uuid": "E236E279-7C1B-4A20-9AD6-DA0E067D0566",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "prem.pythoncdn.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "record_fragment": true
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-6",
-      "server": "prem-n1.go-cdn.dev",
-      "server_port": 34038,
-      "uuid": "E236E279-7C1B-4A20-9AD6-DA0E067D0556",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "prem.pythoncdn.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "record_fragment": true
-      }
-    },
-    {
       "type": "hysteria2",
-      "tag": "node-7",
+      "tag": "node-3",
       "server": "82.41.188.213",
       "server_port": 26023,
       "password": "ytH68qMBjuAqCoht",
@@ -191,26 +110,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-8",
-      "server": "prem-n1.go-cdn.dev",
-      "server_port": 34038,
-      "uuid": "E236E279-7C1B-4A20-9AD6-DA0E067D0082",
-      "flow": "xtls-rprx-vision",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "prem.pythoncdn.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "record_fragment": true
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-9",
+      "tag": "node-4",
       "server": "prem-n1.go-cdn.dev",
       "server_port": 34038,
       "uuid": "E236E279-7C1B-4A20-9AD6-DA0E067D0616",
@@ -228,7 +128,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-10",
+      "tag": "node-5",
       "server": "prem-n1.go-cdn.dev",
       "server_port": 34038,
       "uuid": "E236E279-7C1B-4A20-9AD6-DA0E067D0289",
@@ -245,32 +145,8 @@
       }
     },
     {
-      "type": "trojan",
-      "tag": "node-11",
-      "server": "78.40.209.171",
-      "server_port": 443,
-      "password": "cR74pVvfJgwhjf0YtD11XroaoGCkryD4",
-      "tls": {
-        "enabled": true,
-        "server_name": "fl.global-cdn.org",
-        "insecure": true,
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "record_fragment": true
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "ajv"
-      }
-    },
-    {
       "type": "vless",
-      "tag": "node-12",
+      "tag": "node-6",
       "server": "162.159.249.219",
       "server_port": 443,
       "uuid": "b538377e-c372-414d-bd02-becfed21852f",
@@ -294,7 +170,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-13",
+      "tag": "node-7",
       "server": "162.159.152.81",
       "server_port": 443,
       "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
@@ -329,13 +205,7 @@
         "node-4",
         "node-5",
         "node-6",
-        "node-7",
-        "node-8",
-        "node-9",
-        "node-10",
-        "node-11",
-        "node-12",
-        "node-13"
+        "node-7"
       ],
       "url": "https://api.telegram.org/",
       "interval": "8m",
@@ -354,13 +224,7 @@
         "node-4",
         "node-5",
         "node-6",
-        "node-7",
-        "node-8",
-        "node-9",
-        "node-10",
-        "node-11",
-        "node-12",
-        "node-13"
+        "node-7"
       ],
       "default": "auto"
     },
