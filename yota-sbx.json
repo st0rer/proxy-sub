@@ -68,7 +68,7 @@
      "Host": "tm-google-cloud-304667657444.europe-west3.run.app"
     }
    },
-   "tag": "node-1"
+   "tag": "node-3"
   },
   {
    "type": "vless",
@@ -90,7 +90,7 @@
     },
     "record_fragment": true
    },
-   "tag": "node-2"
+   "tag": "node-4"
   },
   {
    "type": "vless",
@@ -113,7 +113,7 @@
      "Host": "shazam.wbciran.com"
     }
    },
-   "tag": "node-3"
+   "tag": "node-5"
   },
   {
    "type": "vless",
@@ -135,7 +135,7 @@
     },
     "record_fragment": true
    },
-   "tag": "node-4"
+   "tag": "node-6"
   },
   {
    "type": "vless",
@@ -157,7 +157,24 @@
     },
     "record_fragment": true
    },
-   "tag": "node-6"
+   "tag": "node-7"
+  },
+  {
+   "type": "vless",
+   "server": "185.229.221.61",
+   "server_port": 443,
+   "uuid": "109bf263-84ae-4383-a535-9aa3afc41fea",
+   "flow": "xtls-rprx-vision",
+   "tls": {
+    "enabled": true,
+    "server_name": "app.mediarice.com",
+    "utls": {
+     "enabled": true,
+     "fingerprint": "firefox"
+    },
+    "record_fragment": true
+   },
+   "tag": "node-11"
   },
   {
    "type": "vless",
@@ -179,43 +196,17 @@
     },
     "record_fragment": true
    },
-   "tag": "node-9"
-  },
-  {
-   "type": "vless",
-   "server": "162.159.152.81",
-   "server_port": 443,
-   "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
-   "tls": {
-    "enabled": true,
-    "server_name": "xx.jimobenpao.com",
-    "alpn": [
-     "http/1.1"
-    ],
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "record_fragment": true
-   },
-   "transport": {
-    "type": "ws",
-    "path": "/",
-    "headers": {
-     "Host": "xx.jimobenpao.com"
-    }
-   },
-   "tag": "node-14"
+   "tag": "node-12"
   },
   {
    "type": "urltest",
    "tag": "auto",
    "outbounds": [
-    "node-1",
-    "node-2",
     "node-3",
     "node-4",
-    "node-6"
+    "node-5",
+    "node-6",
+    "node-7"
    ],
    "url": "https://www.gstatic.com/generate_204",
    "interval": "2m",
@@ -227,13 +218,13 @@
    "type": "urltest",
    "tag": "auto-all",
    "outbounds": [
-    "node-1",
-    "node-2",
     "node-3",
     "node-4",
+    "node-5",
     "node-6",
-    "node-9",
-    "node-14"
+    "node-7",
+    "node-11",
+    "node-12"
    ],
    "url": "https://www.gstatic.com/generate_204",
    "interval": "3m",
@@ -245,13 +236,13 @@
    "type": "urltest",
    "tag": "fast",
    "outbounds": [
-    "node-1",
-    "node-2",
     "node-3",
     "node-4",
+    "node-5",
     "node-6",
-    "node-9",
-    "node-14"
+    "node-7",
+    "node-11",
+    "node-12"
    ],
    "url": "https://www.gstatic.com/generate_204",
    "interval": "2m",
