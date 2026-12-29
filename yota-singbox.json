@@ -120,22 +120,6 @@
       "type": "vmess",
       "tag": "node-4",
       "server": "smarty.co.uk.elsherif123.online",
-      "server_port": 80,
-      "uuid": "8870c04f-fb75-456f-ae9d-b8a189ccd3ef",
-      "security": "auto",
-      "alter_id": 0,
-      "transport": {
-        "type": "ws",
-        "path": "/vmess",
-        "headers": {
-          "Host": "smarty.co.uk.elsherif123.online"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "node-5",
-      "server": "smarty.co.uk.elsherif123.online",
       "server_port": 443,
       "uuid": "8870c04f-fb75-456f-ae9d-b8a189ccd3ef",
       "security": "auto",
@@ -150,6 +134,22 @@
         },
         "record_fragment": true
       },
+      "transport": {
+        "type": "ws",
+        "path": "/vmess",
+        "headers": {
+          "Host": "smarty.co.uk.elsherif123.online"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "node-5",
+      "server": "smarty.co.uk.elsherif123.online",
+      "server_port": 80,
+      "uuid": "8870c04f-fb75-456f-ae9d-b8a189ccd3ef",
+      "security": "auto",
+      "alter_id": 0,
       "transport": {
         "type": "ws",
         "path": "/vmess",
@@ -228,8 +228,46 @@
       }
     },
     {
-      "type": "hysteria2",
+      "type": "vmess",
       "tag": "node-10",
+      "server": "202.50.253.78",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "202.50.253.78",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "record_fragment": true
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "node-11",
+      "server": "202.50.253.60",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "202.50.253.60",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "record_fragment": true
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "node-12",
       "server": "82.41.188.213",
       "server_port": 26023,
       "password": "ytH68qMBjuAqCoht",
@@ -243,31 +281,8 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "node-11",
-      "server": "195.20.19.203",
-      "server_port": 443,
-      "uuid": "0bffd813-8ab5-490d-8a75-681661ca5481",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.ubuntu.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "record_fragment": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "NZyZcaGHgMSukCFHiZp2wFpAjqtZ-Ygpp0TPyVbpU1s",
-          "short_id": "5b98ad2859b5669b"
-        }
-      }
-    },
-    {
       "type": "vmess",
-      "tag": "node-12",
+      "tag": "node-13",
       "server": "202.50.253.87",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -286,7 +301,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-13",
+      "tag": "node-14",
       "server": "162.159.249.219",
       "server_port": 443,
       "uuid": "b538377e-c372-414d-bd02-becfed21852f",
@@ -324,7 +339,8 @@
         "node-10",
         "node-11",
         "node-12",
-        "node-13"
+        "node-13",
+        "node-14"
       ],
       "url": "https://api.telegram.org/",
       "interval": "8m",
@@ -349,7 +365,8 @@
         "node-10",
         "node-11",
         "node-12",
-        "node-13"
+        "node-13",
+        "node-14"
       ],
       "default": "auto"
     },

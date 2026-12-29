@@ -52,11 +52,14 @@ proxies:
   - name: " DE 04 [vmess]"
     type: vmess
     server: smarty.co.uk.elsherif123.online
-    port: "80"
+    port: "443"
     uuid: 8870c04f-fb75-456f-ae9d-b8a189ccd3ef
     alterId: "0"
     cipher: auto
     udp: true
+    tls: true
+    servername: smarty.co.uk.elsherif123.online
+    skip-cert-verify: true
     client-fingerprint: chrome
     network: ws
     ws-opts:
@@ -66,14 +69,11 @@ proxies:
   - name: " DE 05 [vmess]"
     type: vmess
     server: smarty.co.uk.elsherif123.online
-    port: "443"
+    port: "80"
     uuid: 8870c04f-fb75-456f-ae9d-b8a189ccd3ef
     alterId: "0"
     cipher: auto
     udp: true
-    tls: true
-    servername: smarty.co.uk.elsherif123.online
-    skip-cert-verify: true
     client-fingerprint: chrome
     network: ws
     ws-opts:
@@ -125,7 +125,31 @@ proxies:
       short-id: 6cd06c49787c4a35
     servername: se-video.lalibobi.online
     client-fingerprint: firefox
-  - name: " US 10 [hysteria2]"
+  - name: " IT 10 [vmess]"
+    type: vmess
+    server: 202.50.253.78
+    port: "11371"
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: "0"
+    cipher: auto
+    udp: true
+    tls: true
+    servername: 202.50.253.78
+    skip-cert-verify: true
+    client-fingerprint: chrome
+  - name: " IT 11 [vmess]"
+    type: vmess
+    server: 202.50.253.60
+    port: "11371"
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: "0"
+    cipher: auto
+    udp: true
+    tls: true
+    servername: 202.50.253.60
+    skip-cert-verify: true
+    client-fingerprint: chrome
+  - name: " US 12 [hysteria2]"
     type: hysteria2
     server: 82.41.188.213
     port: "26023"
@@ -133,21 +157,7 @@ proxies:
     sni: us17.h1cloud.asia
     skip-cert-verify: true
     udp: true
-  - name: " MD 11 [vless]"
-    type: vless
-    server: 195.20.19.203
-    port: "443"
-    uuid: 0bffd813-8ab5-490d-8a75-681661ca5481
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: NZyZcaGHgMSukCFHiZp2wFpAjqtZ-Ygpp0TPyVbpU1s
-      short-id: 5b98ad2859b5669b
-    servername: www.ubuntu.com
-    client-fingerprint: chrome
-  - name: " IT 12 [vmess]"
+  - name: " IT 13 [vmess]"
     type: vmess
     server: 202.50.253.87
     port: "11371"
@@ -159,7 +169,7 @@ proxies:
     servername: 202.50.253.87
     skip-cert-verify: true
     client-fingerprint: chrome
-  - name: " US 13 [vless]"
+  - name: " US 14 [vless]"
     type: vless
     server: 162.159.249.219
     port: "443"
@@ -191,10 +201,11 @@ proxy-groups:
       - " FI 07 [hy2]"
       - " SE 08 [vless]"
       - " SE 09 [vless]"
-      - " US 10 [hysteria2]"
-      - " MD 11 [vless]"
-      - " IT 12 [vmess]"
-      - " US 13 [vless]"
+      - " IT 10 [vmess]"
+      - " IT 11 [vmess]"
+      - " US 12 [hysteria2]"
+      - " IT 13 [vmess]"
+      - " US 14 [vless]"
   - name: FALLBACK
     type: fallback
     url: 'https://www.gstatic.com/generate_204'
@@ -210,10 +221,11 @@ proxy-groups:
       - " FI 07 [hy2]"
       - " SE 08 [vless]"
       - " SE 09 [vless]"
-      - " US 10 [hysteria2]"
-      - " MD 11 [vless]"
-      - " IT 12 [vmess]"
-      - " US 13 [vless]"
+      - " IT 10 [vmess]"
+      - " IT 11 [vmess]"
+      - " US 12 [hysteria2]"
+      - " IT 13 [vmess]"
+      - " US 14 [vless]"
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT
