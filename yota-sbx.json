@@ -68,7 +68,29 @@
      "Host": "tm-google-cloud-304667657444.europe-west3.run.app"
     }
    },
-   "tag": "node-3"
+   "tag": "node-1"
+  },
+  {
+   "type": "vless",
+   "server": "195.20.19.203",
+   "server_port": 443,
+   "uuid": "0bffd813-8ab5-490d-8a75-681661ca5481",
+   "flow": "xtls-rprx-vision",
+   "tls": {
+    "enabled": true,
+    "server_name": "www.ubuntu.com",
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "NZyZcaGHgMSukCFHiZp2wFpAjqtZ-Ygpp0TPyVbpU1s",
+     "short_id": "5b98ad2859b5669b"
+    },
+    "record_fragment": true
+   },
+   "tag": "node-2"
   },
   {
    "type": "vless",
@@ -91,7 +113,7 @@
      "Host": "shazam.wbciran.com"
     }
    },
-   "tag": "node-4"
+   "tag": "node-3"
   },
   {
    "type": "vless",
@@ -113,7 +135,7 @@
     },
     "record_fragment": true
    },
-   "tag": "node-5"
+   "tag": "node-4"
   },
   {
    "type": "vless",
@@ -135,24 +157,7 @@
     },
     "record_fragment": true
    },
-   "tag": "node-8"
-  },
-  {
-   "type": "vless",
-   "server": "185.229.221.61",
-   "server_port": 443,
-   "uuid": "109bf263-84ae-4383-a535-9aa3afc41fea",
-   "flow": "xtls-rprx-vision",
-   "tls": {
-    "enabled": true,
-    "server_name": "app.mediarice.com",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "firefox"
-    },
-    "record_fragment": true
-   },
-   "tag": "node-10"
+   "tag": "node-6"
   },
   {
    "type": "vless",
@@ -174,7 +179,7 @@
     },
     "record_fragment": true
    },
-   "tag": "node-13"
+   "tag": "node-9"
   },
   {
    "type": "vless",
@@ -206,13 +211,11 @@
    "type": "urltest",
    "tag": "auto",
    "outbounds": [
+    "node-1",
+    "node-2",
     "node-3",
     "node-4",
-    "node-5",
-    "node-8",
-    "node-10",
-    "node-13",
-    "node-14"
+    "node-6"
    ],
    "url": "https://www.gstatic.com/generate_204",
    "interval": "2m",
@@ -224,12 +227,12 @@
    "type": "urltest",
    "tag": "auto-all",
    "outbounds": [
+    "node-1",
+    "node-2",
     "node-3",
     "node-4",
-    "node-5",
-    "node-8",
-    "node-10",
-    "node-13",
+    "node-6",
+    "node-9",
     "node-14"
    ],
    "url": "https://www.gstatic.com/generate_204",
@@ -242,12 +245,12 @@
    "type": "urltest",
    "tag": "fast",
    "outbounds": [
+    "node-1",
+    "node-2",
     "node-3",
     "node-4",
-    "node-5",
-    "node-8",
-    "node-10",
-    "node-13",
+    "node-6",
+    "node-9",
     "node-14"
    ],
    "url": "https://www.gstatic.com/generate_204",
