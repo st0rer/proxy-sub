@@ -77,7 +77,15 @@ proxies:
     udp: true
     obfs: salamander
     obfs-password: aef2161e904b6499eb1f8dbe880f344f293f59dcb8ca667b
-  - name: " VN 07 [vless]"
+  - name: " FI 07 [hy2]"
+    type: hysteria2
+    server: 152.234.218.131
+    port: "24446"
+    password: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
+    sni: maps.google.com
+    skip-cert-verify: true
+    udp: true
+  - name: " VN 08 [vless]"
     type: vless
     server: prem-n1.go-cdn.dev
     port: "34038"
@@ -89,7 +97,7 @@ proxies:
     servername: prem.pythoncdn.com
     skip-cert-verify: true
     client-fingerprint: chrome
-  - name: " FR 08 [vless]"
+  - name: " FR 09 [vless]"
     type: vless
     server: prem-n1.go-cdn.dev
     port: "34038"
@@ -101,15 +109,21 @@ proxies:
     servername: prem.pythoncdn.com
     skip-cert-verify: true
     client-fingerprint: chrome
-  - name: " FI 09 [hy2]"
-    type: hysteria2
-    server: 152.234.218.131
-    port: "24446"
-    password: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
-    sni: maps.google.com
-    skip-cert-verify: true
+  - name: " US 10 [vless]"
+    type: vless
+    server: 162.159.249.219
+    port: "443"
+    uuid: b538377e-c372-414d-bd02-becfed21852f
+    network: ws
+    tls: true
     udp: true
-  - name: " SG 10 [vless]"
+    servername: shazam.wbciran.com
+    client-fingerprint: chrome
+    ws-opts:
+      path: /usJ7vui
+      headers:
+        Host: shazam.wbciran.com
+  - name: " SG 11 [vless]"
     type: vless
     server: 162.159.152.81
     port: "443"
@@ -140,10 +154,11 @@ proxy-groups:
       - " US 04 [hysteria2]"
       - " NL 05 [hysteria2]"
       - " KZ 06 [hysteria2]"
-      - " VN 07 [vless]"
-      - " FR 08 [vless]"
-      - " FI 09 [hy2]"
-      - " SG 10 [vless]"
+      - " FI 07 [hy2]"
+      - " VN 08 [vless]"
+      - " FR 09 [vless]"
+      - " US 10 [vless]"
+      - " SG 11 [vless]"
   - name: FALLBACK
     type: fallback
     url: 'https://www.gstatic.com/generate_204'
@@ -156,10 +171,11 @@ proxy-groups:
       - " US 04 [hysteria2]"
       - " NL 05 [hysteria2]"
       - " KZ 06 [hysteria2]"
-      - " VN 07 [vless]"
-      - " FR 08 [vless]"
-      - " FI 09 [hy2]"
-      - " SG 10 [vless]"
+      - " FI 07 [hy2]"
+      - " VN 08 [vless]"
+      - " FR 09 [vless]"
+      - " US 10 [vless]"
+      - " SG 11 [vless]"
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT

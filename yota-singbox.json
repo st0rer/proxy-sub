@@ -170,8 +170,23 @@
       }
     },
     {
-      "type": "vless",
+      "type": "hysteria2",
       "tag": "node-7",
+      "server": "152.234.218.131",
+      "server_port": 24446,
+      "password": "2fdf0aa3-2133-471b-a20e-c1abcf3fee74",
+      "tls": {
+        "enabled": true,
+        "server_name": "maps.google.com",
+        "insecure": true,
+        "alpn": [
+          "h3"
+        ]
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "node-8",
       "server": "prem-n1.go-cdn.dev",
       "server_port": 34038,
       "uuid": "E236E279-7C1B-4A20-9AD6-DA0E067D0616",
@@ -189,7 +204,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-8",
+      "tag": "node-9",
       "server": "prem-n1.go-cdn.dev",
       "server_port": 34038,
       "uuid": "E236E279-7C1B-4A20-9AD6-DA0E067D0289",
@@ -206,23 +221,32 @@
       }
     },
     {
-      "type": "hysteria2",
-      "tag": "node-9",
-      "server": "152.234.218.131",
-      "server_port": 24446,
-      "password": "2fdf0aa3-2133-471b-a20e-c1abcf3fee74",
+      "type": "vless",
+      "tag": "node-10",
+      "server": "162.159.249.219",
+      "server_port": 443,
+      "uuid": "b538377e-c372-414d-bd02-becfed21852f",
       "tls": {
         "enabled": true,
-        "server_name": "maps.google.com",
-        "insecure": true,
-        "alpn": [
-          "h3"
-        ]
+        "server_name": "shazam.wbciran.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "record_fragment": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/usJ7vui",
+        "headers": {
+          "Host": "shazam.wbciran.com"
+        }
       }
     },
     {
       "type": "vless",
-      "tag": "node-10",
+      "tag": "node-11",
       "server": "162.159.152.81",
       "server_port": 443,
       "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
@@ -260,7 +284,8 @@
         "node-7",
         "node-8",
         "node-9",
-        "node-10"
+        "node-10",
+        "node-11"
       ],
       "url": "https://api.telegram.org/",
       "interval": "8m",
@@ -282,7 +307,8 @@
         "node-7",
         "node-8",
         "node-9",
-        "node-10"
+        "node-10",
+        "node-11"
       ],
       "default": "auto"
     },
