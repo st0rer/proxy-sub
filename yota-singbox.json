@@ -46,84 +46,6 @@
     {
       "type": "vless",
       "tag": "node-1",
-      "server": "34.31.250.243",
-      "server_port": 49202,
-      "uuid": "65cce62b-c419-4c6b-9471-7f909217ac49",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "apple.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "record_fragment": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "2oShGm2uYyfEGfUYqWTrtH8XFVga6Q5K2COdR0GyXWI",
-          "short_id": "404101ae"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-2",
-      "server": "prem-n1.go-cdn.dev",
-      "server_port": 34038,
-      "uuid": "E236E279-7C1B-4A20-9AD6-DA0E067D0082",
-      "flow": "xtls-rprx-vision",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "prem.pythoncdn.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "record_fragment": true
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-3",
-      "server": "prem-n1.go-cdn.dev",
-      "server_port": 34038,
-      "uuid": "E236E279-7C1B-4A20-9AD6-DA0E067D0566",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "prem.pythoncdn.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "record_fragment": true
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-4",
-      "server": "prem-n1.go-cdn.dev",
-      "server_port": 34038,
-      "uuid": "E236E279-7C1B-4A20-9AD6-DA0E067D0616",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "prem.pythoncdn.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "record_fragment": true
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-5",
       "server": "192.178.41.13",
       "server_port": 443,
       "uuid": "800a232e-97a0-4025-a3ab-afe7636ccacb",
@@ -149,17 +71,75 @@
       }
     },
     {
-      "type": "anytls",
-      "tag": "node-6",
-      "server": "de.85s.me",
-      "server_port": 443,
-      "password": "ab31aac0-2b6a-449b-bc7c-a243ae4dbde1",
-      "idle_session_check_interval": "30s",
-      "idle_session_timeout": "30s",
-      "min_idle_session": 0,
+      "type": "vless",
+      "tag": "node-2",
+      "server": "34.31.250.243",
+      "server_port": 49202,
+      "uuid": "65cce62b-c419-4c6b-9471-7f909217ac49",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "127.0.0.1",
+        "server_name": "apple.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "record_fragment": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "2oShGm2uYyfEGfUYqWTrtH8XFVga6Q5K2COdR0GyXWI",
+          "short_id": "404101ae"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "node-3",
+      "server": "prem-n1.go-cdn.dev",
+      "server_port": 34038,
+      "uuid": "E236E279-7C1B-4A20-9AD6-DA0E067D0082",
+      "flow": "xtls-rprx-vision",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "prem.pythoncdn.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "record_fragment": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "node-4",
+      "server": "prem-n1.go-cdn.dev",
+      "server_port": 34038,
+      "uuid": "E236E279-7C1B-4A20-9AD6-DA0E067D0566",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "prem.pythoncdn.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "record_fragment": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "node-5",
+      "server": "prem-n1.go-cdn.dev",
+      "server_port": 34038,
+      "uuid": "E236E279-7C1B-4A20-9AD6-DA0E067D0616",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "prem.pythoncdn.com",
         "insecure": true,
         "utls": {
           "enabled": true,
@@ -170,7 +150,7 @@
     },
     {
       "type": "hysteria2",
-      "tag": "node-7",
+      "tag": "node-6",
       "server": "82.41.188.213",
       "server_port": 26023,
       "password": "ytH68qMBjuAqCoht",
@@ -185,7 +165,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-8",
+      "tag": "node-7",
       "server": "prem-n1.go-cdn.dev",
       "server_port": 34038,
       "uuid": "E236E279-7C1B-4A20-9AD6-DA0E067D0289",
@@ -203,7 +183,7 @@
     },
     {
       "type": "trojan",
-      "tag": "node-9",
+      "tag": "node-8",
       "server": "78.40.209.171",
       "server_port": 443,
       "password": "cR74pVvfJgwhjf0YtD11XroaoGCkryD4",
@@ -227,7 +207,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-10",
+      "tag": "node-9",
       "server": "162.159.249.219",
       "server_port": 443,
       "uuid": "b538377e-c372-414d-bd02-becfed21852f",
@@ -251,7 +231,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-11",
+      "tag": "node-10",
       "server": "162.159.152.81",
       "server_port": 443,
       "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
@@ -262,58 +242,6 @@
         "alpn": [
           "http/1.1"
         ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "record_fragment": true
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "xx.jimobenpao.com"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-12",
-      "server": "162.159.153.144",
-      "server_port": 443,
-      "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "xx.jimobenpao.com",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "record_fragment": true
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "xx.jimobenpao.com"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-13",
-      "server": "162.159.237.72",
-      "server_port": 443,
-      "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
-      "tls": {
-        "enabled": true,
-        "server_name": "xx.jimobenpao.com",
-        "insecure": false,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -341,10 +269,7 @@
         "node-7",
         "node-8",
         "node-9",
-        "node-10",
-        "node-11",
-        "node-12",
-        "node-13"
+        "node-10"
       ],
       "url": "https://api.telegram.org/",
       "interval": "8m",
@@ -366,10 +291,7 @@
         "node-7",
         "node-8",
         "node-9",
-        "node-10",
-        "node-11",
-        "node-12",
-        "node-13"
+        "node-10"
       ],
       "default": "auto"
     },
