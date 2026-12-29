@@ -46,23 +46,6 @@
  "outbounds": [
   {
    "type": "vless",
-   "server": "185.229.221.61",
-   "server_port": 443,
-   "uuid": "109bf263-84ae-4383-a535-9aa3afc41fea",
-   "flow": "xtls-rprx-vision",
-   "tls": {
-    "enabled": true,
-    "server_name": "app.mediarice.com",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "firefox"
-    },
-    "record_fragment": true
-   },
-   "tag": "node-1"
-  },
-  {
-   "type": "vless",
    "server": "192.178.41.13",
    "server_port": 443,
    "uuid": "800a232e-97a0-4025-a3ab-afe7636ccacb",
@@ -85,91 +68,7 @@
      "Host": "tm-google-cloud-304667657444.europe-west3.run.app"
     }
    },
-   "tag": "node-2"
-  },
-  {
-   "type": "vless",
-   "server": "195.20.19.203",
-   "server_port": 443,
-   "uuid": "0bffd813-8ab5-490d-8a75-681661ca5481",
-   "flow": "xtls-rprx-vision",
-   "tls": {
-    "enabled": true,
-    "server_name": "www.ubuntu.com",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "NZyZcaGHgMSukCFHiZp2wFpAjqtZ-Ygpp0TPyVbpU1s",
-     "short_id": "5b98ad2859b5669b"
-    },
-    "record_fragment": true
-   },
    "tag": "node-3"
-  },
-  {
-   "type": "vless",
-   "server": "34.31.250.243",
-   "server_port": 49202,
-   "uuid": "65cce62b-c419-4c6b-9471-7f909217ac49",
-   "flow": "xtls-rprx-vision",
-   "tls": {
-    "enabled": true,
-    "server_name": "apple.com",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "2oShGm2uYyfEGfUYqWTrtH8XFVga6Q5K2COdR0GyXWI",
-     "short_id": "404101ae"
-    },
-    "record_fragment": true
-   },
-   "tag": "node-4"
-  },
-  {
-   "type": "vless",
-   "server": "35.236.181.93",
-   "server_port": 443,
-   "uuid": "e3c64d9b-ae65-4c95-b262-0821b77d0b69",
-   "flow": "xtls-rprx-vision",
-   "tls": {
-    "enabled": true,
-    "server_name": "www.apple.com",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "uIIATCsIbBkFm2RPUL6ZS4dGnebgpuZT__F-ZFY2j3U",
-     "short_id": "af7c64"
-    },
-    "record_fragment": true
-   },
-   "tag": "node-5"
-  },
-  {
-   "type": "vless",
-   "server": "prem-n1.go-cdn.dev",
-   "server_port": 34038,
-   "uuid": "E236E279-7C1B-4A20-9AD6-DA0E067D0616",
-   "flow": "xtls-rprx-vision",
-   "tls": {
-    "enabled": true,
-    "server_name": "prem.pythoncdn.com",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "insecure": true,
-    "record_fragment": true
-   },
-   "tag": "node-8"
   },
   {
    "type": "vless",
@@ -192,7 +91,90 @@
      "Host": "shazam.wbciran.com"
     }
    },
-   "tag": "node-9"
+   "tag": "node-4"
+  },
+  {
+   "type": "vless",
+   "server": "34.31.250.243",
+   "server_port": 49202,
+   "uuid": "65cce62b-c419-4c6b-9471-7f909217ac49",
+   "flow": "xtls-rprx-vision",
+   "tls": {
+    "enabled": true,
+    "server_name": "apple.com",
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "2oShGm2uYyfEGfUYqWTrtH8XFVga6Q5K2COdR0GyXWI",
+     "short_id": "404101ae"
+    },
+    "record_fragment": true
+   },
+   "tag": "node-5"
+  },
+  {
+   "type": "vless",
+   "server": "35.236.181.93",
+   "server_port": 443,
+   "uuid": "e3c64d9b-ae65-4c95-b262-0821b77d0b69",
+   "flow": "xtls-rprx-vision",
+   "tls": {
+    "enabled": true,
+    "server_name": "www.apple.com",
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "uIIATCsIbBkFm2RPUL6ZS4dGnebgpuZT__F-ZFY2j3U",
+     "short_id": "af7c64"
+    },
+    "record_fragment": true
+   },
+   "tag": "node-8"
+  },
+  {
+   "type": "vless",
+   "server": "185.229.221.61",
+   "server_port": 443,
+   "uuid": "109bf263-84ae-4383-a535-9aa3afc41fea",
+   "flow": "xtls-rprx-vision",
+   "tls": {
+    "enabled": true,
+    "server_name": "app.mediarice.com",
+    "utls": {
+     "enabled": true,
+     "fingerprint": "firefox"
+    },
+    "record_fragment": true
+   },
+   "tag": "node-10"
+  },
+  {
+   "type": "vless",
+   "server": "se-video.lalibobi.online",
+   "server_port": 443,
+   "uuid": "7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa",
+   "flow": "xtls-rprx-vision",
+   "tls": {
+    "enabled": true,
+    "server_name": "se-video.lalibobi.online",
+    "utls": {
+     "enabled": true,
+     "fingerprint": "firefox"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "W8IUMiPdyrKVUcz4GPA6FHCOpZvYKcosQEC43nOXAic",
+     "short_id": "6cd06c49787c4a35"
+    },
+    "record_fragment": true
+   },
+   "tag": "node-13"
   },
   {
    "type": "vless",
@@ -218,17 +200,19 @@
      "Host": "xx.jimobenpao.com"
     }
    },
-   "tag": "node-10"
+   "tag": "node-14"
   },
   {
    "type": "urltest",
    "tag": "auto",
    "outbounds": [
-    "node-1",
-    "node-2",
     "node-3",
     "node-4",
-    "node-5"
+    "node-5",
+    "node-8",
+    "node-10",
+    "node-13",
+    "node-14"
    ],
    "url": "https://www.gstatic.com/generate_204",
    "interval": "2m",
@@ -240,14 +224,13 @@
    "type": "urltest",
    "tag": "auto-all",
    "outbounds": [
-    "node-1",
-    "node-2",
     "node-3",
     "node-4",
     "node-5",
     "node-8",
-    "node-9",
-    "node-10"
+    "node-10",
+    "node-13",
+    "node-14"
    ],
    "url": "https://www.gstatic.com/generate_204",
    "interval": "3m",
@@ -259,14 +242,13 @@
    "type": "urltest",
    "tag": "fast",
    "outbounds": [
-    "node-1",
-    "node-2",
     "node-3",
     "node-4",
     "node-5",
     "node-8",
-    "node-9",
-    "node-10"
+    "node-10",
+    "node-13",
+    "node-14"
    ],
    "url": "https://www.gstatic.com/generate_204",
    "interval": "2m",

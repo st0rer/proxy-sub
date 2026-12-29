@@ -5,17 +5,22 @@ log-level: info
 ipv6: false
 
 proxies:
-  - name: " SE 01 [vless]"
+  - name: " DE 01 [vless]"
     type: vless
-    server: 185.229.221.61
+    server: 192.178.41.13
     port: "443"
-    uuid: 109bf263-84ae-4383-a535-9aa3afc41fea
-    network: tcp
+    uuid: 800a232e-97a0-4025-a3ab-afe7636ccacb
+    network: ws
     tls: true
     udp: true
-    flow: xtls-rprx-vision
-    servername: app.mediarice.com
+    servername: play.google.com
     client-fingerprint: firefox
+    alpn:
+      - http/1.1
+    ws-opts:
+      path: /
+      headers:
+        Host: tm-google-cloud-304667657444.europe-west3.run.app
   - name: " US 02 [vless]"
     type: vless
     server: 34.31.250.243
@@ -44,7 +49,38 @@ proxies:
       short-id: af7c64
     servername: www.apple.com
     client-fingerprint: chrome
-  - name: " US 04 [hysteria2]"
+  - name: " DE 04 [vmess]"
+    type: vmess
+    server: smarty.co.uk.elsherif123.online
+    port: "443"
+    uuid: 8870c04f-fb75-456f-ae9d-b8a189ccd3ef
+    alterId: "0"
+    cipher: auto
+    udp: true
+    tls: true
+    servername: smarty.co.uk.elsherif123.online
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /vmess
+      headers:
+        Host: smarty.co.uk.elsherif123.online
+  - name: " DE 05 [vmess]"
+    type: vmess
+    server: smarty.co.uk.elsherif123.online
+    port: "80"
+    uuid: 8870c04f-fb75-456f-ae9d-b8a189ccd3ef
+    alterId: "0"
+    cipher: auto
+    udp: true
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /vmess
+      headers:
+        Host: smarty.co.uk.elsherif123.online
+  - name: " US 06 [hysteria2]"
     type: hysteria2
     server: 82.41.188.213
     port: "26023"
@@ -52,7 +88,7 @@ proxies:
     sni: us17.h1cloud.asia
     skip-cert-verify: true
     udp: true
-  - name: " FI 05 [hy2]"
+  - name: " FI 07 [hy2]"
     type: hysteria2
     server: 152.234.218.131
     port: "24446"
@@ -60,49 +96,68 @@ proxies:
     sni: maps.google.com
     skip-cert-verify: true
     udp: true
-  - name: " DE 06 [vless]"
-    type: vless
-    server: 192.178.41.13
-    port: "443"
-    uuid: 800a232e-97a0-4025-a3ab-afe7636ccacb
-    network: ws
-    tls: true
+  - name: " JP 08 [vmess]"
+    type: vmess
+    server: 107.149.185.250
+    port: "8080"
+    uuid: 65a370e8-0b7b-484d-8a46-a81288eed513
+    alterId: "0"
+    cipher: auto
     udp: true
-    servername: play.google.com
-    client-fingerprint: firefox
-    alpn:
-      - http/1.1
+    client-fingerprint: chrome
+    network: ws
     ws-opts:
-      path: /
-      headers:
-        Host: tm-google-cloud-304667657444.europe-west3.run.app
-  - name: " VN 07 [vless]"
+      path: /vmess
+  - name: " SE 09 [vless]"
     type: vless
-    server: prem-n1.go-cdn.dev
-    port: "34038"
-    uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0616
+    server: 185.229.221.61
+    port: "443"
+    uuid: 109bf263-84ae-4383-a535-9aa3afc41fea
     network: tcp
     tls: true
     udp: true
     flow: xtls-rprx-vision
-    servername: prem.pythoncdn.com
-    skip-cert-verify: true
-    client-fingerprint: chrome
-  - name: " MD 08 [vless]"
+    servername: app.mediarice.com
+    client-fingerprint: firefox
+  - name: " SE 10 [vless]"
     type: vless
-    server: 195.20.19.203
+    server: se-video.lalibobi.online
     port: "443"
-    uuid: 0bffd813-8ab5-490d-8a75-681661ca5481
+    uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa
     network: tcp
     tls: true
     udp: true
     flow: xtls-rprx-vision
     reality-opts:
-      public-key: NZyZcaGHgMSukCFHiZp2wFpAjqtZ-Ygpp0TPyVbpU1s
-      short-id: 5b98ad2859b5669b
-    servername: www.ubuntu.com
+      public-key: W8IUMiPdyrKVUcz4GPA6FHCOpZvYKcosQEC43nOXAic
+      short-id: 6cd06c49787c4a35
+    servername: se-video.lalibobi.online
+    client-fingerprint: firefox
+  - name: " IT 11 [vmess]"
+    type: vmess
+    server: 202.50.253.78
+    port: "11371"
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: "0"
+    cipher: auto
+    udp: true
+    tls: true
+    servername: 202.50.253.78
+    skip-cert-verify: true
     client-fingerprint: chrome
-  - name: " US 09 [vless]"
+  - name: " IT 12 [vmess]"
+    type: vmess
+    server: 202.50.253.60
+    port: "11371"
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: "0"
+    cipher: auto
+    udp: true
+    tls: true
+    servername: 202.50.253.60
+    skip-cert-verify: true
+    client-fingerprint: chrome
+  - name: " US 13 [vless]"
     type: vless
     server: 162.159.249.219
     port: "443"
@@ -116,7 +171,7 @@ proxies:
       path: /usJ7vui
       headers:
         Host: shazam.wbciran.com
-  - name: " SG 10 [vless]"
+  - name: " SG 14 [vless]"
     type: vless
     server: 162.159.152.81
     port: "443"
@@ -141,32 +196,40 @@ proxy-groups:
     tolerance: 80
     lazy: false
     proxies:
-      - " SE 01 [vless]"
+      - " DE 01 [vless]"
       - " US 02 [vless]"
       - " TW 03 [vless]"
-      - " US 04 [hysteria2]"
-      - " FI 05 [hy2]"
-      - " DE 06 [vless]"
-      - " VN 07 [vless]"
-      - " MD 08 [vless]"
-      - " US 09 [vless]"
-      - " SG 10 [vless]"
+      - " DE 04 [vmess]"
+      - " DE 05 [vmess]"
+      - " US 06 [hysteria2]"
+      - " FI 07 [hy2]"
+      - " JP 08 [vmess]"
+      - " SE 09 [vless]"
+      - " SE 10 [vless]"
+      - " IT 11 [vmess]"
+      - " IT 12 [vmess]"
+      - " US 13 [vless]"
+      - " SG 14 [vless]"
   - name: FALLBACK
     type: fallback
     url: 'https://www.gstatic.com/generate_204'
     interval: 120
     proxies:
       - AUTO
-      - " SE 01 [vless]"
+      - " DE 01 [vless]"
       - " US 02 [vless]"
       - " TW 03 [vless]"
-      - " US 04 [hysteria2]"
-      - " FI 05 [hy2]"
-      - " DE 06 [vless]"
-      - " VN 07 [vless]"
-      - " MD 08 [vless]"
-      - " US 09 [vless]"
-      - " SG 10 [vless]"
+      - " DE 04 [vmess]"
+      - " DE 05 [vmess]"
+      - " US 06 [hysteria2]"
+      - " FI 07 [hy2]"
+      - " JP 08 [vmess]"
+      - " SE 09 [vless]"
+      - " SE 10 [vless]"
+      - " IT 11 [vmess]"
+      - " IT 12 [vmess]"
+      - " US 13 [vless]"
+      - " SG 14 [vless]"
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT
