@@ -35,7 +35,67 @@ proxies:
       short-id: 404101ae
     servername: apple.com
     client-fingerprint: chrome
-  - name: " SG 03 [vless]"
+  - name: " PL 03 [vless]"
+    type: vless
+    server: 142.251.154.158
+    port: "443"
+    uuid: 800a232e-97a0-4025-a3ab-afe7636ccacb
+    network: ws
+    tls: true
+    udp: true
+    servername: www.google.com
+    client-fingerprint: firefox
+    alpn:
+      - http/1.1
+    ws-opts:
+      path: /
+      headers:
+        Host: tm-google-cloud-129624482720.europe-central2.run.app
+  - name: " HK 04 [vless]"
+    type: vless
+    server: prem-n1.go-cdn.dev
+    port: "34038"
+    uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0282
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: prem.pythoncdn.com
+    skip-cert-verify: true
+    client-fingerprint: chrome
+  - name: " GB 05 [vless]"
+    type: vless
+    server: prem-n1.go-cdn.dev
+    port: "34038"
+    uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0566
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: prem.pythoncdn.com
+    skip-cert-verify: true
+    client-fingerprint: chrome
+  - name: " TW 06 [vless]"
+    type: vless
+    server: prem-n1.go-cdn.dev
+    port: "34038"
+    uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0556
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: prem.pythoncdn.com
+    skip-cert-verify: true
+    client-fingerprint: chrome
+  - name: " US 07 [hysteria2]"
+    type: hysteria2
+    server: 82.41.188.213
+    port: "26023"
+    password: ytH68qMBjuAqCoht
+    sni: us17.h1cloud.asia
+    skip-cert-verify: true
+    udp: true
+  - name: " SG 08 [vless]"
     type: vless
     server: prem-n1.go-cdn.dev
     port: "34038"
@@ -48,19 +108,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     packet-encoding: xudp
-  - name: " GB 04 [vless]"
-    type: vless
-    server: prem-n1.go-cdn.dev
-    port: "34038"
-    uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0566
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    servername: prem.pythoncdn.com
-    skip-cert-verify: true
-    client-fingerprint: chrome
-  - name: " VN 05 [vless]"
+  - name: " VN 09 [vless]"
     type: vless
     server: prem-n1.go-cdn.dev
     port: "34038"
@@ -72,15 +120,7 @@ proxies:
     servername: prem.pythoncdn.com
     skip-cert-verify: true
     client-fingerprint: chrome
-  - name: " US 06 [hysteria2]"
-    type: hysteria2
-    server: 82.41.188.213
-    port: "26023"
-    password: ytH68qMBjuAqCoht
-    sni: us17.h1cloud.asia
-    skip-cert-verify: true
-    udp: true
-  - name: " FR 07 [vless]"
+  - name: " FR 10 [vless]"
     type: vless
     server: prem-n1.go-cdn.dev
     port: "34038"
@@ -92,7 +132,7 @@ proxies:
     servername: prem.pythoncdn.com
     skip-cert-verify: true
     client-fingerprint: chrome
-  - name: " EE 08 [trojan]"
+  - name: " EE 11 [trojan]"
     type: trojan
     server: 78.40.209.171
     port: "443"
@@ -106,7 +146,7 @@ proxies:
     network: grpc
     grpc-opts:
       grpc-service-name: ajv
-  - name: " US 09 [vless]"
+  - name: " US 12 [vless]"
     type: vless
     server: 162.159.249.219
     port: "443"
@@ -120,7 +160,7 @@ proxies:
       path: /usJ7vui
       headers:
         Host: shazam.wbciran.com
-  - name: " SG 10 [vless]"
+  - name: " SG 13 [vless]"
     type: vless
     server: 162.159.152.81
     port: "443"
@@ -147,14 +187,17 @@ proxy-groups:
     proxies:
       - " DE 01 [vless]"
       - " US 02 [vless]"
-      - " SG 03 [vless]"
-      - " GB 04 [vless]"
-      - " VN 05 [vless]"
-      - " US 06 [hysteria2]"
-      - " FR 07 [vless]"
-      - " EE 08 [trojan]"
-      - " US 09 [vless]"
-      - " SG 10 [vless]"
+      - " PL 03 [vless]"
+      - " HK 04 [vless]"
+      - " GB 05 [vless]"
+      - " TW 06 [vless]"
+      - " US 07 [hysteria2]"
+      - " SG 08 [vless]"
+      - " VN 09 [vless]"
+      - " FR 10 [vless]"
+      - " EE 11 [trojan]"
+      - " US 12 [vless]"
+      - " SG 13 [vless]"
   - name: FALLBACK
     type: fallback
     url: 'https://www.gstatic.com/generate_204'
@@ -163,14 +206,17 @@ proxy-groups:
       - AUTO
       - " DE 01 [vless]"
       - " US 02 [vless]"
-      - " SG 03 [vless]"
-      - " GB 04 [vless]"
-      - " VN 05 [vless]"
-      - " US 06 [hysteria2]"
-      - " FR 07 [vless]"
-      - " EE 08 [trojan]"
-      - " US 09 [vless]"
-      - " SG 10 [vless]"
+      - " PL 03 [vless]"
+      - " HK 04 [vless]"
+      - " GB 05 [vless]"
+      - " TW 06 [vless]"
+      - " US 07 [hysteria2]"
+      - " SG 08 [vless]"
+      - " VN 09 [vless]"
+      - " FR 10 [vless]"
+      - " EE 11 [trojan]"
+      - " US 12 [vless]"
+      - " SG 13 [vless]"
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT
