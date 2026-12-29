@@ -26,7 +26,7 @@
  ],
  "outbounds": [
   {
-   "tag": "node-1",
+   "tag": "node-2",
    "protocol": "vless",
    "settings": {
     "vnext": [
@@ -59,37 +59,7 @@
    }
   },
   {
-   "tag": "node-2",
-   "protocol": "vless",
-   "settings": {
-    "vnext": [
-     {
-      "address": "162.159.249.219",
-      "port": 443,
-      "users": [
-       {
-        "id": "b538377e-c372-414d-bd02-becfed21852f",
-        "encryption": "none"
-       }
-      ]
-     }
-    ]
-   },
-   "streamSettings": {
-    "security": "tls",
-    "tlsSettings": {
-     "serverName": "shazam.wbciran.com",
-     "fingerprint": "chrome"
-    },
-    "network": "ws",
-    "wsSettings": {
-     "path": "/usJ7vui",
-     "host": "shazam.wbciran.com"
-    }
-   }
-  },
-  {
-   "tag": "node-4",
+   "tag": "node-3",
    "protocol": "vless",
    "settings": {
     "vnext": [
@@ -124,6 +94,36 @@
    "settings": {
     "vnext": [
      {
+      "address": "35.236.181.93",
+      "port": 443,
+      "users": [
+       {
+        "id": "e3c64d9b-ae65-4c95-b262-0821b77d0b69",
+        "encryption": "none",
+        "flow": "xtls-rprx-vision"
+       }
+      ]
+     }
+    ]
+   },
+   "streamSettings": {
+    "security": "reality",
+    "realitySettings": {
+     "serverName": "www.apple.com",
+     "fingerprint": "chrome",
+     "publicKey": "uIIATCsIbBkFm2RPUL6ZS4dGnebgpuZT__F-ZFY2j3U",
+     "shortId": "af7c64",
+     "spiderX": "/"
+    },
+    "network": "raw"
+   }
+  },
+  {
+   "tag": "node-8",
+   "protocol": "vless",
+   "settings": {
+    "vnext": [
+     {
       "address": "185.147.26.218",
       "port": 8443,
       "users": [
@@ -152,7 +152,7 @@
    }
   },
   {
-   "tag": "node-6",
+   "tag": "node-9",
    "protocol": "vless",
    "settings": {
     "vnext": [
@@ -185,7 +185,7 @@
    }
   },
   {
-   "tag": "node-7",
+   "tag": "node-10",
    "protocol": "vless",
    "settings": {
     "vnext": [
@@ -214,108 +214,6 @@
     "xhttpSettings": {
      "path": "/",
      "host": "sso.illusion-id.ru",
-     "mode": "auto"
-    }
-   }
-  },
-  {
-   "tag": "node-8",
-   "protocol": "vless",
-   "settings": {
-    "vnext": [
-     {
-      "address": "212.233.90.107",
-      "port": 443,
-      "users": [
-       {
-        "id": "7391251d-3794-4065-bdb1-45a731bcd38a",
-        "encryption": "none"
-       }
-      ]
-     }
-    ]
-   },
-   "streamSettings": {
-    "security": "reality",
-    "realitySettings": {
-     "serverName": "www.amd.com",
-     "fingerprint": "firefox",
-     "publicKey": "E117U_Otd3wOQ5Vzc6HuwfyT63PhLVchYdVgW0WgQS4",
-     "shortId": "fd1b",
-     "spiderX": "/"
-    },
-    "network": "xhttp",
-    "xhttpSettings": {
-     "path": "/90008b2c3cc8",
-     "mode": "auto"
-    }
-   }
-  },
-  {
-   "tag": "node-9",
-   "protocol": "vless",
-   "settings": {
-    "vnext": [
-     {
-      "address": "5.175.252.149",
-      "port": 443,
-      "users": [
-       {
-        "id": "668933a2-7f52-4ac4-8510-77d348ab87d1",
-        "encryption": "none"
-       }
-      ]
-     }
-    ]
-   },
-   "streamSettings": {
-    "security": "reality",
-    "realitySettings": {
-     "serverName": "club.schoolpanel.sbs",
-     "fingerprint": "edge",
-     "publicKey": "QlWwczN3zLnzb6H5EwO3nZPdkEI1FRN0ElDR0Suzaj0",
-     "shortId": "116abfaf1234a895",
-     "spiderX": "/"
-    },
-    "network": "xhttp",
-    "xhttpSettings": {
-     "path": "/acaa9a/f6ac4b60a9cc",
-     "host": "club.schoolpanel.sbs",
-     "mode": "auto"
-    }
-   }
-  },
-  {
-   "tag": "node-10",
-   "protocol": "vless",
-   "settings": {
-    "vnext": [
-     {
-      "address": "85.192.29.175",
-      "port": 8444,
-      "users": [
-       {
-        "id": "cdd21509-9f2a-4835-a40f-448d2b4f1db7",
-        "encryption": "none"
-       }
-      ]
-     }
-    ]
-   },
-   "streamSettings": {
-    "security": "tls",
-    "tlsSettings": {
-     "serverName": "nl-301-hluq.tunel-to-russia.site",
-     "fingerprint": "firefox",
-     "alpn": [
-      "h2",
-      "http/1.1"
-     ]
-    },
-    "network": "xhttp",
-    "xhttpSettings": {
-     "path": "/xh",
-     "host": "nl-301-hluq.tunel-to-russia.site",
      "mode": "auto"
     }
    }
@@ -355,6 +253,75 @@
   },
   {
    "tag": "node-12",
+   "protocol": "vless",
+   "settings": {
+    "vnext": [
+     {
+      "address": "5.175.252.149",
+      "port": 443,
+      "users": [
+       {
+        "id": "668933a2-7f52-4ac4-8510-77d348ab87d1",
+        "encryption": "none"
+       }
+      ]
+     }
+    ]
+   },
+   "streamSettings": {
+    "security": "reality",
+    "realitySettings": {
+     "serverName": "club.schoolpanel.sbs",
+     "fingerprint": "edge",
+     "publicKey": "QlWwczN3zLnzb6H5EwO3nZPdkEI1FRN0ElDR0Suzaj0",
+     "shortId": "116abfaf1234a895",
+     "spiderX": "/"
+    },
+    "network": "xhttp",
+    "xhttpSettings": {
+     "path": "/acaa9a/f6ac4b60a9cc",
+     "host": "club.schoolpanel.sbs",
+     "mode": "auto"
+    }
+   }
+  },
+  {
+   "tag": "node-13",
+   "protocol": "vless",
+   "settings": {
+    "vnext": [
+     {
+      "address": "85.192.29.175",
+      "port": 8444,
+      "users": [
+       {
+        "id": "cdd21509-9f2a-4835-a40f-448d2b4f1db7",
+        "encryption": "none"
+       }
+      ]
+     }
+    ]
+   },
+   "streamSettings": {
+    "security": "tls",
+    "tlsSettings": {
+     "serverName": "nl-301-hluq.tunel-to-russia.site",
+     "fingerprint": "firefox",
+     "alpn": [
+      "h2",
+      "http/1.1"
+     ]
+    },
+    "network": "xhttp",
+    "xhttpSettings": {
+     "path": "/xh",
+     "host": "nl-301-hluq.tunel-to-russia.site",
+     "mode": "auto"
+    }
+   }
+  },
+  {
+   "tag": "node-14",
    "protocol": "vless",
    "settings": {
     "vnext": [
@@ -412,7 +379,7 @@
    }
   },
   {
-   "tag": "node-13",
+   "tag": "node-15",
    "protocol": "vless",
    "settings": {
     "vnext": [
@@ -445,7 +412,7 @@
    }
   },
   {
-   "tag": "node-14",
+   "tag": "node-16",
    "protocol": "vless",
    "settings": {
     "vnext": [
@@ -478,7 +445,7 @@
    }
   },
   {
-   "tag": "node-15",
+   "tag": "node-17",
    "protocol": "vless",
    "settings": {
     "vnext": [
@@ -505,7 +472,7 @@
    }
   },
   {
-   "tag": "node-16",
+   "tag": "node-18",
    "protocol": "vless",
    "settings": {
     "vnext": [
@@ -532,7 +499,7 @@
    }
   },
   {
-   "tag": "node-17",
+   "tag": "node-19",
    "protocol": "vless",
    "settings": {
     "vnext": [
@@ -565,7 +532,7 @@
    }
   },
   {
-   "tag": "node-18",
+   "tag": "node-20",
    "protocol": "vless",
    "settings": {
     "vnext": [
@@ -615,7 +582,7 @@
    }
   },
   {
-   "tag": "node-19",
+   "tag": "node-21",
    "protocol": "vless",
    "settings": {
     "vnext": [
@@ -651,7 +618,7 @@
    }
   },
   {
-   "tag": "node-20",
+   "tag": "node-22",
    "protocol": "vless",
    "settings": {
     "vnext": [
@@ -685,7 +652,43 @@
    }
   },
   {
-   "tag": "node-21",
+   "tag": "node-23",
+   "protocol": "vless",
+   "settings": {
+    "vnext": [
+     {
+      "address": "cf1.466688.xyz",
+      "port": 2083,
+      "users": [
+       {
+        "id": "019609d6-beeb-4d40-a574-604b734073cf",
+        "encryption": "mlkem768x25519plus.native.0rtt.Ej6qiVXuHk3zJ8TYzROpyIPQbFMAL94-aS7wleMmYnY"
+       }
+      ]
+     }
+    ]
+   },
+   "streamSettings": {
+    "security": "tls",
+    "tlsSettings": {
+     "serverName": "rnus1.466688.xyz",
+     "fingerprint": "chrome",
+     "alpn": [
+      "h2",
+      "http/1.1",
+      "h3"
+     ]
+    },
+    "network": "xhttp",
+    "xhttpSettings": {
+     "path": "/secure-xhttp?https://t.me/QiangLieTuiJian",
+     "host": "rnus1.466688.xyz",
+     "mode": "packet-up"
+    }
+   }
+  },
+  {
+   "tag": "node-24",
    "protocol": "vless",
    "settings": {
     "vnext": [
@@ -714,6 +717,39 @@
    }
   },
   {
+   "tag": "node-25",
+   "protocol": "vless",
+   "settings": {
+    "vnext": [
+     {
+      "address": "45.90.247.247",
+      "port": 8444,
+      "users": [
+       {
+        "id": "1b0b3960-e276-404d-8c2c-bb18929773af",
+        "encryption": "none"
+       }
+      ]
+     }
+    ]
+   },
+   "streamSettings": {
+    "security": "reality",
+    "realitySettings": {
+     "serverName": "fast-speed.online",
+     "fingerprint": "firefox",
+     "publicKey": "qAdvhy4qsi8Puo9Usbo5ijLuBq3G0F0r6PsnNEh0S1g",
+     "shortId": "7c3f9a21",
+     "spiderX": "/"
+    },
+    "network": "xhttp",
+    "xhttpSettings": {
+     "path": "/ro-a3f6d46524a9",
+     "mode": "auto"
+    }
+   }
+  },
+  {
    "tag": "direct",
    "protocol": "freedom"
   }
@@ -726,7 +762,7 @@
      "socks-in",
      "redirect-in"
     ],
-    "outboundTag": "node-1"
+    "outboundTag": "node-2"
    }
   ]
  }

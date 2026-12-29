@@ -39,6 +39,19 @@
   "endpoints": [],
   "outbounds": [
     {
+      "type": "vmess",
+      "server": "104.247.222.26",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com"
+      },
+      "tag": "vmes-0"
+    },
+    {
       "type": "vless",
       "server": "34.31.250.243",
       "server_port": 49202,
@@ -58,7 +71,51 @@
         },
         "record_fragment": true
       },
-      "tag": "vles-0"
+      "tag": "vles-1"
+    },
+    {
+      "type": "vless",
+      "server": "104.247.222.25",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "record_fragment": true
+      },
+      "tag": "vles-2"
+    },
+    {
+      "type": "vless",
+      "server": "104.247.222.16",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "record_fragment": true
+      },
+      "tag": "vles-3"
     },
     {
       "type": "vless",
@@ -81,64 +138,29 @@
           "Host": "shazam.wbciran.com"
         }
       },
-      "tag": "vles-1"
-    },
-    {
-      "type": "vless",
-      "server": "104.247.222.16",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        },
-        "record_fragment": true
-      },
-      "tag": "vles-2"
-    },
-    {
-      "type": "vmess",
-      "server": "104.247.222.26",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com"
-      },
-      "tag": "vmes-3"
-    },
-    {
-      "type": "vless",
-      "server": "104.247.222.25",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        },
-        "record_fragment": true
-      },
       "tag": "vles-4"
+    },
+    {
+      "type": "vless",
+      "server": "35.236.181.93",
+      "server_port": 443,
+      "uuid": "e3c64d9b-ae65-4c95-b262-0821b77d0b69",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "uIIATCsIbBkFm2RPUL6ZS4dGnebgpuZT__F-ZFY2j3U",
+          "short_id": "af7c64"
+        },
+        "record_fragment": true
+      },
+      "tag": "vles-5"
     },
     {
       "type": "anytls",
@@ -164,10 +186,10 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "vles-0",
+        "vmes-0",
         "vles-1",
         "vles-2",
-        "vmes-3",
+        "vles-3",
         "vles-4"
       ],
       "url": "https://api.telegram.org/",
@@ -181,10 +203,11 @@
       "tag": "gcp-auto",
       "outbounds": [
         "anyt-8",
-        "vles-0",
+        "vmes-0",
+        "vles-1",
         "vles-2",
-        "vmes-3",
-        "vles-4"
+        "vles-3",
+        "vles-5"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -196,10 +219,10 @@
       "type": "urltest",
       "tag": "video-auto",
       "outbounds": [
-        "vles-0",
+        "vmes-0",
         "vles-1",
         "vles-2",
-        "vmes-3",
+        "vles-3",
         "vles-4"
       ],
       "url": "https://www.gstatic.com/generate_204",
@@ -214,10 +237,10 @@
       "outbounds": [
         "video-auto",
         "auto",
-        "vles-0",
+        "vmes-0",
         "vles-1",
         "vles-2",
-        "vmes-3",
+        "vles-3",
         "vles-4"
       ],
       "default": "video-auto"
@@ -228,10 +251,10 @@
       "outbounds": [
         "video-auto",
         "auto",
-        "vles-0",
+        "vmes-0",
         "vles-1",
         "vles-2",
-        "vmes-3",
+        "vles-3",
         "vles-4"
       ],
       "default": "video-auto"
@@ -241,10 +264,11 @@
       "tag": "gcp",
       "outbounds": [
         "anyt-8",
-        "vles-0",
+        "vmes-0",
+        "vles-1",
         "vles-2",
-        "vmes-3",
-        "vles-4",
+        "vles-3",
+        "vles-5",
         "gcp-auto",
         "auto"
       ],
@@ -255,11 +279,12 @@
       "tag": "proxy",
       "outbounds": [
         "auto",
-        "vles-0",
+        "vmes-0",
         "vles-1",
         "vles-2",
-        "vmes-3",
+        "vles-3",
         "vles-4",
+        "vles-5",
         "anyt-8"
       ],
       "default": "auto"
