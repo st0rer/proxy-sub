@@ -5,19 +5,18 @@ log-level: info
 ipv6: false
 
 proxies:
-  - name: " US 01 [vless]"
+  - name: " GB 01 [vless]"
     type: vless
-    server: 34.31.250.243
-    port: "49202"
-    uuid: 65cce62b-c419-4c6b-9471-7f909217ac49
+    server: gdd-uk.ok-habits.xyz
+    port: "443"
+    uuid: f1dbff03-6b63-47aa-b7e9-9722beb5d9c6
     network: tcp
     tls: true
     udp: true
-    flow: xtls-rprx-vision
     reality-opts:
-      public-key: 2oShGm2uYyfEGfUYqWTrtH8XFVga6Q5K2COdR0GyXWI
-      short-id: 404101ae
-    servername: apple.com
+      public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+      short-id: db04ce8bdb8900f1
+    servername: 1.1.1.1
     client-fingerprint: chrome
   - name: " FR 02 [vless]"
     type: vless
@@ -41,14 +40,20 @@ proxies:
     cipher: rc4-md5
     password: 14fFPrbezE3HDZzsMOr6
     udp: true
-  - name: " US 04 [hysteria2]"
-    type: hysteria2
-    server: 82.41.188.213
-    port: "26023"
-    password: ytH68qMBjuAqCoht
-    sni: us17.h1cloud.asia
-    skip-cert-verify: true
+  - name: " US 04 [vless]"
+    type: vless
+    server: 34.31.250.243
+    port: "49202"
+    uuid: 65cce62b-c419-4c6b-9471-7f909217ac49
+    network: tcp
+    tls: true
     udp: true
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: 2oShGm2uYyfEGfUYqWTrtH8XFVga6Q5K2COdR0GyXWI
+      short-id: 404101ae
+    servername: apple.com
+    client-fingerprint: chrome
   - name: " DE 05 [vless]"
     type: vless
     server: 194.77.69.204
@@ -93,21 +98,7 @@ proxies:
       short-id: 5b98ad2859b5669b
     servername: www.ubuntu.com
     client-fingerprint: chrome
-  - name: " ES 08 [vless]"
-    type: vless
-    server: 94.249.176.45
-    port: "443"
-    uuid: 06285b43-b428-4512-9e49-715154406d4a
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: 6Rsny92BIrTdJ5B-ulcFeBkVpMkRvhygYUKgqjyowGc
-      short-id: 3934f1af744c49b9
-    servername: cache2-mad1.steamcontent.com
-    client-fingerprint: firefox
-  - name: " GB 09 [vless]"
+  - name: " GB 08 [vless]"
     type: vless
     server: 82.202.182.60
     port: "443"
@@ -122,7 +113,7 @@ proxies:
     client-fingerprint: firefox
     grpc-opts:
       grpc-service-name: google.storage.v2.Storage
-  - name: " JP 10 [vmess]"
+  - name: " JP 09 [vmess]"
     type: vmess
     server: 107.149.185.250
     port: "8080"
@@ -134,7 +125,7 @@ proxies:
     network: ws
     ws-opts:
       path: /vmess
-  - name: " DE 11 [vmess]"
+  - name: " DE 10 [vmess]"
     type: vmess
     server: smarty.co.uk.elsherif123.online
     port: "80"
@@ -148,7 +139,7 @@ proxies:
       path: /vmess
       headers:
         Host: smarty.co.uk.elsherif123.online
-  - name: " US 12 [vless]"
+  - name: " US 11 [vless]"
     type: vless
     server: 162.159.249.219
     port: "443"
@@ -171,36 +162,34 @@ proxy-groups:
     tolerance: 80
     lazy: false
     proxies:
-      - " US 01 [vless]"
+      - " GB 01 [vless]"
       - " FR 02 [vless]"
       - " US 03 [ss]"
-      - " US 04 [hysteria2]"
+      - " US 04 [vless]"
       - " DE 05 [vless]"
       - " TW 06 [vless]"
       - " MD 07 [vless]"
-      - " ES 08 [vless]"
-      - " GB 09 [vless]"
-      - " JP 10 [vmess]"
-      - " DE 11 [vmess]"
-      - " US 12 [vless]"
+      - " GB 08 [vless]"
+      - " JP 09 [vmess]"
+      - " DE 10 [vmess]"
+      - " US 11 [vless]"
   - name: FALLBACK
     type: fallback
     url: 'https://www.gstatic.com/generate_204'
     interval: 120
     proxies:
       - AUTO
-      - " US 01 [vless]"
+      - " GB 01 [vless]"
       - " FR 02 [vless]"
       - " US 03 [ss]"
-      - " US 04 [hysteria2]"
+      - " US 04 [vless]"
       - " DE 05 [vless]"
       - " TW 06 [vless]"
       - " MD 07 [vless]"
-      - " ES 08 [vless]"
-      - " GB 09 [vless]"
-      - " JP 10 [vmess]"
-      - " DE 11 [vmess]"
-      - " US 12 [vless]"
+      - " GB 08 [vless]"
+      - " JP 09 [vmess]"
+      - " DE 10 [vmess]"
+      - " US 11 [vless]"
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT

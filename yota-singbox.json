@@ -46,13 +46,12 @@
     {
       "type": "vless",
       "tag": "node-1",
-      "server": "34.31.250.243",
-      "server_port": 49202,
-      "uuid": "65cce62b-c419-4c6b-9471-7f909217ac49",
-      "flow": "xtls-rprx-vision",
+      "server": "gdd-uk.ok-habits.xyz",
+      "server_port": 443,
+      "uuid": "f1dbff03-6b63-47aa-b7e9-9722beb5d9c6",
       "tls": {
         "enabled": true,
-        "server_name": "apple.com",
+        "server_name": "1.1.1.1",
         "insecure": false,
         "utls": {
           "enabled": true,
@@ -61,8 +60,8 @@
         "record_fragment": true,
         "reality": {
           "enabled": true,
-          "public_key": "2oShGm2uYyfEGfUYqWTrtH8XFVga6Q5K2COdR0GyXWI",
-          "short_id": "404101ae"
+          "public_key": "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI",
+          "short_id": "db04ce8bdb8900f1"
         }
       }
     },
@@ -101,18 +100,26 @@
       "password": "14fFPrbezE3HDZzsMOr6"
     },
     {
-      "type": "hysteria2",
+      "type": "vless",
       "tag": "node-4",
-      "server": "82.41.188.213",
-      "server_port": 26023,
-      "password": "ytH68qMBjuAqCoht",
+      "server": "34.31.250.243",
+      "server_port": 49202,
+      "uuid": "65cce62b-c419-4c6b-9471-7f909217ac49",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "us17.h1cloud.asia",
-        "insecure": true,
-        "alpn": [
-          "h3"
-        ]
+        "server_name": "apple.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "record_fragment": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "2oShGm2uYyfEGfUYqWTrtH8XFVga6Q5K2COdR0GyXWI",
+          "short_id": "404101ae"
+        }
       }
     },
     {
@@ -191,29 +198,6 @@
     {
       "type": "vless",
       "tag": "node-8",
-      "server": "94.249.176.45",
-      "server_port": 443,
-      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cache2-mad1.steamcontent.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "record_fragment": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "6Rsny92BIrTdJ5B-ulcFeBkVpMkRvhygYUKgqjyowGc",
-          "short_id": "3934f1af744c49b9"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-9",
       "server": "82.202.182.60",
       "server_port": 443,
       "uuid": "70846b91-caf2-4372-ac6b-f767879dd3a9",
@@ -239,7 +223,7 @@
     },
     {
       "type": "vmess",
-      "tag": "node-10",
+      "tag": "node-9",
       "server": "107.149.185.250",
       "server_port": 8080,
       "uuid": "65a370e8-0b7b-484d-8a46-a81288eed513",
@@ -252,7 +236,7 @@
     },
     {
       "type": "vmess",
-      "tag": "node-11",
+      "tag": "node-10",
       "server": "smarty.co.uk.elsherif123.online",
       "server_port": 80,
       "uuid": "8870c04f-fb75-456f-ae9d-b8a189ccd3ef",
@@ -268,7 +252,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-12",
+      "tag": "node-11",
       "server": "162.159.249.219",
       "server_port": 443,
       "uuid": "b538377e-c372-414d-bd02-becfed21852f",
@@ -304,8 +288,7 @@
         "node-8",
         "node-9",
         "node-10",
-        "node-11",
-        "node-12"
+        "node-11"
       ],
       "url": "https://api.telegram.org/",
       "interval": "8m",
@@ -328,8 +311,7 @@
         "node-8",
         "node-9",
         "node-10",
-        "node-11",
-        "node-12"
+        "node-11"
       ],
       "default": "auto"
     },
