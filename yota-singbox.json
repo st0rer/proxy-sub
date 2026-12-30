@@ -69,13 +69,31 @@
     {
       "type": "vless",
       "tag": "node-2",
-      "server": "35.229.169.241",
+      "server": "app.streamru33.net",
       "server_port": 443,
-      "uuid": "027a77be-3507-48c5-bf61-ff4c38cdb5e0",
+      "uuid": "109bf263-84ae-4383-a535-9aa3afc41fea",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.intel.com",
+        "server_name": "app.streamru33.net",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "record_fragment": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "node-3",
+      "server": "34.31.250.243",
+      "server_port": 49202,
+      "uuid": "65cce62b-c419-4c6b-9471-7f909217ac49",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "apple.com",
         "insecure": false,
         "utls": {
           "enabled": true,
@@ -84,14 +102,55 @@
         "record_fragment": true,
         "reality": {
           "enabled": true,
-          "public_key": "x0wk_mbiSjWea0E9WVxjIsr7N6EJeC08GQx7mL29JEE",
-          "short_id": "4f7bc5f8990f34c1"
+          "public_key": "2oShGm2uYyfEGfUYqWTrtH8XFVga6Q5K2COdR0GyXWI",
+          "short_id": "404101ae"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "node-4",
+      "server": "85.155.149.63",
+      "server_port": 443,
+      "uuid": "109bf263-84ae-4383-a535-9aa3afc41fea",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "app.meredstream.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "record_fragment": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "node-5",
+      "server": "35.178.25.135",
+      "server_port": 443,
+      "uuid": "464a5541-f5b0-436c-8a6c-10c8e1a82f32",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.hendy.co.uk",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "record_fragment": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "dBz_lTdwq2oEecsl-6WfwS4guryrVEp6jvtVFzeiTHM",
+          "short_id": "a5e62406c8a34a7f"
         }
       }
     },
     {
       "type": "shadowsocks",
-      "tag": "node-3",
+      "tag": "node-6",
       "server": "23.251.121.242",
       "server_port": 8080,
       "method": "rc4-md5",
@@ -99,7 +158,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-4",
+      "tag": "node-7",
       "server": "34.31.250.243",
       "server_port": 49202,
       "uuid": "65cce62b-c419-4c6b-9471-7f909217ac49",
@@ -122,30 +181,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-5",
-      "server": "34.31.250.243",
-      "server_port": 49202,
-      "uuid": "65cce62b-c419-4c6b-9471-7f909217ac49",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "apple.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "record_fragment": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "2oShGm2uYyfEGfUYqWTrtH8XFVga6Q5K2COdR0GyXWI",
-          "short_id": "404101ae"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "node-6",
+      "tag": "node-8",
       "server": "195.20.19.203",
       "server_port": 443,
       "uuid": "0bffd813-8ab5-490d-8a75-681661ca5481",
@@ -168,7 +204,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-7",
+      "tag": "node-9",
       "server": "82.202.182.60",
       "server_port": 443,
       "uuid": "70846b91-caf2-4372-ac6b-f767879dd3a9",
@@ -194,7 +230,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-8",
+      "tag": "node-10",
       "server": "94.249.176.45",
       "server_port": 443,
       "uuid": "06285b43-b428-4512-9e49-715154406d4a",
@@ -216,8 +252,45 @@
       }
     },
     {
+      "type": "trojan",
+      "tag": "node-11",
+      "server": "blue.northsmarty.co.uk",
+      "server_port": 443,
+      "password": "bb32c9dc-ccfa-44c3-bccb-d90a612fb3ca",
+      "tls": {
+        "enabled": true,
+        "server_name": "blue.northsmarty.co.uk",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "record_fragment": true
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "trojan-grpc"
+      }
+    },
+    {
       "type": "vmess",
-      "tag": "node-9",
+      "tag": "node-12",
+      "server": "blue.northsmarty.co.uk",
+      "server_port": 80,
+      "uuid": "69b57f8c-2dba-4dba-9eed-74bd932ef1cb",
+      "security": "auto",
+      "alter_id": 0,
+      "transport": {
+        "type": "ws",
+        "path": "/vmess",
+        "headers": {
+          "Host": "blue.northsmarty.co.uk"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "node-13",
       "server": "107.149.185.250",
       "server_port": 8080,
       "uuid": "65a370e8-0b7b-484d-8a46-a81288eed513",
@@ -230,7 +303,7 @@
     },
     {
       "type": "vmess",
-      "tag": "node-10",
+      "tag": "node-14",
       "server": "smarty.co.uk.elsherif123.online",
       "server_port": 80,
       "uuid": "8870c04f-fb75-456f-ae9d-b8a189ccd3ef",
@@ -246,7 +319,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-11",
+      "tag": "node-15",
       "server": "162.159.249.219",
       "server_port": 443,
       "uuid": "b538377e-c372-414d-bd02-becfed21852f",
@@ -270,7 +343,7 @@
     },
     {
       "type": "vless",
-      "tag": "node-12",
+      "tag": "node-16",
       "server": "162.159.249.219",
       "server_port": 443,
       "uuid": "b538377e-c372-414d-bd02-becfed21852f",
@@ -307,7 +380,11 @@
         "node-9",
         "node-10",
         "node-11",
-        "node-12"
+        "node-12",
+        "node-13",
+        "node-14",
+        "node-15",
+        "node-16"
       ],
       "url": "https://api.telegram.org/",
       "interval": "8m",
@@ -331,7 +408,11 @@
         "node-9",
         "node-10",
         "node-11",
-        "node-12"
+        "node-12",
+        "node-13",
+        "node-14",
+        "node-15",
+        "node-16"
       ],
       "default": "auto"
     },
