@@ -46,6 +46,27 @@
  "outbounds": [
   {
    "type": "vless",
+   "server": "d-df.ok-habits.xyz",
+   "server_port": 443,
+   "uuid": "f1dbff03-6b63-47aa-b7e9-9722beb5d9c6",
+   "tls": {
+    "enabled": true,
+    "server_name": "nvidia.com",
+    "utls": {
+     "enabled": true,
+     "fingerprint": "firefox"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI",
+     "short_id": "db04ce8bdb8900f1"
+    },
+    "record_fragment": true
+   },
+   "tag": "node-2"
+  },
+  {
+   "type": "vless",
    "server": "gdd-uk.ok-habits.xyz",
    "server_port": 443,
    "uuid": "f1dbff03-6b63-47aa-b7e9-9722beb5d9c6",
@@ -63,7 +84,7 @@
     },
     "record_fragment": true
    },
-   "tag": "node-1"
+   "tag": "node-3"
   },
   {
    "type": "vless",
@@ -86,7 +107,29 @@
      "Host": "shazam.wbciran.com"
     }
    },
-   "tag": "node-3"
+   "tag": "node-4"
+  },
+  {
+   "type": "vless",
+   "server": "34.31.250.243",
+   "server_port": 49202,
+   "uuid": "65cce62b-c419-4c6b-9471-7f909217ac49",
+   "flow": "xtls-rprx-vision",
+   "tls": {
+    "enabled": true,
+    "server_name": "apple.com",
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "2oShGm2uYyfEGfUYqWTrtH8XFVga6Q5K2COdR0GyXWI",
+     "short_id": "404101ae"
+    },
+    "record_fragment": true
+   },
+   "tag": "node-5"
   },
   {
    "type": "vless",
@@ -108,7 +151,7 @@
     },
     "record_fragment": true
    },
-   "tag": "node-4"
+   "tag": "node-6"
   },
   {
    "type": "vless",
@@ -133,29 +176,7 @@
     "type": "grpc",
     "service_name": "google.storage.v2.Storage"
    },
-   "tag": "node-5"
-  },
-  {
-   "type": "vless",
-   "server": "34.31.250.243",
-   "server_port": 49202,
-   "uuid": "65cce62b-c419-4c6b-9471-7f909217ac49",
-   "flow": "xtls-rprx-vision",
-   "tls": {
-    "enabled": true,
-    "server_name": "apple.com",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "2oShGm2uYyfEGfUYqWTrtH8XFVga6Q5K2COdR0GyXWI",
-     "short_id": "404101ae"
-    },
-    "record_fragment": true
-   },
-   "tag": "node-6"
+   "tag": "node-7"
   },
   {
    "type": "vless",
@@ -181,7 +202,29 @@
      "Host": "hl-api-01.cloudpeak.hosting"
     }
    },
-   "tag": "node-7"
+   "tag": "node-9"
+  },
+  {
+   "type": "vless",
+   "server": "35.229.169.241",
+   "server_port": 443,
+   "uuid": "027a77be-3507-48c5-bf61-ff4c38cdb5e0",
+   "flow": "xtls-rprx-vision",
+   "tls": {
+    "enabled": true,
+    "server_name": "www.intel.com",
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "x0wk_mbiSjWea0E9WVxjIsr7N6EJeC08GQx7mL29JEE",
+     "short_id": "4f7bc5f8990f34c1"
+    },
+    "record_fragment": true
+   },
+   "tag": "node-10"
   },
   {
    "type": "vless",
@@ -203,7 +246,7 @@
     },
     "record_fragment": true
    },
-   "tag": "node-8"
+   "tag": "node-11"
   },
   {
    "type": "vless",
@@ -228,20 +271,40 @@
     "type": "grpc",
     "service_name": "google.storage.v2.Storage"
    },
-   "tag": "node-9"
+   "tag": "node-12"
+  },
+  {
+   "type": "vless",
+   "server": "94.249.176.45",
+   "server_port": 443,
+   "uuid": "06285b43-b428-4512-9e49-715154406d4a",
+   "flow": "xtls-rprx-vision",
+   "tls": {
+    "enabled": true,
+    "server_name": "cache2-mad1.steamcontent.com",
+    "utls": {
+     "enabled": true,
+     "fingerprint": "firefox"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "6Rsny92BIrTdJ5B-ulcFeBkVpMkRvhygYUKgqjyowGc",
+     "short_id": "3934f1af744c49b9"
+    },
+    "record_fragment": true
+   },
+   "tag": "node-13"
   },
   {
    "type": "urltest",
    "tag": "auto",
    "outbounds": [
-    "node-1",
+    "node-2",
     "node-3",
     "node-4",
     "node-5",
     "node-6",
-    "node-7",
-    "node-8",
-    "node-9"
+    "node-7"
    ],
    "url": "https://www.gstatic.com/generate_204",
    "interval": "2m",
@@ -253,14 +316,17 @@
    "type": "urltest",
    "tag": "auto-all",
    "outbounds": [
-    "node-1",
+    "node-2",
     "node-3",
     "node-4",
     "node-5",
     "node-6",
     "node-7",
-    "node-8",
-    "node-9"
+    "node-9",
+    "node-10",
+    "node-11",
+    "node-12",
+    "node-13"
    ],
    "url": "https://www.gstatic.com/generate_204",
    "interval": "3m",
@@ -272,13 +338,9 @@
    "type": "urltest",
    "tag": "fast",
    "outbounds": [
-    "node-1",
+    "node-2",
     "node-3",
     "node-4",
-    "node-5",
-    "node-6",
-    "node-7",
-    "node-8",
     "node-9"
    ],
    "url": "https://www.gstatic.com/generate_204",
