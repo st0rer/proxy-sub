@@ -10,7 +10,7 @@ proxies:
     server: 34.31.250.243
     port: "49202"
     uuid: 65cce62b-c419-4c6b-9471-7f909217ac49
-    network: tcp
+    network: raw
     tls: true
     udp: true
     flow: xtls-rprx-vision
@@ -33,131 +33,7 @@ proxies:
       short-id: af7c64
     servername: www.apple.com
     client-fingerprint: chrome
-  - name: " DE 03 [hysteria2]"
-    type: hysteria2
-    server: 84.38.185.57
-    port: "36101"
-    password: "1798749581:ae0a242b-6427-4dca-917c-0a383ba9448b:zNO4bfBhfxlldXoTBnVBLDOu8b652rbu35LwpF3tgLs"
-    sni: de5.lumacache.com
-    skip-cert-verify: false
-    udp: true
-    obfs: salamander
-    obfs-password: edcb17ead27c2d7cb23b77ea296fc8cd775f29a23c407022
-    alpn:
-      - h3
-  - name: " US 04 [hysteria2]"
-    type: hysteria2
-    server: 84.38.185.57
-    port: "36117"
-    password: "1798749581:ae0a242b-6427-4dca-917c-0a383ba9448b:VWjPwSvGpRNgibkPhRmMFp_H90IqMpcurmV_yNvM2DY"
-    sni: us3.lumacache.com
-    skip-cert-verify: false
-    udp: true
-    obfs: salamander
-    obfs-password: fbc3a41c559ee748addc954c9528734684c2235f486fed5d
-    alpn:
-      - h3
-  - name: " US 05 [hysteria2]"
-    type: hysteria2
-    server: 185.137.233.132
-    port: "36112"
-    password: "1798749581:ae0a242b-6427-4dca-917c-0a383ba9448b:sB2T71rmYurZZY7Yt8nNA-onYzKjC71PG4rCyM1UcGo"
-    sni: us2.lumacache.com
-    skip-cert-verify: false
-    udp: true
-    obfs: salamander
-    obfs-password: 1340d5a417ab755ba7296541c62ec631192bfaefa6ff06b3
-    alpn:
-      - h3
-  - name: " NL 06 [hysteria2]"
-    type: hysteria2
-    server: 84.38.185.57
-    port: "36109"
-    password: "1798749581:ae0a242b-6427-4dca-917c-0a383ba9448b:2iTYf2bbLWLq-YLeI4vPQFWriyRQXyc1vR376gVcua4"
-    sni: nl3.lumacache.com
-    skip-cert-verify: false
-    udp: true
-    obfs: salamander
-    obfs-password: 9bb2b3afa0f45b0a269b715272dfddf83fada486866b1d2f
-    alpn:
-      - h3
-  - name: " NL 07 [hysteria2]"
-    type: hysteria2
-    server: 185.137.233.132
-    port: "36115"
-    password: "1798749581:ae0a242b-6427-4dca-917c-0a383ba9448b:MiJkfm6CFyxPm5ptyAV5zh_ai4pv5dGFWSJPzto8vGo"
-    sni: nl4.lumacache.com
-    skip-cert-verify: false
-    udp: true
-    obfs: salamander
-    obfs-password: 6a8f7e2b80ba0ed722d1fce6fc5192554bbdc8b162e59b0d
-    alpn:
-      - h3
-  - name: " ES 08 [vless]"
-    type: vless
-    server: 94.249.176.45
-    port: "443"
-    uuid: 06285b43-b428-4512-9e49-715154406d4a
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: 6Rsny92BIrTdJ5B-ulcFeBkVpMkRvhygYUKgqjyowGc
-      short-id: 3934f1af744c49b9
-    servername: cache2-mad1.steamcontent.com
-    client-fingerprint: firefox
-  - name: " US 09 [ss]"
-    type: ss
-    server: 23.251.121.242
-    port: "8080"
-    cipher: rc4-md5
-    password: 14fFPrbezE3HDZzsMOr6
-    udp: true
-  - name: " MD 10 [vless]"
-    type: vless
-    server: 195.20.19.203
-    port: "443"
-    uuid: 0bffd813-8ab5-490d-8a75-681661ca5481
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: NZyZcaGHgMSukCFHiZp2wFpAjqtZ-Ygpp0TPyVbpU1s
-      short-id: 5b98ad2859b5669b
-    servername: www.ubuntu.com
-    client-fingerprint: chrome
-  - name: " GB 11 [vless]"
-    type: vless
-    server: 82.202.182.60
-    port: "443"
-    uuid: 70846b91-caf2-4372-ac6b-f767879dd3a9
-    network: grpc
-    tls: true
-    udp: true
-    reality-opts:
-      public-key: 1A9loATtqTbKfErpj24clMebWdbmBRDgUIADwtlvtAw
-      short-id: 70c20a2f5a7d542e
-    servername: api-03.cloudcdn.pw
-    client-fingerprint: firefox
-    grpc-opts:
-      grpc-service-name: google.storage.v2.Storage
-  - name: " GB 12 [vless]"
-    type: vless
-    server: 35.178.25.135
-    port: "443"
-    uuid: 464a5541-f5b0-436c-8a6c-10c8e1a82f32
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: dBz_lTdwq2oEecsl-6WfwS4guryrVEp6jvtVFzeiTHM
-      short-id: a5e62406c8a34a7f
-    servername: www.hendy.co.uk
-    client-fingerprint: chrome
-  - name: " DE 13 [vless]"
+  - name: " DE 03 [vless]"
     type: vless
     server: 172.217.117.24
     port: "443"
@@ -171,7 +47,7 @@ proxies:
       path: /
       headers:
         Host: tm-google-cloud-260151848748.europe-west3.run.app
-  - name: " DE 14 [vless]"
+  - name: " DE 04 [vless]"
     type: vless
     server: 172.217.117.24
     port: "443"
@@ -188,19 +64,79 @@ proxies:
       path: /
       headers:
         Host: tm-google-cloud-260151848748.europe-west3.run.app
-  - name: " JP 15 [vmess]"
-    type: vmess
-    server: 107.149.185.250
-    port: "8080"
-    uuid: 65a370e8-0b7b-484d-8a46-a81288eed513
-    alterId: "0"
-    cipher: auto
-    udp: true
-    client-fingerprint: chrome
+  - name: " RO 05 [vless]"
+    type: vless
+    server: 178.20.208.239
+    port: "443"
+    uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
     network: ws
+    tls: true
+    udp: true
+    servername: nl6-ru.node.aleque-cdn.net
+    client-fingerprint: firefox
+    alpn:
+      - h2
+      - http/1.1
     ws-opts:
-      path: /vmess
-  - name: " GB 16 [vless]"
+      path: /entry/aleque/nl6
+      headers:
+        Host: nl6-ru.node.aleque-cdn.net
+  - name: " US 06 [ss]"
+    type: ss
+    server: 23.251.121.242
+    port: "8080"
+    cipher: rc4-md5
+    password: 14fFPrbezE3HDZzsMOr6
+    udp: true
+  - name: " GB 07 [vless]"
+    type: vless
+    server: 82.202.182.60
+    port: "443"
+    uuid: 70846b91-caf2-4372-ac6b-f767879dd3a9
+    network: grpc
+    tls: true
+    udp: true
+    reality-opts:
+      public-key: 1A9loATtqTbKfErpj24clMebWdbmBRDgUIADwtlvtAw
+      short-id: 70c20a2f5a7d542e
+    servername: api-03.cloudcdn.pw
+    client-fingerprint: firefox
+    grpc-opts:
+      grpc-service-name: google.storage.v2.Storage
+  - name: " GB 08 [vless]"
+    type: vless
+    server: 35.178.25.135
+    port: "443"
+    uuid: 464a5541-f5b0-436c-8a6c-10c8e1a82f32
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: dBz_lTdwq2oEecsl-6WfwS4guryrVEp6jvtVFzeiTHM
+      short-id: a5e62406c8a34a7f
+    servername: www.hendy.co.uk
+    client-fingerprint: chrome
+  - name: " TW 09 [ss]"
+    type: ss
+    server: 35.236.163.56
+    port: "30354"
+    cipher: chacha20-ietf-poly1305
+    password: "429057462395"
+    udp: true
+  - name: " NL 10 [hysteria2]"
+    type: hysteria2
+    server: 185.137.233.132
+    port: "36115"
+    password: "1798749581:ae0a242b-6427-4dca-917c-0a383ba9448b:MiJkfm6CFyxPm5ptyAV5zh_ai4pv5dGFWSJPzto8vGo"
+    sni: nl4.lumacache.com
+    skip-cert-verify: false
+    udp: true
+    obfs: salamander
+    obfs-password: 6a8f7e2b80ba0ed722d1fce6fc5192554bbdc8b162e59b0d
+    alpn:
+      - h3
+  - name: " GB 11 [vless]"
     type: vless
     server: blue.northsmarty.co.uk
     port: "443"
@@ -212,7 +148,7 @@ proxies:
     client-fingerprint: chrome
     grpc-opts:
       grpc-service-name: vless-grpc
-  - name: " RO 17 [vless]"
+  - name: " RO 12 [vless]"
     type: vless
     server: 82.41.119.31
     port: "8443"
@@ -228,7 +164,21 @@ proxies:
       path: /entry/aleque/xzone
       headers:
         Host: cdn-static.aleque-cdn.net
-  - name: " RO 18 [vless]"
+  - name: " TW 13 [vless]"
+    type: vless
+    server: b6d31f8a209c-4175-43e9-a2c8-9f601d73be54.2745918063.top
+    port: "443"
+    uuid: 7dc278be-437f-4688-8a7b-09a487f13a54
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: rBFyJq1DxoyB3fpe3CKhmqxbtd6ZxXL10MwAk1_AmDk
+      short-id: afefc2e3
+    servername: www.blender.org
+    client-fingerprint: edge
+  - name: " RO 14 [vless]"
     type: vless
     server: 82.41.119.42
     port: "8443"
@@ -244,7 +194,7 @@ proxies:
       path: /entry/aleque/xzone
       headers:
         Host: cdn-static.aleque-cdn.net
-  - name: " PL 19 [vless]"
+  - name: " PL 15 [vless]"
     type: vless
     server: plcdn-a2.msemse.ru
     port: "443"
@@ -258,7 +208,7 @@ proxies:
       short-id: db6c5ea1b87e1f59
     servername: usher.ttvnw.net
     client-fingerprint: firefox
-  - name: " GB 20 [trojan]"
+  - name: " GB 16 [trojan]"
     type: trojan
     server: blue.northsmarty.co.uk
     port: "443"
@@ -269,7 +219,7 @@ proxies:
     network: grpc
     grpc-opts:
       grpc-service-name: trojan-grpc
-  - name: " DE 21 [vmess]"
+  - name: " DE 17 [vmess]"
     type: vmess
     server: smarty.co.uk.elsherif123.online
     port: "80"
@@ -283,7 +233,7 @@ proxies:
       path: /vmess
       headers:
         Host: smarty.co.uk.elsherif123.online
-  - name: " GB 22 [vmess]"
+  - name: " GB 18 [vmess]"
     type: vmess
     server: blue.northsmarty.co.uk
     port: "80"
@@ -297,56 +247,56 @@ proxies:
       path: /vmess
       headers:
         Host: blue.northsmarty.co.uk
-  - name: " DE 23 [ss]"
+  - name: " DE 19 [ss]"
     type: ss
     server: 34.245.63.105
     port: "443"
     cipher: 2022-blake3-chacha20-poly1305
     password: pdcY5xUeRbF7hKHtjqZFLrSrT6gNauY3th5y2xL2jIo=
     udp: true
-  - name: " DE 24 [ss]"
+  - name: " DE 20 [ss]"
     type: ss
     server: 108.130.124.60
     port: "443"
     cipher: 2022-blake3-chacha20-poly1305
     password: rBeuD9hXpLb0KHr0GLAA/wCB3RxtFf4GA/QfR37a9JM=
     udp: true
-  - name: " DE 25 [ss]"
+  - name: " DE 21 [ss]"
     type: ss
     server: 3.75.222.203
     port: "443"
     cipher: 2022-blake3-chacha20-poly1305
     password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
     udp: true
-  - name: " DE 26 [ss]"
+  - name: " DE 22 [ss]"
     type: ss
     server: 108.129.116.63
     port: "443"
     cipher: 2022-blake3-chacha20-poly1305
     password: 3Yl2MJWx+wSXcnOKFvm1iJUuvdipct29yyyIBozLTcU=
     udp: true
-  - name: " DE 27 [ss]"
+  - name: " DE 23 [ss]"
     type: ss
     server: 15.237.50.148
     port: "443"
     cipher: 2022-blake3-chacha20-poly1305
     password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
     udp: true
-  - name: " DE 28 [ss]"
+  - name: " DE 24 [ss]"
     type: ss
     server: 18.196.157.47
     port: "443"
     cipher: 2022-blake3-chacha20-poly1305
     password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
     udp: true
-  - name: " DE 29 [ss]"
+  - name: " DE 25 [ss]"
     type: ss
     server: 52.47.80.10
     port: "443"
     cipher: 2022-blake3-chacha20-poly1305
     password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
     udp: true
-  - name: " DE 30 [ss]"
+  - name: " DE 26 [ss]"
     type: ss
     server: 18.193.89.93
     port: "443"
@@ -364,34 +314,30 @@ proxy-groups:
     proxies:
       - " US 01 [vless]"
       - " TW 02 [vless]"
-      - " DE 03 [hysteria2]"
-      - " US 04 [hysteria2]"
-      - " US 05 [hysteria2]"
-      - " NL 06 [hysteria2]"
-      - " NL 07 [hysteria2]"
-      - " ES 08 [vless]"
-      - " US 09 [ss]"
-      - " MD 10 [vless]"
+      - " DE 03 [vless]"
+      - " DE 04 [vless]"
+      - " RO 05 [vless]"
+      - " US 06 [ss]"
+      - " GB 07 [vless]"
+      - " GB 08 [vless]"
+      - " TW 09 [ss]"
+      - " NL 10 [hysteria2]"
       - " GB 11 [vless]"
-      - " GB 12 [vless]"
-      - " DE 13 [vless]"
-      - " DE 14 [vless]"
-      - " JP 15 [vmess]"
-      - " GB 16 [vless]"
-      - " RO 17 [vless]"
-      - " RO 18 [vless]"
-      - " PL 19 [vless]"
-      - " GB 20 [trojan]"
-      - " DE 21 [vmess]"
-      - " GB 22 [vmess]"
+      - " RO 12 [vless]"
+      - " TW 13 [vless]"
+      - " RO 14 [vless]"
+      - " PL 15 [vless]"
+      - " GB 16 [trojan]"
+      - " DE 17 [vmess]"
+      - " GB 18 [vmess]"
+      - " DE 19 [ss]"
+      - " DE 20 [ss]"
+      - " DE 21 [ss]"
+      - " DE 22 [ss]"
       - " DE 23 [ss]"
       - " DE 24 [ss]"
       - " DE 25 [ss]"
       - " DE 26 [ss]"
-      - " DE 27 [ss]"
-      - " DE 28 [ss]"
-      - " DE 29 [ss]"
-      - " DE 30 [ss]"
   - name: FALLBACK
     type: fallback
     url: 'https://www.gstatic.com/generate_204'
@@ -400,34 +346,30 @@ proxy-groups:
       - AUTO
       - " US 01 [vless]"
       - " TW 02 [vless]"
-      - " DE 03 [hysteria2]"
-      - " US 04 [hysteria2]"
-      - " US 05 [hysteria2]"
-      - " NL 06 [hysteria2]"
-      - " NL 07 [hysteria2]"
-      - " ES 08 [vless]"
-      - " US 09 [ss]"
-      - " MD 10 [vless]"
+      - " DE 03 [vless]"
+      - " DE 04 [vless]"
+      - " RO 05 [vless]"
+      - " US 06 [ss]"
+      - " GB 07 [vless]"
+      - " GB 08 [vless]"
+      - " TW 09 [ss]"
+      - " NL 10 [hysteria2]"
       - " GB 11 [vless]"
-      - " GB 12 [vless]"
-      - " DE 13 [vless]"
-      - " DE 14 [vless]"
-      - " JP 15 [vmess]"
-      - " GB 16 [vless]"
-      - " RO 17 [vless]"
-      - " RO 18 [vless]"
-      - " PL 19 [vless]"
-      - " GB 20 [trojan]"
-      - " DE 21 [vmess]"
-      - " GB 22 [vmess]"
+      - " RO 12 [vless]"
+      - " TW 13 [vless]"
+      - " RO 14 [vless]"
+      - " PL 15 [vless]"
+      - " GB 16 [trojan]"
+      - " DE 17 [vmess]"
+      - " GB 18 [vmess]"
+      - " DE 19 [ss]"
+      - " DE 20 [ss]"
+      - " DE 21 [ss]"
+      - " DE 22 [ss]"
       - " DE 23 [ss]"
       - " DE 24 [ss]"
       - " DE 25 [ss]"
       - " DE 26 [ss]"
-      - " DE 27 [ss]"
-      - " DE 28 [ss]"
-      - " DE 29 [ss]"
-      - " DE 30 [ss]"
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT
