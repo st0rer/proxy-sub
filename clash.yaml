@@ -35,7 +35,7 @@ proxies:
     client-fingerprint: chrome
   - name: " US 03 [vless]"
     type: vless
-    server: 104.247.222.25
+    server: 104.247.222.34
     port: "52014"
     uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     network: tcp
@@ -49,31 +49,6 @@ proxies:
     client-fingerprint: chrome
   - name: " US 04 [vmess]"
     type: vmess
-    server: 104.247.222.26
-    port: "1270"
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: "0"
-    cipher: auto
-    udp: true
-    tls: true
-    servername: xmfhlpy.com
-    client-fingerprint: chrome
-  - name: " PL 05 [vless]"
-    type: vless
-    server: plcdn-a2.msemse.ru
-    port: "443"
-    uuid: 06285b43-b428-4512-9e49-715154406d4a
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: HceWPISvmIXkrF7LdkHgBvnTP2wScV7veWbEpODRTQM
-      short-id: db6c5ea1b87e1f59
-    servername: usher.ttvnw.net
-    client-fingerprint: firefox
-  - name: " US 06 [vmess]"
-    type: vmess
     server: 104.247.222.35
     port: "1270"
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -83,9 +58,20 @@ proxies:
     tls: true
     servername: xmfhlpy.com
     client-fingerprint: chrome
-  - name: " US 07 [vless]"
+  - name: " US 05 [vmess]"
+    type: vmess
+    server: 104.247.222.8
+    port: "1270"
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: "0"
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    client-fingerprint: chrome
+  - name: " US 06 [vless]"
     type: vless
-    server: 104.247.222.34
+    server: 104.247.222.25
     port: "52014"
     uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     network: tcp
@@ -97,18 +83,7 @@ proxies:
       short-id: d4b7e8c1a9f2b3e5
     servername: cloudflare.com
     client-fingerprint: chrome
-  - name: " US 08 [vmess]"
-    type: vmess
-    server: 104.247.222.8
-    port: "1270"
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: "0"
-    cipher: auto
-    udp: true
-    tls: true
-    servername: xmfhlpy.com
-    client-fingerprint: chrome
-  - name: " US 09 [vless]"
+  - name: " US 07 [vless]"
     type: vless
     server: 104.247.222.16
     port: "52014"
@@ -122,7 +97,47 @@ proxies:
       short-id: d4b7e8c1a9f2b3e5
     servername: cloudflare.com
     client-fingerprint: chrome
-  - name: " US 10 [vmess]"
+  - name: " TW 08 [vless]"
+    type: vless
+    server: 35.229.169.241
+    port: "443"
+    uuid: 027a77be-3507-48c5-bf61-ff4c38cdb5e0
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: x0wk_mbiSjWea0E9WVxjIsr7N6EJeC08GQx7mL29JEE
+      short-id: 4f7bc5f8990f34c1
+    servername: www.intel.com
+    client-fingerprint: chrome
+    packet-encoding: xudp
+  - name: " US 09 [vmess]"
+    type: vmess
+    server: 104.247.222.26
+    port: "1270"
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: "0"
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    client-fingerprint: chrome
+  - name: " PL 10 [vless]"
+    type: vless
+    server: plcdn-a2.msemse.ru
+    port: "443"
+    uuid: 06285b43-b428-4512-9e49-715154406d4a
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: HceWPISvmIXkrF7LdkHgBvnTP2wScV7veWbEpODRTQM
+      short-id: db6c5ea1b87e1f59
+    servername: usher.ttvnw.net
+    client-fingerprint: firefox
+  - name: " US 11 [vmess]"
     type: vmess
     server: 162.159.236.79
     port: "443"
@@ -138,20 +153,6 @@ proxies:
       path: /guanwang.awsno.com/hls/cctv5phd.m3u8
       headers:
         Host: nomino.11hi8itbaf.workers.dev
-  - name: " TW 11 [vless]"
-    type: vless
-    server: 35.229.169.241
-    port: "443"
-    uuid: 027a77be-3507-48c5-bf61-ff4c38cdb5e0
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: x0wk_mbiSjWea0E9WVxjIsr7N6EJeC08GQx7mL29JEE
-      short-id: 4f7bc5f8990f34c1
-    servername: www.intel.com
-    client-fingerprint: chrome
   - name: " DE 12 [vless]"
     type: vless
     server: 172.217.117.24
@@ -183,7 +184,14 @@ proxies:
       path: /
       headers:
         Host: tm-google-cloud-260151848748.europe-west3.run.app
-  - name: " JP 14 [vless]"
+  - name: node-14-ss
+    type: ss
+    server: 18.159.210.193
+    port: "443"
+    cipher: 2022-blake3-chacha20-poly1305
+    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    udp: true
+  - name: " JP 15 [vless]"
     type: vless
     server: 188.114.97.3
     port: "443"
@@ -199,7 +207,7 @@ proxies:
       path: /tyxyws
       headers:
         Host: jp3.yohototo.top
-  - name: " JP 15 [vless]"
+  - name: " JP 16 [vless]"
     type: vless
     server: 188.114.96.3
     port: "443"
@@ -215,7 +223,7 @@ proxies:
       path: /tyxyws
       headers:
         Host: jp3.yohototo.top
-  - name: " RO 16 [vless]"
+  - name: " RO 17 [vless]"
     type: vless
     server: 178.236.242.242
     port: "443"
@@ -245,18 +253,19 @@ proxy-groups:
       - " TW 02 [vless]"
       - " US 03 [vless]"
       - " US 04 [vmess]"
-      - " PL 05 [vless]"
-      - " US 06 [vmess]"
+      - " US 05 [vmess]"
+      - " US 06 [vless]"
       - " US 07 [vless]"
-      - " US 08 [vmess]"
-      - " US 09 [vless]"
-      - " US 10 [vmess]"
-      - " TW 11 [vless]"
+      - " TW 08 [vless]"
+      - " US 09 [vmess]"
+      - " PL 10 [vless]"
+      - " US 11 [vmess]"
       - " DE 12 [vless]"
       - " DE 13 [vless]"
-      - " JP 14 [vless]"
+      - node-14-ss
       - " JP 15 [vless]"
-      - " RO 16 [vless]"
+      - " JP 16 [vless]"
+      - " RO 17 [vless]"
   - name: FALLBACK
     type: fallback
     url: 'https://www.gstatic.com/generate_204'
@@ -267,18 +276,19 @@ proxy-groups:
       - " TW 02 [vless]"
       - " US 03 [vless]"
       - " US 04 [vmess]"
-      - " PL 05 [vless]"
-      - " US 06 [vmess]"
+      - " US 05 [vmess]"
+      - " US 06 [vless]"
       - " US 07 [vless]"
-      - " US 08 [vmess]"
-      - " US 09 [vless]"
-      - " US 10 [vmess]"
-      - " TW 11 [vless]"
+      - " TW 08 [vless]"
+      - " US 09 [vmess]"
+      - " PL 10 [vless]"
+      - " US 11 [vmess]"
       - " DE 12 [vless]"
       - " DE 13 [vless]"
-      - " JP 14 [vless]"
+      - node-14-ss
       - " JP 15 [vless]"
-      - " RO 16 [vless]"
+      - " JP 16 [vless]"
+      - " RO 17 [vless]"
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT
