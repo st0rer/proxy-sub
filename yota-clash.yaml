@@ -5,19 +5,19 @@ log-level: info
 ipv6: false
 
 proxies:
-  - name: " US 01 [vless]"
+  - name: " TW 01 [vless]"
     type: vless
-    server: 34.31.250.243
-    port: "49202"
-    uuid: 65cce62b-c419-4c6b-9471-7f909217ac49
+    server: 35.236.181.93
+    port: "443"
+    uuid: e3c64d9b-ae65-4c95-b262-0821b77d0b69
     network: tcp
     tls: true
     udp: true
     flow: xtls-rprx-vision
     reality-opts:
-      public-key: 2oShGm2uYyfEGfUYqWTrtH8XFVga6Q5K2COdR0GyXWI
-      short-id: 404101ae
-    servername: apple.com
+      public-key: uIIATCsIbBkFm2RPUL6ZS4dGnebgpuZT__F-ZFY2j3U
+      short-id: af7c64
+    servername: www.apple.com
     client-fingerprint: chrome
   - name: " US 02 [vless]"
     type: vless
@@ -64,70 +64,42 @@ proxies:
       path: /
       headers:
         Host: tm-google-cloud-260151848748.europe-west3.run.app
-  - name: " TW 05 [vless]"
+  - name: " NL 05 [vless]"
     type: vless
-    server: 35.236.181.93
-    port: "443"
-    uuid: e3c64d9b-ae65-4c95-b262-0821b77d0b69
+    server: 143.246.201.69
+    port: "8446"
+    uuid: fd2d497a-8aa5-4786-a0ef-5ac778d249f3
     network: tcp
     tls: true
     udp: true
     flow: xtls-rprx-vision
     reality-opts:
-      public-key: uIIATCsIbBkFm2RPUL6ZS4dGnebgpuZT__F-ZFY2j3U
-      short-id: af7c64
-    servername: www.apple.com
-    client-fingerprint: chrome
-  - name: " NL 06 [vless]"
-    type: vless
-    server: saas.sin.fan
-    port: "443"
-    uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-    network: ws
-    tls: true
-    udp: true
-    servername: vp18.1145678.xyz
-    client-fingerprint: chrome
-    packet-encoding: xudp
-    ws-opts:
-      path: /
-      headers:
-        Host: vp18.1145678.xyz
-  - name: " RO 07 [vless]"
-    type: vless
-    server: 82.117.87.103
-    port: "443"
-    uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
-    network: ws
-    tls: true
-    udp: true
-    servername: de9-ru.node.aleque-cdn.net
+      public-key: GqsTslB2ay1iUS_FprIQ2lwelI5z96x_wExnU74dEgA
+      short-id: cd3ade0b0177207c
+    servername: www.proserve.nl
     client-fingerprint: firefox
-    alpn:
-      - h2
-      - http/1.1
-    ws-opts:
-      path: /entry/aleque/de9
-      headers:
-        Host: de9-ru.node.aleque-cdn.net
-  - name: " RO 08 [vless]"
+  - name: " US 06 [ss]"
+    type: ss
+    server: 23.251.121.242
+    port: "8080"
+    cipher: rc4-md5
+    password: 14fFPrbezE3HDZzsMOr6
+    udp: true
+  - name: " PL 07 [vless]"
     type: vless
-    server: 178.236.242.242
+    server: plcdn-a2.msemse.ru
     port: "443"
-    uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
-    network: ws
+    uuid: 06285b43-b428-4512-9e49-715154406d4a
+    network: tcp
     tls: true
     udp: true
-    servername: nl7-ru.node.aleque-cdn.net
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: HceWPISvmIXkrF7LdkHgBvnTP2wScV7veWbEpODRTQM
+      short-id: db6c5ea1b87e1f59
+    servername: usher.ttvnw.net
     client-fingerprint: firefox
-    alpn:
-      - h2
-      - http/1.1
-    ws-opts:
-      path: /entry/aleque/nl7
-      headers:
-        Host: nl7-ru.node.aleque-cdn.net
-  - name: " MD 09 [vless]"
+  - name: " MD 08 [vless]"
     type: vless
     server: 195.20.19.203
     port: "443"
@@ -141,7 +113,7 @@ proxies:
       short-id: 5b98ad2859b5669b
     servername: www.ubuntu.com
     client-fingerprint: chrome
-  - name: " GB 10 [vless]"
+  - name: " GB 09 [vless]"
     type: vless
     server: 82.202.182.60
     port: "443"
@@ -156,7 +128,7 @@ proxies:
     client-fingerprint: firefox
     grpc-opts:
       grpc-service-name: google.storage.v2.Storage
-  - name: " GB 11 [vless]"
+  - name: " GB 10 [vless]"
     type: vless
     server: 35.178.25.135
     port: "443"
@@ -170,7 +142,7 @@ proxies:
       short-id: a5e62406c8a34a7f
     servername: www.hendy.co.uk
     client-fingerprint: chrome
-  - name: " JP 12 [vmess]"
+  - name: " JP 11 [vmess]"
     type: vmess
     server: 107.149.185.250
     port: "8080"
@@ -182,7 +154,7 @@ proxies:
     network: ws
     ws-opts:
       path: /vmess
-  - name: " GB 13 [vless]"
+  - name: " GB 12 [vless]"
     type: vless
     server: blue.northsmarty.co.uk
     port: "443"
@@ -194,7 +166,7 @@ proxies:
     client-fingerprint: chrome
     grpc-opts:
       grpc-service-name: vless-grpc
-  - name: " GB 14 [trojan]"
+  - name: " GB 13 [trojan]"
     type: trojan
     server: blue.northsmarty.co.uk
     port: "443"
@@ -205,7 +177,7 @@ proxies:
     network: grpc
     grpc-opts:
       grpc-service-name: trojan-grpc
-  - name: " DE 15 [vmess]"
+  - name: " DE 14 [vmess]"
     type: vmess
     server: smarty.co.uk.elsherif123.online
     port: "80"
@@ -219,7 +191,7 @@ proxies:
       path: /vmess
       headers:
         Host: smarty.co.uk.elsherif123.online
-  - name: " GB 16 [vmess]"
+  - name: " GB 15 [vmess]"
     type: vmess
     server: blue.northsmarty.co.uk
     port: "80"
@@ -233,7 +205,28 @@ proxies:
       path: /vmess
       headers:
         Host: blue.northsmarty.co.uk
-  - name: " US 17 [vless]"
+  - name: " DE 16 [ss]"
+    type: ss
+    server: 34.245.63.105
+    port: "443"
+    cipher: 2022-blake3-chacha20-poly1305
+    password: pdcY5xUeRbF7hKHtjqZFLrSrT6gNauY3th5y2xL2jIo=
+    udp: true
+  - name: " DE 17 [ss]"
+    type: ss
+    server: 108.130.124.60
+    port: "443"
+    cipher: 2022-blake3-chacha20-poly1305
+    password: rBeuD9hXpLb0KHr0GLAA/wCB3RxtFf4GA/QfR37a9JM=
+    udp: true
+  - name: " DE 18 [ss]"
+    type: ss
+    server: 3.75.222.203
+    port: "443"
+    cipher: 2022-blake3-chacha20-poly1305
+    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    udp: true
+  - name: " US 19 [vless]"
     type: vless
     server: 162.159.249.219
     port: "443"
@@ -256,46 +249,50 @@ proxy-groups:
     tolerance: 80
     lazy: false
     proxies:
-      - " US 01 [vless]"
+      - " TW 01 [vless]"
       - " US 02 [vless]"
       - " DE 03 [vless]"
       - " DE 04 [vless]"
-      - " TW 05 [vless]"
-      - " NL 06 [vless]"
-      - " RO 07 [vless]"
-      - " RO 08 [vless]"
-      - " MD 09 [vless]"
+      - " NL 05 [vless]"
+      - " US 06 [ss]"
+      - " PL 07 [vless]"
+      - " MD 08 [vless]"
+      - " GB 09 [vless]"
       - " GB 10 [vless]"
-      - " GB 11 [vless]"
-      - " JP 12 [vmess]"
-      - " GB 13 [vless]"
-      - " GB 14 [trojan]"
-      - " DE 15 [vmess]"
-      - " GB 16 [vmess]"
-      - " US 17 [vless]"
+      - " JP 11 [vmess]"
+      - " GB 12 [vless]"
+      - " GB 13 [trojan]"
+      - " DE 14 [vmess]"
+      - " GB 15 [vmess]"
+      - " DE 16 [ss]"
+      - " DE 17 [ss]"
+      - " DE 18 [ss]"
+      - " US 19 [vless]"
   - name: FALLBACK
     type: fallback
     url: 'https://www.gstatic.com/generate_204'
     interval: 120
     proxies:
       - AUTO
-      - " US 01 [vless]"
+      - " TW 01 [vless]"
       - " US 02 [vless]"
       - " DE 03 [vless]"
       - " DE 04 [vless]"
-      - " TW 05 [vless]"
-      - " NL 06 [vless]"
-      - " RO 07 [vless]"
-      - " RO 08 [vless]"
-      - " MD 09 [vless]"
+      - " NL 05 [vless]"
+      - " US 06 [ss]"
+      - " PL 07 [vless]"
+      - " MD 08 [vless]"
+      - " GB 09 [vless]"
       - " GB 10 [vless]"
-      - " GB 11 [vless]"
-      - " JP 12 [vmess]"
-      - " GB 13 [vless]"
-      - " GB 14 [trojan]"
-      - " DE 15 [vmess]"
-      - " GB 16 [vmess]"
-      - " US 17 [vless]"
+      - " JP 11 [vmess]"
+      - " GB 12 [vless]"
+      - " GB 13 [trojan]"
+      - " DE 14 [vmess]"
+      - " GB 15 [vmess]"
+      - " DE 16 [ss]"
+      - " DE 17 [ss]"
+      - " DE 18 [ss]"
+      - " US 19 [vless]"
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT
