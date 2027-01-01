@@ -33,72 +33,7 @@ proxies:
       short-id: af7c64
     servername: www.apple.com
     client-fingerprint: chrome
-  - name: " US 03 [vless]"
-    type: vless
-    server: 216.167.98.243
-    port: "443"
-    uuid: 93e9c702-cc67-48ee-a3da-7e4a995cbf3a
-    network: tcp
-    tls: true
-    udp: true
-    reality-opts:
-      public-key: hU0ECVDWyxsKd4TsVgqo5ujMddFWSBXuNZ1Sc9fFYD4
-      short-id: "07136572e2017186"
-    servername: www.apple.com
-    client-fingerprint: firefox
-  - name: " US 04 [vless]"
-    type: vless
-    server: 216.167.116.99
-    port: "8443"
-    uuid: 6235c952-1808-4ece-bd09-6e28d4591f25
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: Nlicm147iUinqkT1q3mwmaAypfVPDoV2Im0K6Iit1DY
-      short-id: bf71bb98b25fec36
-    servername: www.adobe.com
-    client-fingerprint: firefox
-  - name: " KR 05 [vless]"
-    type: vless
-    server: 8.220.219.254
-    port: "443"
-    uuid: dc764d09-375d-4697-99cf-ffe6b3b01f96
-    network: ws
-    tls: false
-    udp: true
-    ws-opts:
-      path: /ws
-  - name: " US 06 [vless]"
-    type: vless
-    server: 154.29.152.44
-    port: "443"
-    uuid: 168f35a2-7aee-4e4d-b5d7-3079f3c85027
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: zWx9NyXp7id5okqQa58Hb3x0kzvVLUc_tf6LZS9Y9yA
-      short-id: dba1e660648adfe1
-    servername: www.yahoo.com
-    client-fingerprint: firefox
-  - name: " US 07 [vless]"
-    type: vless
-    server: 38.189.61.61
-    port: "443"
-    uuid: 08dc4761-7bd7-4cd1-9b60-e7180ee456d4
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: 2TPulWUJ_1qe2N7nA99jX3_d6fnaLatW8L1SlowuyEg
-      short-id: ab1d67d464eea6bd
-    servername: www.microsoft.com
-    client-fingerprint: firefox
-  - name: " RO 08 [vless]"
+  - name: " RO 03 [vless]"
     type: vless
     server: 178.20.208.239
     port: "443"
@@ -115,56 +50,21 @@ proxies:
       path: /entry/aleque/nl6
       headers:
         Host: nl6-ru.node.aleque-cdn.net
-  - name: " SE 09 [vless]"
+  - name: " DE 04 [vless]"
     type: vless
-    server: 143.246.201.99
-    port: "8448"
-    uuid: fd2d497a-8aa5-4786-a0ef-5ac778d249f3
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: ipT42Jd5c_HMbbi-x0Qt12BGl2lGfJuZ5Im87DMfNGI
-      short-id: 497b9fa9b6050f45
-    servername: www.loopia.se
-    client-fingerprint: firefox
-  - name: " US 10 [ss]"
-    type: ss
-    server: 23.251.121.242
-    port: "8080"
-    cipher: rc4-md5
-    password: 14fFPrbezE3HDZzsMOr6
-    udp: true
-  - name: " FI 11 [vless]"
-    type: vless
-    server: 85.192.34.9
+    server: 172.217.117.24
     port: "443"
-    uuid: 1a1d0c59-47d3-45d8-8a25-f1d5db926019
-    network: tcp
+    uuid: 800a232e-97a0-4025-a3ab-afe7636ccacb
+    network: ws
     tls: true
     udp: true
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: _p24twNlnUIdoSiWlNoxSlu95PfQAoLIrxKQU4IBsU4
-      short-id: abcd1234
-    servername: cur-hetz1.lunarcheck.com
+    servername: tm-google-cloud-260151848748.europe-west3.run.app
     client-fingerprint: chrome
-  - name: " US 12 [vless]"
-    type: vless
-    server: 198.44.6.168
-    port: "443"
-    uuid: ade2f61e-41fe-4933-afa7-868b6b7aae56
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: vXugP3Trho_Ed0TOPkCMpf7vXyvQmSsDDWBKK1OLxEc
-      short-id: b268e92e0864078c
-    servername: www.apple.com
-    client-fingerprint: firefox
-  - name: " DE 13 [vless]"
+    ws-opts:
+      path: /
+      headers:
+        Host: tm-google-cloud-260151848748.europe-west3.run.app
+  - name: " DE 05 [vless]"
     type: vless
     server: 172.217.117.24
     port: "443"
@@ -181,33 +81,97 @@ proxies:
       path: /
       headers:
         Host: tm-google-cloud-260151848748.europe-west3.run.app
-  - name: " DE 14 [vless]"
+  - name: " US 06 [anytls]"
+    type: anytls
+    server: 182.237.2.107
+    port: "2033"
+    password: e20a6fda-ef1e-4523-8e04-4d67d5560f04
+    sni: 182.237.2.107
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    udp: true
+  - name: " US 07 [ss]"
+    type: ss
+    server: 23.251.121.242
+    port: "8080"
+    cipher: rc4-md5
+    password: 14fFPrbezE3HDZzsMOr6
+    udp: true
+  - name: " US 08 [vless]"
     type: vless
-    server: 172.217.117.24
-    port: "443"
-    uuid: 800a232e-97a0-4025-a3ab-afe7636ccacb
-    network: ws
+    server: 100.54.102.113
+    port: "52784"
+    uuid: 04fa7947-c1e9-4739-898b-1c5236851277
+    network: tcp
     tls: true
     udp: true
-    servername: tm-google-cloud-260151848748.europe-west3.run.app
-    client-fingerprint: chrome
-    ws-opts:
-      path: /
-      headers:
-        Host: tm-google-cloud-260151848748.europe-west3.run.app
-  - name: " ES 15 [vless]"
+    reality-opts:
+      public-key: TXRffrRQbk-exwQVs4VfI686Hj9-ILd8m5japIazLn8
+      short-id: 972f
+    servername: wwwqa.microsoft.com
+    client-fingerprint: firefox
+  - name: " US 09 [vless]"
     type: vless
-    server: 94.249.176.45
-    port: "443"
-    uuid: 06285b43-b428-4512-9e49-715154406d4a
+    server: 13.222.116.147
+    port: "52784"
+    uuid: 04fa7947-c1e9-4739-898b-1c5236851277
+    network: tcp
+    tls: true
+    udp: true
+    reality-opts:
+      public-key: TXRffrRQbk-exwQVs4VfI686Hj9-ILd8m5japIazLn8
+      short-id: 972f
+    servername: wwwqa.microsoft.com
+    client-fingerprint: firefox
+  - name: " US 10 [vless]"
+    type: vless
+    server: 216.167.116.99
+    port: "8443"
+    uuid: 6235c952-1808-4ece-bd09-6e28d4591f25
     network: tcp
     tls: true
     udp: true
     flow: xtls-rprx-vision
     reality-opts:
-      public-key: 6Rsny92BIrTdJ5B-ulcFeBkVpMkRvhygYUKgqjyowGc
-      short-id: 3934f1af744c49b9
-    servername: cache2-mad1.steamcontent.com
+      public-key: Nlicm147iUinqkT1q3mwmaAypfVPDoV2Im0K6Iit1DY
+      short-id: bf71bb98b25fec36
+    servername: www.adobe.com
+    client-fingerprint: firefox
+  - name: " US 11 [anytls]"
+    type: anytls
+    server: 192.238.239.218
+    port: "8444"
+    password: 36a06b00fd6590f1
+    sni: www.microsoft.com
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    udp: true
+  - name: " US 12 [vless]"
+    type: vless
+    server: 216.167.98.243
+    port: "443"
+    uuid: 93e9c702-cc67-48ee-a3da-7e4a995cbf3a
+    network: tcp
+    tls: true
+    udp: true
+    reality-opts:
+      public-key: hU0ECVDWyxsKd4TsVgqo5ujMddFWSBXuNZ1Sc9fFYD4
+      short-id: "07136572e2017186"
+    servername: www.apple.com
+    client-fingerprint: firefox
+  - name: " SE 13 [vless]"
+    type: vless
+    server: 144.31.179.103
+    port: "443"
+    uuid: b9e454d9-5c87-4e34-a011-fb8340151548
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: Zrh8lk7L4wkWip7j92LIEjnymNQJpyolDl_9-CqPtUk
+      short-id: a010989006a71b7d
+    servername: api.orechkin.store
     client-fingerprint: firefox
 
 proxy-groups:
@@ -220,19 +184,17 @@ proxy-groups:
     proxies:
       - " US 01 [vless]"
       - " TW 02 [vless]"
-      - " US 03 [vless]"
-      - " US 04 [vless]"
-      - " KR 05 [vless]"
-      - " US 06 [vless]"
-      - " US 07 [vless]"
-      - " RO 08 [vless]"
-      - " SE 09 [vless]"
-      - " US 10 [ss]"
-      - " FI 11 [vless]"
+      - " RO 03 [vless]"
+      - " DE 04 [vless]"
+      - " DE 05 [vless]"
+      - " US 06 [anytls]"
+      - " US 07 [ss]"
+      - " US 08 [vless]"
+      - " US 09 [vless]"
+      - " US 10 [vless]"
+      - " US 11 [anytls]"
       - " US 12 [vless]"
-      - " DE 13 [vless]"
-      - " DE 14 [vless]"
-      - " ES 15 [vless]"
+      - " SE 13 [vless]"
   - name: FALLBACK
     type: fallback
     url: 'https://www.gstatic.com/generate_204'
@@ -241,19 +203,17 @@ proxy-groups:
       - AUTO
       - " US 01 [vless]"
       - " TW 02 [vless]"
-      - " US 03 [vless]"
-      - " US 04 [vless]"
-      - " KR 05 [vless]"
-      - " US 06 [vless]"
-      - " US 07 [vless]"
-      - " RO 08 [vless]"
-      - " SE 09 [vless]"
-      - " US 10 [ss]"
-      - " FI 11 [vless]"
+      - " RO 03 [vless]"
+      - " DE 04 [vless]"
+      - " DE 05 [vless]"
+      - " US 06 [anytls]"
+      - " US 07 [ss]"
+      - " US 08 [vless]"
+      - " US 09 [vless]"
+      - " US 10 [vless]"
+      - " US 11 [anytls]"
       - " US 12 [vless]"
-      - " DE 13 [vless]"
-      - " DE 14 [vless]"
-      - " ES 15 [vless]"
+      - " SE 13 [vless]"
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT
