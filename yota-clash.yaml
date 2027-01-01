@@ -80,69 +80,28 @@ proxies:
     cipher: rc4-md5
     password: 14fFPrbezE3HDZzsMOr6
     udp: true
-  - name: " US 07 [vless]"
-    type: vless
-    server: 100.54.102.113
-    port: "52784"
-    uuid: 04fa7947-c1e9-4739-898b-1c5236851277
-    network: tcp
-    tls: true
-    udp: true
-    reality-opts:
-      public-key: TXRffrRQbk-exwQVs4VfI686Hj9-ILd8m5japIazLn8
-      short-id: 972f
-    servername: wwwqa.microsoft.com
-    client-fingerprint: firefox
-  - name: " JP 08 [vless]"
-    type: vless
-    server: 35.213.73.162
-    port: "443"
-    uuid: 42fef488-b331-4982-9ac3-5fd7c99488e4
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: 6UNSN4hLXOl_meGB4VbOLvV8MdrJex-UqTrfQ2iT2xY
-      short-id: a93c74ba2bd41e5f
-    servername: www.microsoft.com
-    client-fingerprint: firefox
-  - name: " US 09 [vless]"
-    type: vless
-    server: 13.222.116.147
-    port: "52784"
-    uuid: 04fa7947-c1e9-4739-898b-1c5236851277
-    network: tcp
-    tls: true
-    udp: true
-    reality-opts:
-      public-key: TXRffrRQbk-exwQVs4VfI686Hj9-ILd8m5japIazLn8
-      short-id: 972f
-    servername: wwwqa.microsoft.com
-    client-fingerprint: firefox
-  - name: " FI 10 [vless]"
-    type: vless
-    server: 85.192.34.9
-    port: "443"
-    uuid: 1a1d0c59-47d3-45d8-8a25-f1d5db926019
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: _p24twNlnUIdoSiWlNoxSlu95PfQAoLIrxKQU4IBsU4
-      short-id: abcd1234
-    servername: cur-hetz1.lunarcheck.com
-    client-fingerprint: chrome
-  - name: " US 11 [anytls]"
-    type: anytls
-    server: 192.238.239.218
-    port: "8444"
-    password: 36a06b00fd6590f1
-    sni: www.microsoft.com
+  - name: " SE 07 [hysteria2]"
+    type: hysteria2
+    server: se5.h1cloud.net
+    port: "25405"
+    password: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
+    sni: ad3b88t.se5.h1clayd.shop
     skip-cert-verify: true
-    client-fingerprint: chrome
     udp: true
+  - name: " JP 08 [vmess]"
+    type: vmess
+    server: 129.225.236.29
+    port: "26965"
+    uuid: 8a2fb1ed-0a9f-4de4-b16e-41c6014db025
+    alterId: "0"
+    cipher: auto
+    udp: true
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /8a2fb1ed-0a9f-4de4-b16e-41c6014db025-vm
+      headers:
+        Host: www.bing.com
 
 proxy-groups:
   - name: AUTO
@@ -158,11 +117,8 @@ proxy-groups:
       - " DE 04 [vless]"
       - " US 05 [anytls]"
       - " US 06 [ss]"
-      - " US 07 [vless]"
-      - " JP 08 [vless]"
-      - " US 09 [vless]"
-      - " FI 10 [vless]"
-      - " US 11 [anytls]"
+      - " SE 07 [hysteria2]"
+      - " JP 08 [vmess]"
   - name: FALLBACK
     type: fallback
     url: 'https://www.gstatic.com/generate_204'
@@ -175,11 +131,8 @@ proxy-groups:
       - " DE 04 [vless]"
       - " US 05 [anytls]"
       - " US 06 [ss]"
-      - " US 07 [vless]"
-      - " JP 08 [vless]"
-      - " US 09 [vless]"
-      - " FI 10 [vless]"
-      - " US 11 [anytls]"
+      - " SE 07 [hysteria2]"
+      - " JP 08 [vmess]"
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT

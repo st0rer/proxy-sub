@@ -45,8 +45,11 @@
    "streamSettings": {
     "security": "tls",
     "tlsSettings": {
-     "serverName": "tm-google-cloud-260151848748.europe-west3.run.app",
-     "fingerprint": "chrome"
+     "serverName": "play.google.com",
+     "fingerprint": "chrome",
+     "alpn": [
+      "http/1.1"
+     ]
     },
     "network": "ws",
     "wsSettings": {
@@ -57,36 +60,6 @@
   },
   {
    "tag": "node-2",
-   "protocol": "vless",
-   "settings": {
-    "vnext": [
-     {
-      "address": "34.31.250.243",
-      "port": 49202,
-      "users": [
-       {
-        "id": "65cce62b-c419-4c6b-9471-7f909217ac49",
-        "encryption": "none",
-        "flow": "xtls-rprx-vision"
-       }
-      ]
-     }
-    ]
-   },
-   "streamSettings": {
-    "security": "reality",
-    "realitySettings": {
-     "serverName": "apple.com",
-     "fingerprint": "chrome",
-     "publicKey": "2oShGm2uYyfEGfUYqWTrtH8XFVga6Q5K2COdR0GyXWI",
-     "shortId": "404101ae",
-     "spiderX": "/"
-    },
-    "network": "raw"
-   }
-  },
-  {
-   "tag": "node-4",
    "protocol": "vless",
    "settings": {
     "vnext": [
@@ -105,11 +78,8 @@
    "streamSettings": {
     "security": "tls",
     "tlsSettings": {
-     "serverName": "play.google.com",
-     "fingerprint": "chrome",
-     "alpn": [
-      "http/1.1"
-     ]
+     "serverName": "tm-google-cloud-260151848748.europe-west3.run.app",
+     "fingerprint": "chrome"
     },
     "network": "ws",
     "wsSettings": {
@@ -119,7 +89,7 @@
    }
   },
   {
-   "tag": "node-6",
+   "tag": "node-4",
    "protocol": "vless",
    "settings": {
     "vnext": [
@@ -149,51 +119,18 @@
    }
   },
   {
-   "tag": "node-7",
+   "tag": "node-6",
    "protocol": "vless",
    "settings": {
     "vnext": [
      {
-      "address": "178.20.208.239",
-      "port": 443,
+      "address": "34.31.250.243",
+      "port": 49202,
       "users": [
        {
-        "id": "bbc9327b-666a-42c2-b6df-0e41f4ca2322",
-        "encryption": "none"
-       }
-      ]
-     }
-    ]
-   },
-   "streamSettings": {
-    "security": "tls",
-    "tlsSettings": {
-     "serverName": "nl6-ru.node.aleque-cdn.net",
-     "fingerprint": "firefox",
-     "alpn": [
-      "h2",
-      "http/1.1"
-     ]
-    },
-    "network": "ws",
-    "wsSettings": {
-     "path": "/entry/aleque/nl6",
-     "host": "nl6-ru.node.aleque-cdn.net"
-    }
-   }
-  },
-  {
-   "tag": "node-8",
-   "protocol": "vless",
-   "settings": {
-    "vnext": [
-     {
-      "address": "31.177.111.135",
-      "port": 443,
-      "users": [
-       {
-        "id": "dfd09341-3a8d-47d7-a3ca-9b8dcc84a9cf",
-        "encryption": "none"
+        "id": "65cce62b-c419-4c6b-9471-7f909217ac49",
+        "encryption": "none",
+        "flow": "xtls-rprx-vision"
        }
       ]
      }
@@ -202,258 +139,17 @@
    "streamSettings": {
     "security": "reality",
     "realitySettings": {
-     "serverName": "kemping-gorka18.ru",
-     "fingerprint": "edge",
-     "publicKey": "ur9OT4jCZbvI0_wsqBEJ9G5SSm00zS20qAxXCX3jVjw",
-     "shortId": "0114df05352e462b",
+     "serverName": "apple.com",
+     "fingerprint": "chrome",
+     "publicKey": "2oShGm2uYyfEGfUYqWTrtH8XFVga6Q5K2COdR0GyXWI",
+     "shortId": "404101ae",
      "spiderX": "/"
     },
-    "network": "xhttp",
-    "xhttpSettings": {
-     "path": "/761845ff08ab",
-     "host": "kemping-gorka18.ru",
-     "mode": "auto"
-    }
+    "network": "raw"
    }
   },
   {
    "tag": "node-9",
-   "protocol": "vless",
-   "settings": {
-    "vnext": [
-     {
-      "address": "edge.amanservice.online",
-      "port": 443,
-      "users": [
-       {
-        "id": "a4256f93-bffe-43e0-81ee-58139264e67f",
-        "encryption": "none"
-       }
-      ]
-     }
-    ]
-   },
-   "streamSettings": {
-    "security": "tls",
-    "tlsSettings": {
-     "serverName": "edge.amanservice.online",
-     "fingerprint": "firefox",
-     "alpn": [
-      "h2",
-      "http/1.1"
-     ]
-    },
-    "network": "xhttp",
-    "xhttpSettings": {
-     "path": "/storage/bucket/v2/upload/",
-     "host": "edge.amanservice.online",
-     "mode": "packet-up",
-     "extra": {
-      "mode": "packet-up",
-      "path": "/storage/bucket/v2/upload/",
-      "scMaxEachPostBytes": 32768,
-      "scMinPostsIntervalMs": 10,
-      "serverMaxHeaderBytes": 3932160,
-      "sessionIDLength": "16-32",
-      "sessionIDTable": "Base62",
-      "uplinkDataKey": "2354",
-      "uplinkDataPlacement": "header",
-      "uplinkHTTPMethod": "GET",
-      "xPaddingHeader": "X-Cache",
-      "xPaddingKey": "_dc",
-      "xPaddingMethod": "tokenish",
-      "xPaddingObfsMode": true,
-      "xPaddingPlacement": "queryInHeader"
-     }
-    }
-   }
-  },
-  {
-   "tag": "node-10",
-   "protocol": "vless",
-   "settings": {
-    "vnext": [
-     {
-      "address": "100.54.102.113",
-      "port": 52784,
-      "users": [
-       {
-        "id": "04fa7947-c1e9-4739-898b-1c5236851277",
-        "encryption": "none"
-       }
-      ]
-     }
-    ]
-   },
-   "streamSettings": {
-    "security": "reality",
-    "realitySettings": {
-     "serverName": "wwwqa.microsoft.com",
-     "fingerprint": "firefox",
-     "publicKey": "TXRffrRQbk-exwQVs4VfI686Hj9-ILd8m5japIazLn8",
-     "shortId": "972f",
-     "spiderX": "/"
-    },
-    "network": "raw"
-   }
-  },
-  {
-   "tag": "node-11",
-   "protocol": "vless",
-   "settings": {
-    "vnext": [
-     {
-      "address": "13.222.116.147",
-      "port": 52784,
-      "users": [
-       {
-        "id": "04fa7947-c1e9-4739-898b-1c5236851277",
-        "encryption": "none"
-       }
-      ]
-     }
-    ]
-   },
-   "streamSettings": {
-    "security": "reality",
-    "realitySettings": {
-     "serverName": "wwwqa.microsoft.com",
-     "fingerprint": "firefox",
-     "publicKey": "TXRffrRQbk-exwQVs4VfI686Hj9-ILd8m5japIazLn8",
-     "shortId": "972f",
-     "spiderX": "/"
-    },
-    "network": "raw"
-   }
-  },
-  {
-   "tag": "node-12",
-   "protocol": "vless",
-   "settings": {
-    "vnext": [
-     {
-      "address": "216.167.116.99",
-      "port": 8443,
-      "users": [
-       {
-        "id": "6235c952-1808-4ece-bd09-6e28d4591f25",
-        "encryption": "none",
-        "flow": "xtls-rprx-vision"
-       }
-      ]
-     }
-    ]
-   },
-   "streamSettings": {
-    "security": "reality",
-    "realitySettings": {
-     "serverName": "www.adobe.com",
-     "fingerprint": "firefox",
-     "publicKey": "Nlicm147iUinqkT1q3mwmaAypfVPDoV2Im0K6Iit1DY",
-     "shortId": "bf71bb98b25fec36",
-     "spiderX": "/"
-    },
-    "network": "raw"
-   }
-  },
-  {
-   "tag": "node-14",
-   "protocol": "vless",
-   "settings": {
-    "vnext": [
-     {
-      "address": "216.167.98.243",
-      "port": 443,
-      "users": [
-       {
-        "id": "93e9c702-cc67-48ee-a3da-7e4a995cbf3a",
-        "encryption": "none"
-       }
-      ]
-     }
-    ]
-   },
-   "streamSettings": {
-    "security": "reality",
-    "realitySettings": {
-     "serverName": "www.apple.com",
-     "fingerprint": "firefox",
-     "publicKey": "hU0ECVDWyxsKd4TsVgqo5ujMddFWSBXuNZ1Sc9fFYD4",
-     "shortId": "07136572e2017186",
-     "spiderX": "/"
-    },
-    "network": "raw"
-   }
-  },
-  {
-   "tag": "node-15",
-   "protocol": "vless",
-   "settings": {
-    "vnext": [
-     {
-      "address": "144.31.179.103",
-      "port": 443,
-      "users": [
-       {
-        "id": "b9e454d9-5c87-4e34-a011-fb8340151548",
-        "encryption": "none",
-        "flow": "xtls-rprx-vision"
-       }
-      ]
-     }
-    ]
-   },
-   "streamSettings": {
-    "security": "reality",
-    "realitySettings": {
-     "serverName": "api.orechkin.store",
-     "fingerprint": "firefox",
-     "publicKey": "Zrh8lk7L4wkWip7j92LIEjnymNQJpyolDl_9-CqPtUk",
-     "shortId": "a010989006a71b7d",
-     "spiderX": "/"
-    },
-    "network": "raw"
-   }
-  },
-  {
-   "tag": "node-16",
-   "protocol": "vless",
-   "settings": {
-    "vnext": [
-     {
-      "address": "157.180.7.37",
-      "port": 27032,
-      "users": [
-       {
-        "id": "8c4dbecd-7159-4978-bfb0-d1b2d7a22122",
-        "encryption": "none"
-       }
-      ]
-     }
-    ]
-   },
-   "streamSettings": {
-    "security": "reality",
-    "realitySettings": {
-     "serverName": "www.nvidia.com",
-     "fingerprint": "chrome",
-     "publicKey": "8Zj-pzHnNBx8Io2dfvDba_NI9K2v8FJyPLfwuNcUKHo",
-     "shortId": "ce3d1da61eeabbc3",
-     "spiderX": "/e2bc98caca6241b"
-    },
-    "network": "xhttp",
-    "xhttpSettings": {
-     "path": "/bm-rx",
-     "mode": "auto",
-     "extra": {
-      "mode": "auto",
-      "xPaddingBytes": "100-1000"
-     }
-    }
-   }
-  },
-  {
-   "tag": "node-17",
    "protocol": "vless",
    "settings": {
     "vnext": [
@@ -489,16 +185,16 @@
    }
   },
   {
-   "tag": "node-18",
+   "tag": "node-10",
    "protocol": "vless",
    "settings": {
     "vnext": [
      {
-      "address": "178.104.65.172",
-      "port": 443,
+      "address": "31.76.104.179",
+      "port": 17443,
       "users": [
        {
-        "id": "3090c842-d8cc-471e-ab47-23ac2ecdc031",
+        "id": "641cef13-b3da-41c3-addf-7785073a8cc3",
         "encryption": "none"
        }
       ]
@@ -508,10 +204,10 @@
    "streamSettings": {
     "security": "reality",
     "realitySettings": {
-     "serverName": "www.cloudflare.com",
+     "serverName": "ligastavok.ru",
      "fingerprint": "chrome",
-     "publicKey": "K9gfrPLqa7i0LiikIKrSp6qcUlGsUZ2vRL8at4LFoSs",
-     "shortId": "11e4c4d6bca470a5",
+     "publicKey": "kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10",
+     "shortId": "f28145401b4f633a",
      "spiderX": "/"
     },
     "network": "xhttp",
@@ -522,16 +218,16 @@
    }
   },
   {
-   "tag": "node-19",
+   "tag": "node-11",
    "protocol": "vless",
    "settings": {
     "vnext": [
      {
-      "address": "www.canva.com",
+      "address": "188.72.112.1",
       "port": 443,
       "users": [
        {
-        "id": "bcdd0a94-5ddc-4c68-b947-0ba4a64ee4e8",
+        "id": "0b7a4531-8724-400f-87d8-68990f3116d5",
         "encryption": "none"
        }
       ]
@@ -541,133 +237,40 @@
    "streamSettings": {
     "security": "tls",
     "tlsSettings": {
-     "serverName": "proxy.csctvawtfagent.com",
-     "fingerprint": "unsafe"
-    },
-    "network": "xhttp",
-    "xhttpSettings": {
-     "path": "/vless-sv"
-    }
-   }
-  },
-  {
-   "tag": "node-20",
-   "protocol": "vless",
-   "settings": {
-    "vnext": [
-     {
-      "address": "www.canva.com",
-      "port": 443,
-      "users": [
-       {
-        "id": "bcdd0a94-5ddc-4c68-b947-0ba4a64ee4e8",
-        "encryption": "none"
-       }
-      ]
-     }
-    ]
-   },
-   "streamSettings": {
-    "security": "tls",
-    "tlsSettings": {
-     "serverName": "proxy.csctvawtfagent.com",
-     "fingerprint": "unsafe"
-    },
-    "network": "xhttp",
-    "xhttpSettings": {
-     "path": "/vless-sv"
-    }
-   }
-  },
-  {
-   "tag": "node-21",
-   "protocol": "vless",
-   "settings": {
-    "vnext": [
-     {
-      "address": "www.canva.com",
-      "port": 443,
-      "users": [
-       {
-        "id": "bcdd0a94-5ddc-4c68-b947-0ba4a64ee4e8",
-        "encryption": "none"
-       }
-      ]
-     }
-    ]
-   },
-   "streamSettings": {
-    "security": "tls",
-    "tlsSettings": {
-     "serverName": "proxy.csctvawtfagent.com"
-    },
-    "network": "xhttp",
-    "xhttpSettings": {
-     "path": "/vless-sv",
-     "mode": "auto"
-    }
-   }
-  },
-  {
-   "tag": "node-22",
-   "protocol": "vless",
-   "settings": {
-    "vnext": [
-     {
-      "address": "www.canva.com",
-      "port": 443,
-      "users": [
-       {
-        "id": "bcdd0a94-5ddc-4c68-b947-0ba4a64ee4e8",
-        "encryption": "none"
-       }
-      ]
-     }
-    ]
-   },
-   "streamSettings": {
-    "security": "tls",
-    "tlsSettings": {
-     "serverName": "proxy.csctvawtfagent.com",
-     "fingerprint": "unsafe"
-    },
-    "network": "xhttp",
-    "xhttpSettings": {
-     "path": "/vless-sv"
-    }
-   }
-  },
-  {
-   "tag": "node-23",
-   "protocol": "vless",
-   "settings": {
-    "vnext": [
-     {
-      "address": "www.canva.com",
-      "port": 443,
-      "users": [
-       {
-        "id": "bcdd0a94-5ddc-4c68-b947-0ba4a64ee4e8",
-        "encryption": "none"
-       }
-      ]
-     }
-    ]
-   },
-   "streamSettings": {
-    "security": "tls",
-    "tlsSettings": {
-     "serverName": "proxy.csctvawtfagent.com",
-     "fingerprint": "unsafe",
+     "serverName": "yccdn.cloud.yandex.net",
+     "fingerprint": "firefox",
      "alpn": [
-      "h2"
+      "h2",
+      "http/1.1"
      ]
     },
     "network": "xhttp",
     "xhttpSettings": {
-     "path": "/vless-sv",
-     "host": "proxy.csctvawtfagent.com",
-     "mode": "auto"
+     "path": "/api/v1/bs177410/sync/",
+     "host": "lte75877c.vbmt7taril.h1cloud.lol",
+     "mode": "packet-up",
+     "extra": {
+      "xmux": {
+       "cMaxReuseTimes": "36-96",
+       "maxConcurrency": 0,
+       "maxConnections": 8,
+       "hMaxRequestTimes": "320-640",
+       "hMaxReusableSecs": "720-1800",
+       "hKeepAlivePeriod": 15
+      },
+      "xPaddingKey": "_t",
+      "xPaddingBytes": "96-1040",
+      "xPaddingHeader": "X-Media-Token",
+      "xPaddingMethod": "tokenish",
+      "uplinkChunkSize": 4096,
+      "uplinkHTTPMethod": "GET",
+      "xPaddingObfsMode": true,
+      "xPaddingPlacement": "queryInHeader",
+      "scMaxEachPostBytes": 32768,
+      "uplinkDataPlacement": "header",
+      "uplinkDataKey": "X-Media-Chunk",
+      "scMinPostsIntervalMs": 15
+     }
     }
    }
   },
