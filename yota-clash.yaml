@@ -19,7 +19,21 @@ proxies:
       short-id: 404101ae
     servername: apple.com
     client-fingerprint: chrome
-  - name: " US 02 [vless]"
+  - name: " TW 02 [vless]"
+    type: vless
+    server: 35.236.181.93
+    port: "443"
+    uuid: e3c64d9b-ae65-4c95-b262-0821b77d0b69
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: uIIATCsIbBkFm2RPUL6ZS4dGnebgpuZT__F-ZFY2j3U
+      short-id: af7c64
+    servername: www.apple.com
+    client-fingerprint: chrome
+  - name: " US 03 [vless]"
     type: vless
     server: 98.92.151.92
     port: "52784"
@@ -32,57 +46,42 @@ proxies:
       short-id: 972f
     servername: wwwqa.microsoft.com
     client-fingerprint: chrome
-  - name: " CH 03 [vless]"
+  - name: " SG 04 [vless]"
     type: vless
-    server: 178.83.193.21
-    port: "2053"
-    uuid: 7533f4da-b686-4f63-90c8-c14c43eec056
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: CO1cX5I7eLh6PuGuQ--wx-SRgc5pEiBgBbZLiZXKyXk
-    servername: fin.vernavpn.ru
-    client-fingerprint: firefox
-  - name: " NL 04 [vless]"
-    type: vless
-    server: 144.31.174.9
+    server: 34.143.198.16
     port: "443"
-    uuid: f1e1ac72-7611-4438-acd3-e33454773620
+    uuid: ca71450e-52a9-456c-8d94-235626c34ca7
     network: tcp
     tls: true
     udp: true
     flow: xtls-rprx-vision
     reality-opts:
-      public-key: Z4VYalGPjPEkGCGZw6t0DU22wkZkiIKHV1IKspSVpgg
-      short-id: 742ecbdec3b2ee43
-    servername: www.samsung.com
+      public-key: U7KeMsL4TR8AgllcH1Y21f0zIdOtiE6tk3nca9KEs1Y
+      short-id: 6ba85179e30d4fc2
+    servername: www.cloudflare.com
+    client-fingerprint: chrome
+  - name: " JP 05 [vless]"
+    type: vless
+    server: 168.138.194.15
+    port: "443"
+    uuid: 25ccf835-ec63-4032-9426-4a97ad7904c6
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: XNpXOMmP2PwEY_Mw8ATpMg8MoLtMMzXUa33epDX_hVs
+      short-id: "58e39922"
+    servername: www.microsoft.com
     client-fingerprint: firefox
-  - name: " US 05 [ss]"
+  - name: " US 06 [ss]"
     type: ss
     server: 23.251.121.242
     port: "8080"
     cipher: rc4-md5
     password: 14fFPrbezE3HDZzsMOr6
     udp: true
-  - name: " SE 06 [hysteria2]"
-    type: hysteria2
-    server: se5.h1cloud.net
-    port: "25405"
-    password: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
-    sni: ad3b88t.se5.h1clayd.shop
-    skip-cert-verify: true
-    udp: true
-  - name: " NL 07 [hysteria2]"
-    type: hysteria2
-    server: 144.31.174.180
-    port: "8443"
-    password: d5e2df6a-c586-4395-ad29-6c7ccb80cb49
-    sni: speedtestmark.com
-    skip-cert-verify: false
-    udp: true
-  - name: " JP 08 [hysteria2]"
+  - name: " JP 07 [hysteria2]"
     type: hysteria2
     server: 80.47.65.180
     port: "8444"
@@ -90,34 +89,45 @@ proxies:
     sni: www.bing.com
     skip-cert-verify: true
     udp: true
-  - name: " US 09 [vless]"
-    type: vless
-    server: 18.213.110.196
-    port: "52784"
-    uuid: 04fa7947-c1e9-4739-898b-1c5236851277
-    network: tcp
-    tls: true
+  - name: " FI 08 [hysteria2]"
+    type: hysteria2
+    server: fi21.h1cloud.net
+    port: "25268"
+    password: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
+    sni: 5da348t.fi21.h1clayd.shop
+    skip-cert-verify: true
     udp: true
-    reality-opts:
-      public-key: TXRffrRQbk-exwQVs4VfI686Hj9-ILd8m5japIazLn8
-      short-id: 972f
-    servername: wwwqa.microsoft.com
-    client-fingerprint: firefox
-  - name: " NL 10 [vless]"
+  - name: " NL 09 [hysteria2]"
+    type: hysteria2
+    server: 144.31.174.180
+    port: "8443"
+    password: d5e2df6a-c586-4395-ad29-6c7ccb80cb49
+    sni: speedtestmark.com
+    skip-cert-verify: false
+    udp: true
+  - name: " SE 10 [hysteria2]"
+    type: hysteria2
+    server: se5.h1cloud.net
+    port: "25405"
+    password: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
+    sni: ad3b88t.se5.h1clayd.shop
+    skip-cert-verify: true
+    udp: true
+  - name: " NL 11 [vless]"
     type: vless
-    server: 150.251.142.80
-    port: "24443"
-    uuid: 4eba17f1-9a42-43f8-add5-ee2691524131
+    server: sub-edge-08-1g.xrent.cloud
+    port: "10488"
+    uuid: 84797524-d4e6-4cf4-bdfa-3579e060ac92
     network: tcp
     tls: true
     udp: true
     flow: xtls-rprx-vision
     reality-opts:
-      public-key: mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU
-      short-id: 630ef6ed156efe69
-    servername: cdn.onecloudstream.com
-    client-fingerprint: firefox
-  - name: " US 11 [vless]"
+      public-key: kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10
+      short-id: f28145401b4f633a
+    servername: ligastavok.ru
+    client-fingerprint: chrome
+  - name: " US 12 [vless]"
     type: vless
     server: 18.205.7.126
     port: "52784"
@@ -130,7 +140,20 @@ proxies:
       short-id: 972f
     servername: wwwqa.microsoft.com
     client-fingerprint: firefox
-  - name: " DE 12 [vless]"
+  - name: " US 13 [vless]"
+    type: vless
+    server: 18.213.110.196
+    port: "52784"
+    uuid: 04fa7947-c1e9-4739-898b-1c5236851277
+    network: tcp
+    tls: true
+    udp: true
+    reality-opts:
+      public-key: TXRffrRQbk-exwQVs4VfI686Hj9-ILd8m5japIazLn8
+      short-id: 972f
+    servername: wwwqa.microsoft.com
+    client-fingerprint: firefox
+  - name: " DE 14 [vless]"
     type: vless
     server: 191.44.63.103
     port: "443"
@@ -144,16 +167,44 @@ proxies:
       short-id: 7e4fe0394a150915
     servername: static.zooworld.fun
     client-fingerprint: firefox
-  - name: " JP 13 [anytls]"
+  - name: " JP 15 [vless]"
+    type: vless
+    server: 161.33.147.111
+    port: "443"
+    uuid: 3ebca272-70f5-47b9-909b-aa94dc4ea2fb
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: uyJHlLlw0f1wjit1gpLVL7mJ0Z3dCCKZ6Zfyc70cVnI
+      short-id: d1230ab0d048f05b
+    servername: gateway.icloud.com
+    client-fingerprint: firefox
+  - name: " NL 16 [vless]"
+    type: vless
+    server: 150.251.142.80
+    port: "24443"
+    uuid: 4eba17f1-9a42-43f8-add5-ee2691524131
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU
+      short-id: 630ef6ed156efe69
+    servername: cdn.onecloudstream.com
+    client-fingerprint: firefox
+  - name: " US 17 [anytls]"
     type: anytls
-    server: 168.110.45.7
+    server: 192.238.239.218
     port: "8444"
-    password: d97d007d55ba3d5ce8184c626c036550
-    sni: www.bing.com
+    password: 36a06b00fd6590f1
+    sni: www.microsoft.com
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " US 14 [anytls]"
+  - name: " US 18 [anytls]"
     type: anytls
     server: 23.185.224.94
     port: "2053"
@@ -162,7 +213,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " HK 15 [anytls]"
+  - name: " HK 19 [anytls]"
     type: anytls
     server: hk1.wmcdn.top
     port: "2022"
@@ -171,21 +222,21 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
-  - name: " JP 16 [anytls]"
+  - name: " JP 20 [anytls]"
+    type: anytls
+    server: 168.110.45.7
+    port: "8444"
+    password: d97d007d55ba3d5ce8184c626c036550
+    sni: www.bing.com
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    udp: true
+  - name: " JP 21 [anytls]"
     type: anytls
     server: 161.33.185.142
     port: "8444"
     password: ac57971f6903eabaf989b22d1b149c50
     sni: www.bing.com
-    skip-cert-verify: true
-    client-fingerprint: chrome
-    udp: true
-  - name: " US 17 [anytls]"
-    type: anytls
-    server: 192.238.239.218
-    port: "8444"
-    password: 36a06b00fd6590f1
-    sni: www.microsoft.com
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
@@ -199,22 +250,26 @@ proxy-groups:
     lazy: false
     proxies:
       - " US 01 [vless]"
-      - " US 02 [vless]"
-      - " CH 03 [vless]"
-      - " NL 04 [vless]"
-      - " US 05 [ss]"
-      - " SE 06 [hysteria2]"
-      - " NL 07 [hysteria2]"
-      - " JP 08 [hysteria2]"
-      - " US 09 [vless]"
-      - " NL 10 [vless]"
-      - " US 11 [vless]"
-      - " DE 12 [vless]"
-      - " JP 13 [anytls]"
-      - " US 14 [anytls]"
-      - " HK 15 [anytls]"
-      - " JP 16 [anytls]"
+      - " TW 02 [vless]"
+      - " US 03 [vless]"
+      - " SG 04 [vless]"
+      - " JP 05 [vless]"
+      - " US 06 [ss]"
+      - " JP 07 [hysteria2]"
+      - " FI 08 [hysteria2]"
+      - " NL 09 [hysteria2]"
+      - " SE 10 [hysteria2]"
+      - " NL 11 [vless]"
+      - " US 12 [vless]"
+      - " US 13 [vless]"
+      - " DE 14 [vless]"
+      - " JP 15 [vless]"
+      - " NL 16 [vless]"
       - " US 17 [anytls]"
+      - " US 18 [anytls]"
+      - " HK 19 [anytls]"
+      - " JP 20 [anytls]"
+      - " JP 21 [anytls]"
   - name: FALLBACK
     type: fallback
     url: 'https://www.gstatic.com/generate_204'
@@ -222,22 +277,26 @@ proxy-groups:
     proxies:
       - AUTO
       - " US 01 [vless]"
-      - " US 02 [vless]"
-      - " CH 03 [vless]"
-      - " NL 04 [vless]"
-      - " US 05 [ss]"
-      - " SE 06 [hysteria2]"
-      - " NL 07 [hysteria2]"
-      - " JP 08 [hysteria2]"
-      - " US 09 [vless]"
-      - " NL 10 [vless]"
-      - " US 11 [vless]"
-      - " DE 12 [vless]"
-      - " JP 13 [anytls]"
-      - " US 14 [anytls]"
-      - " HK 15 [anytls]"
-      - " JP 16 [anytls]"
+      - " TW 02 [vless]"
+      - " US 03 [vless]"
+      - " SG 04 [vless]"
+      - " JP 05 [vless]"
+      - " US 06 [ss]"
+      - " JP 07 [hysteria2]"
+      - " FI 08 [hysteria2]"
+      - " NL 09 [hysteria2]"
+      - " SE 10 [hysteria2]"
+      - " NL 11 [vless]"
+      - " US 12 [vless]"
+      - " US 13 [vless]"
+      - " DE 14 [vless]"
+      - " JP 15 [vless]"
+      - " NL 16 [vless]"
       - " US 17 [anytls]"
+      - " US 18 [anytls]"
+      - " HK 19 [anytls]"
+      - " JP 20 [anytls]"
+      - " JP 21 [anytls]"
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT
