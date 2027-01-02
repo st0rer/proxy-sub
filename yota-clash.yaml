@@ -5,21 +5,7 @@ log-level: info
 ipv6: false
 
 proxies:
-  - name: " US 01 [vless]"
-    type: vless
-    server: 34.31.250.243
-    port: "49202"
-    uuid: 65cce62b-c419-4c6b-9471-7f909217ac49
-    network: raw
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: 2oShGm2uYyfEGfUYqWTrtH8XFVga6Q5K2COdR0GyXWI
-      short-id: 404101ae
-    servername: apple.com
-    client-fingerprint: chrome
-  - name: " TW 02 [vless]"
+  - name: " TW 01 [vless]"
     type: vless
     server: 35.236.181.93
     port: "443"
@@ -32,6 +18,20 @@ proxies:
       public-key: uIIATCsIbBkFm2RPUL6ZS4dGnebgpuZT__F-ZFY2j3U
       short-id: af7c64
     servername: www.apple.com
+    client-fingerprint: chrome
+  - name: " US 02 [vless]"
+    type: vless
+    server: 34.31.250.243
+    port: "49202"
+    uuid: 65cce62b-c419-4c6b-9471-7f909217ac49
+    network: raw
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: 2oShGm2uYyfEGfUYqWTrtH8XFVga6Q5K2COdR0GyXWI
+      short-id: 404101ae
+    servername: apple.com
     client-fingerprint: chrome
   - name: " SG 03 [vless]"
     type: vless
@@ -47,36 +47,28 @@ proxies:
       short-id: 6ba85179e30d4fc2
     servername: www.cloudflare.com
     client-fingerprint: chrome
-  - name: " US 04 [ss]"
+  - name: " NL 04 [vless]"
+    type: vless
+    server: 150.251.142.80
+    port: "24443"
+    uuid: 4eba17f1-9a42-43f8-add5-ee2691524131
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU
+      short-id: 630ef6ed156efe69
+    servername: cdn.onecloudstream.com
+    client-fingerprint: firefox
+  - name: " US 05 [ss]"
     type: ss
     server: 23.251.121.242
     port: "8080"
     cipher: rc4-md5
     password: 14fFPrbezE3HDZzsMOr6
     udp: true
-  - name: " JP 05 [hysteria2]"
-    type: hysteria2
-    server: 80.47.65.180
-    port: "8444"
-    password: Gp_3f5799b6cc30da706bc4d9e4
-    sni: www.bing.com
-    skip-cert-verify: true
-    udp: true
-  - name: " SE 06 [vless]"
-    type: vless
-    server: 144.31.175.106
-    port: "8443"
-    uuid: 2b0d507b-34d0-456b-8de4-3a1eb314feb0
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: Z4VYalGPjPEkGCGZw6t0DU22wkZkiIKHV1IKspSVpgg
-      short-id: 742ecbdec3b2ee43
-    servername: wetdreams.io
-    client-fingerprint: firefox
-  - name: " SE 07 [hysteria2]"
+  - name: " SE 06 [hysteria2]"
     type: hysteria2
     server: se5.h1cloud.net
     port: "25405"
@@ -84,12 +76,63 @@ proxies:
     sni: ad3b88t.se5.h1clayd.shop
     skip-cert-verify: true
     udp: true
-  - name: " US 08 [anytls]"
-    type: anytls
-    server: 192.238.239.218
+  - name: " JP 07 [hysteria2]"
+    type: hysteria2
+    server: 80.47.65.180
     port: "8444"
-    password: 36a06b00fd6590f1
-    sni: www.microsoft.com
+    password: Gp_3f5799b6cc30da706bc4d9e4
+    sni: www.bing.com
+    skip-cert-verify: true
+    udp: true
+  - name: " NL 08 [hysteria2]"
+    type: hysteria2
+    server: 144.31.174.180
+    port: "8443"
+    password: d5e2df6a-c586-4395-ad29-6c7ccb80cb49
+    sni: speedtestmark.com
+    skip-cert-verify: false
+    udp: true
+  - name: " US 09 [vless]"
+    type: vless
+    server: 18.213.110.196
+    port: "52784"
+    uuid: 04fa7947-c1e9-4739-898b-1c5236851277
+    network: tcp
+    tls: true
+    udp: true
+    reality-opts:
+      public-key: TXRffrRQbk-exwQVs4VfI686Hj9-ILd8m5japIazLn8
+      short-id: 972f
+    servername: wwwqa.microsoft.com
+    client-fingerprint: firefox
+  - name: " US 10 [vless]"
+    type: vless
+    server: 18.205.7.126
+    port: "52784"
+    uuid: 04fa7947-c1e9-4739-898b-1c5236851277
+    network: tcp
+    tls: true
+    udp: true
+    reality-opts:
+      public-key: TXRffrRQbk-exwQVs4VfI686Hj9-ILd8m5japIazLn8
+      short-id: 972f
+    servername: wwwqa.microsoft.com
+    client-fingerprint: firefox
+  - name: " US 11 [anytls]"
+    type: anytls
+    server: 23.185.224.94
+    port: "2053"
+    password: duOSNJWobdaVe47lJQVpw4
+    sni: 23-185-224-94.sslip.io
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    udp: true
+  - name: " HK 12 [anytls]"
+    type: anytls
+    server: hk1.wmcdn.top
+    port: "2022"
+    password: 7dae6af2-c9d9-421d-b083-46bb68ca72aa
+    sni: hk1.wmcdn.top
     skip-cert-verify: true
     client-fingerprint: chrome
     udp: true
@@ -102,28 +145,36 @@ proxy-groups:
     tolerance: 80
     lazy: false
     proxies:
-      - " US 01 [vless]"
-      - " TW 02 [vless]"
+      - " TW 01 [vless]"
+      - " US 02 [vless]"
       - " SG 03 [vless]"
-      - " US 04 [ss]"
-      - " JP 05 [hysteria2]"
-      - " SE 06 [vless]"
-      - " SE 07 [hysteria2]"
-      - " US 08 [anytls]"
+      - " NL 04 [vless]"
+      - " US 05 [ss]"
+      - " SE 06 [hysteria2]"
+      - " JP 07 [hysteria2]"
+      - " NL 08 [hysteria2]"
+      - " US 09 [vless]"
+      - " US 10 [vless]"
+      - " US 11 [anytls]"
+      - " HK 12 [anytls]"
   - name: FALLBACK
     type: fallback
     url: 'https://www.gstatic.com/generate_204'
     interval: 120
     proxies:
       - AUTO
-      - " US 01 [vless]"
-      - " TW 02 [vless]"
+      - " TW 01 [vless]"
+      - " US 02 [vless]"
       - " SG 03 [vless]"
-      - " US 04 [ss]"
-      - " JP 05 [hysteria2]"
-      - " SE 06 [vless]"
-      - " SE 07 [hysteria2]"
-      - " US 08 [anytls]"
+      - " NL 04 [vless]"
+      - " US 05 [ss]"
+      - " SE 06 [hysteria2]"
+      - " JP 07 [hysteria2]"
+      - " NL 08 [hysteria2]"
+      - " US 09 [vless]"
+      - " US 10 [vless]"
+      - " US 11 [anytls]"
+      - " HK 12 [anytls]"
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT
